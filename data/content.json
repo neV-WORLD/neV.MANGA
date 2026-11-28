@@ -660,5 +660,179 @@
       "group": "Personnages"
     }
   ],
-  "gallery": []
+  "gallery": [],
+  "history": [
+    {
+      "kicker": "PROLOGUE",
+      "title": "Le monde avant l'inconnu",
+      "paragraphs": [
+        "Bien avant que l'Éveil ne bouleverse Néréth, le monde avait déjà connu des siècles de transformations.",
+        "Les civilisations s'étaient développées, les villes avaient grandi, les routes commerciales avaient relié les régions et les puissances avaient progressivement construit les États qui allaient former le monde contemporain.",
+        "Les peuples avaient connu des périodes d'expansion, des rivalités et des changements politiques. Au fil du temps, les sociétés avaient développé leurs sciences, leurs techniques et leurs infrastructures.",
+        "Pourtant, certaines traces anciennes demeuraient inexpliquées. Des archives et des vestiges témoignaient de phénomènes que les anciennes civilisations avaient parfois ressentis sans parvenir à les nommer. Bien plus tard, ces traces attireraient l'attention des chercheurs, notamment dans les institutions scientifiques d'Eldoria.",
+        "À l'approche de l'Année 0, Néréth était un monde contemporain fonctionnel, composé de cinq États aux identités politiques, économiques et culturelles distinctes. Aucune énergie surnaturelle n'était alors publiquement reconnue.",
+        "Les populations vivaient, travaillaient, étudiaient, construisaient et échangeaient sans savoir que leur monde allait bientôt connaître une transformation majeure."
+      ]
+    },
+    {
+      "kicker": "ANNÉE 0",
+      "title": "L'Éveil",
+      "paragraphs": [
+        "Puis vint l'Année 0. Le phénomène apparut presque simultanément dans différentes régions de Néréth.",
+        "Des anomalies furent observées dans plusieurs territoires. Des manifestations inhabituelles commencèrent à être signalées et, progressivement, des individus découvrirent qu'ils possédaient des capacités dépassant les limites habituellement admises.",
+        "Le phénomène reçut un nom : l'Éveil.",
+        "L'apparition des premiers Éveillés bouleversa les connaissances scientifiques, les institutions et les conceptions habituelles de la réalité. Cependant, contrairement à ce que certains auraient pu craindre, le monde ne s'effondra pas.",
+        "Les villes continuèrent de fonctionner. Les gouvernements conservèrent leurs institutions. Les populations poursuivirent leurs activités, même si les événements suscitaient progressivement de nouvelles inquiétudes.",
+        "Les premières autorités tentèrent de comprendre ce qui se produisait. Les scientifiques observèrent les manifestations. Les responsables politiques cherchèrent à établir des procédures. Les institutions de sécurité étudièrent les risques potentiels.",
+        "Une question traversait désormais toutes les sociétés : comment vivre dans un monde où certains individus peuvent manifester des capacités que personne ne comprend encore complètement ?",
+        "L'Éveil n'avait pas seulement introduit de nouvelles capacités dans le monde. Il avait contraint les sociétés à repenser leur rapport à la sécurité, à la liberté, à la connaissance et à la responsabilité.",
+        "Mais une question demeurait sans réponse : l'origine ultime de L'Écho."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 1 À 3 · VÉRÉNIA",
+      "title": "Comprendre et encadrer",
+      "paragraphs": [
+        "À Vérénia, les premières manifestations conduisirent à la création de procédures temporaires d'identification, d'étude et de protection des droits.",
+        "L'État cherchait à comprendre les capacités tout en évitant que leur apparition ne devienne une menace pour les libertés individuelles. La question de la déclaration des Éveillés devint rapidement un sujet politique et juridique.",
+        "Valdéris, important centre économique et portuaire, connut également des tensions après un incident surnaturel public dont les circonstances furent rapportées de différentes manières.",
+        "Les débats portaient notamment sur les responsabilités, la possession et l'utilisation illégale des capacités. En Année 3, Vérénia adopta une loi destinée à identifier et encadrer les manifestations.",
+        "Cette évolution allait progressivement préparer le développement de l'Institut, institution publique chargée notamment de l'étude et de l'encadrement des Éveillés."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 1 À 3 · DRAKOR",
+      "title": "Le contrôle stratégique",
+      "paragraphs": [
+        "Drakor choisit une orientation davantage centrée sur la sécurité nationale. Son Directoire de neuf membres considérait que certaines manifestations pouvaient avoir des conséquences importantes sur les infrastructures, la défense et les intérêts industriels.",
+        "L'État renforça progressivement l'enregistrement et le contrôle des capacités sensibles.",
+        "En Année 2, un phénomène anormal perturba une infrastructure stratégique lors de l'Incident du Réseau central. Ses responsabilités demeuraient initialement inconnues.",
+        "En Année 3, Drakor structura davantage ses lois de sécurité et de contrôle des manifestations. L'État ne transforma pas pour autant tous ses Éveillés en membres des forces militaires.",
+        "Des compromis furent maintenus autour du travail, de la résidence et des activités économiques. Drakor poursuivit son développement industriel tout en renforçant son contrôle sur les phénomènes considérés comme sensibles."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 1 À 3 · ELDORIA",
+      "title": "La recherche et le patrimoine",
+      "paragraphs": [
+        "Eldoria aborda l'Éveil sous un angle scientifique et patrimonial. Ses montagnes, ses forêts et ses nombreux sites anciens attirèrent l'attention des chercheurs qui souhaitaient étudier les manifestations.",
+        "Les premières observations soulevèrent des interrogations sur d'éventuelles corrélations entre certains phénomènes et des sites historiques. Aucune preuve définitive ne permettait toutefois d'établir un lien.",
+        "En Année 2, une crise éclata autour de découvertes et d'un phénomène archéologique. La question de la souveraineté scientifique et de l'accès des chercheurs étrangers conduisit à la suspension temporaire de certaines explorations.",
+        "En Année 3, Eldoria réforma son régime patrimonial et établit des règles plus précises concernant les permis et la protection des sites.",
+        "En Année 4, deux structures importantes virent le jour : le CNRP et la DNE. La recherche, la conservation et l'exploration allaient progressivement devenir des éléments centraux de l'identité eldorianne."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 1 À 3 · NOCTERRE",
+      "title": "L'exclusion",
+      "paragraphs": [
+        "Nocterre choisit une voie radicalement différente. La république autoritaire considérait les manifestations comme une menace pour son système de contrôle intérieur.",
+        "Dès les premières années, les Éveillés furent placés sous une surveillance croissante. En Année 1, une doctrine d'interdiction commença à se structurer.",
+        "En Année 2, certains responsables créèrent clandestinement l'OAI, une structure qui allait participer aux pratiques de surveillance et de contrôle.",
+        "En Année 3, une législation d'exclusion fut instaurée. Les citoyens Éveillés concernés pouvaient être soumis à une procédure judiciaire, tandis que leur résidence dans le pays devenait interdite. Les retours des personnes ayant fui étaient également interdits.",
+        "Mais Nocterre ne se résumait pas à ses institutions. Derrière son système politique existaient des familles, des habitants, des fonctionnaires et des individus qui ne partageaient pas nécessairement les décisions de leurs dirigeants.",
+        "Des oppositions limitées commencèrent à se former. Certains cherchèrent à protéger des familles, d'autres à conserver des preuves ou à contester discrètement les pratiques de l'administration."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 1 À 3 · SOLMÉRA",
+      "title": "L'autonomie des territoires",
+      "paragraphs": [
+        "Solméra, république maritime décentralisée, dut principalement répondre aux tensions entre la sécurité des populations insulaires et l'autonomie des conseils régionaux.",
+        "Les premières manifestations furent observées sur la péninsule et dans les îles. Les autorités cherchèrent à protéger les habitants tout en évitant de concentrer toutes les décisions au niveau central.",
+        "L'année 2 fut également marquée par un événement secret survenu à Orvane. Sa nature et ses causes ne furent pas établies publiquement.",
+        "En Année 3, Solméra réforma sa gouvernance maritime et surnaturelle en préservant une autonomie régionale importante.",
+        "Cette orientation allait contribuer à faire de Solméra un État où les relations entre communautés, conseils régionaux et institutions maritimes occupaient une place essentielle."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 4 À 6",
+      "title": "La structuration du nouveau monde",
+      "paragraphs": [
+        "Au fil des années, les réponses provisoires laissèrent progressivement place à des institutions plus structurées.",
+        "À Vérénia, l'Institut se développa et les dispositifs d'étude des Éveillés gagnèrent en importance. À Eldoria, la recherche scientifique et la protection du patrimoine s'organisèrent autour du CNRP et de la DNE. À Solméra, l'ANEM renforça son activité.",
+        "Les expéditions se multiplièrent dans différentes régions. Des chercheurs, des techniciens, des scientifiques et des spécialistes de terrain commencèrent à s'intéresser aux manifestations et aux vestiges.",
+        "Les découvertes soulevèrent cependant de nouvelles questions : à qui appartiennent les informations obtenues lors d'une expédition ? Une équipe peut-elle revendiquer une découverte simplement parce qu'elle l'a documentée ? Comment protéger les populations locales lorsqu'un territoire devient un lieu de recherche ?",
+        "Ces interrogations contribuèrent à donner davantage d'importance aux réseaux indépendants de Prospecteurs. Ces derniers ne constituaient ni une armée ni un gouvernement. Ils formaient un réseau indépendant dont les membres pouvaient organiser des missions, documenter des découvertes et collaborer avec différentes institutions.",
+        "En Année 6, les discussions internationales s'intensifièrent autour de la souveraineté, des garanties et de la coopération. Les États commençaient à comprendre qu'aucun territoire ne pourrait nécessairement résoudre seul toutes les questions soulevées par l'Éveil."
+      ]
+    },
+    {
+      "kicker": "ANNÉE 7",
+      "title": "La coopération internationale",
+      "paragraphs": [
+        "Une nouvelle étape fut franchie en Année 7. Vérénia, Drakor, Eldoria et Solméra signèrent la CIMS, une convention internationale destinée à structurer leur coopération.",
+        "Cette convention devait notamment permettre d'encadrer certains échanges et de favoriser la coopération entre les États signataires.",
+        "Nocterre refusa d'y adhérer. Son gouvernement maintint sa politique d'isolement et conserva une position hostile à toute coopération institutionnelle de cette nature.",
+        "Les quatre États signataires ne formaient pas pour autant un gouvernement mondial. Chacun conservait sa souveraineté et ses propres institutions.",
+        "La coopération reposait sur des engagements entre États, non sur une autorité supranationale disposant d'une armée ou d'une police."
+      ]
+    },
+    {
+      "kicker": "ANNÉES 8 À 9",
+      "title": "Un monde qui continue d'avancer",
+      "paragraphs": [
+        "Deux années supplémentaires passèrent. Les expéditions continuèrent de se développer, les institutions poursuivirent leurs activités et les sociétés s'adaptèrent progressivement aux conséquences de l'Éveil.",
+        "Néréth n'était pas devenu un monde parfait. Les désaccords politiques persistaient. Les intérêts économiques pouvaient s'opposer aux impératifs scientifiques. Les populations ne partageaient pas toutes les mêmes opinions sur les Éveillés.",
+        "Les personnes possédant des capacités n'étaient pas automatiquement des héros, pas plus que celles qui n'en possédaient pas étaient dépourvues d'importance. Les compétences humaines, techniques, scientifiques et organisationnelles conservaient toute leur valeur.",
+        "À l'aube de l'Année 9, Néréth comptait cinq États toujours fonctionnels et une population totale de référence d'environ 65 millions d'habitants. Le monde était transformé par les conséquences de l'Éveil, mais il continuait d'avancer.",
+        "Chacun des cinq États avait désormais sa propre identité : Vérénia, puissance commerciale et maritime ; Drakor, puissance industrielle et technologique ; Eldoria, puissance scientifique et patrimoniale ; Nocterre, république autoritaire isolée ; Solméra, république maritime décentralisée."
+      ]
+    },
+    {
+      "kicker": "ANNÉE 9 · VALDÉRIS",
+      "title": "Une vie ordinaire avant l'extraordinaire",
+      "paragraphs": [
+        "Dans cette partie du monde, loin des grands débats internationaux et des institutions qui étudiaient l'Éveil, une ville poursuivait simplement son quotidien.",
+        "Valdéris. Centre portuaire important de Vérénia, la ville vivait au rythme de ses infrastructures, de ses transports et de ses activités commerciales.",
+        "Les trains reliaient les quartiers. Les marchandises circulaient sur les voies prévues à cet effet. Les marchés accueillaient les habitants et les quais continuaient de recevoir l'activité du port. Les zones anciennes et les nouveaux quartiers coexistaient dans une ville en transformation.",
+        "C'est dans cet environnement que vivait Akira SEÏ. À seize ans, il menait une existence relativement ordinaire. Il allait au lycée, retrouvait ses amis et participait au club de basket. Il n'était pas présenté comme un élève exceptionnel dans toutes les matières, mais il possédait une énergie et une persévérance qui le poussaient à recommencer lorsqu'il échouait.",
+        "Chez lui, sa vie était celle d'un adolescent dans une famille présente. Son père, Tarek, travaillait dans un domaine civil lié à la maintenance et à la coordination technique portuaire. Sa mère, Éliane, infirmière au port, partageait son temps avec ses responsabilités professionnelles et familiales. Sa petite sœur, Noa, âgée de dix ans, était vive, bavarde et souvent taquine.",
+        "Leurs journées n'étaient pas toujours parfaitement organisées. Les horaires ne coïncidaient pas nécessairement et les désaccords ordinaires faisaient partie de leur vie.",
+        "Akira avait également deux personnes importantes dans son quotidien : Ren TAVIAN et Mira CELYS.",
+        "Ren était son ami de longue date. Il était réfléchi, observateur et patient, mais se permettait davantage de plaisanter lorsqu'il était avec Akira.",
+        "Mira, quant à elle, observait davantage les situations avant de prendre position. Elle remarquait les contradictions et les détails qui échappaient parfois aux deux garçons.",
+        "Leur relation reposait sur des habitudes communes, des discussions, des moments de complicité et des désaccords.",
+        "Ils n'étaient pas encore des explorateurs. Ils étaient simplement trois adolescents qui partageaient leur quotidien.",
+        "Du moins, jusqu'à ce qu'une journée ordinaire commence à prendre une tournure inattendue."
+      ]
+    },
+    {
+      "kicker": "CHAPITRE 1",
+      "title": "L'Incident de Valdéris",
+      "paragraphs": [
+        "Le chapitre s'ouvre sur une pleine page représentant le ciel de l'Année 0. Des anneaux d'Écho traversent l'ensemble de la composition. Une seule légende apparaît : « Année 0. » Puis le récit revient à l'Année 9.",
+        "Akira se réveille à Valdéris. Dans la cuisine, le quotidien reprend ses habitudes. Sa mère, infirmière au port, s'apprête à partir pour son service.",
+        "Elle lui rappelle : « Le café est sur la table. Ne rate pas le train de 7 h 12. »",
+        "Akira, encore fatigué, répond : « Encore cinq minutes… »",
+        "La journée commence. Sur le trajet, Akira prend le train et retrouve Ren et Mira. Ren engage la conversation à propos du basket : « Tu as vu le match d'hier soir ? Cette année, c'est la ligue ! »",
+        "Les trois poursuivent leur journée au lycée. Pendant que Ren fait le pitre au club de basket, Mira remarque une affiche concernant le secteur ancien du port.",
+        "Les rumeurs circulent depuis quelque temps parmi les travailleurs du port. Certains parlent de changements inhabituels dans cette zone. Mais rien ne justifie encore, aux yeux de tous, une véritable inquiétude.",
+        "Plus tard, Darel VOSSAN, Prospecteur expérimenté, aperçoit un groupe de jeunes et les avertit à distance : « Pas aujourd'hui. Restez en ville. »",
+        "La mise en garde ne suffit pourtant pas à effacer la curiosité des trois amis. Le soir venu, Akira, Ren et Mira traversent le secteur ancien.",
+        "Au fil de leur progression, quelque chose change. Les trames semblent progressivement se vider. L'environnement devient inhabituellement calme.",
+        "Mira finit par exprimer son malaise : « Je ne le sens pas. Rentrons. » Akira, toujours tenté par la curiosité, répond : « Cinq minutes. On regarde, c'est tout. »",
+        "Puis vient le premier signe. Un bourdonnement. Des anneaux apparaissent sur l'eau. Les ombres s'étirent. Ren remarque lui aussi que quelque chose ne va pas : « Tu entends ça ? »",
+        "Le phénomène semble ensuite se dissiper. Pendant un instant, le soulagement paraît possible.",
+        "Mira observe la situation et comprend qu'il vaut mieux ne pas attendre davantage : « Ça se dissipe… Venez, partons. »",
+        "Mais l'anomalie n'a pas disparu. Elle apparaît derrière Mira et l'aspire.",
+        "Ren réagit immédiatement. Il se jette pour tenter de la retenir : « Mira ! Attrape ma main ! » Il disparaît à son tour.",
+        "Akira se précipite vers eux : « REN ! MIRA ! » Il est à son tour happé par le phénomène. L'Écho se manifeste dans une expérience qu'il ne comprend pas.",
+        "Lorsque les unités de l'Institut arrivent sur le secteur, le quai est déjà encerclé. L'anomalie provoque une explosion surnaturelle qui endommage une partie du port.",
+        "Akira perd progressivement connaissance. Sa dernière inquiétude reste celle de ses amis : « Où… sont-ils ? »",
+        "La page suivante est blanche. Une impression confuse apparaît : un plafond d'hôpital, encore flou.",
+        "L'histoire s'arrête sur cette image. Fin du chapitre 1. Le chapitre 2 commencera avec son réveil dans l'établissement de l'Institut."
+      ]
+    },
+    {
+      "kicker": "FIN DE LA PREMIÈRE PARTIE",
+      "title": "Une histoire qui commence par une absence",
+      "paragraphs": [
+        "Le monde a changé depuis l'Année 0. Les États se sont adaptés. Les institutions se sont organisées. Les capacités ont commencé à être étudiées et les expéditions ont ouvert de nouvelles perspectives.",
+        "Mais pour Akira, l'histoire ne commence pas par une ambition scientifique ou une volonté de découvrir le monde.",
+        "Elle commence par une absence.",
+        "Et c'est cette absence qui va progressivement l'entraîner bien au-delà de Valdéris."
+      ]
+    }
+  ]
 }
