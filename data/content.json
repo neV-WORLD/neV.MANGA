@@ -16,24 +16,69 @@
       "origin": "Valdéris · Vérénia",
       "role": "Personnage principal",
       "status": "Éveillé",
-      "summary": "Énergique, sociable, curieux et déterminé. Son courage peut parfois se transformer en précipitation.",
+      "summary": "Énergique, sociable, curieux, impulsif et protecteur. Sa persévérance est sa plus grande force ; son défaut est de confondre parfois courage et précipitation.",
       "ability": "Résonance d’appui",
-      "abilitySummary": "Établit brièvement un lien entre des points choisis, à condition d’un contact. La précision, le nombre de liens et la fatigue imposent des limites.",
-      "relations": "Fils de Tarek et Éliane Seï ; frère aîné de Noa Seï. Ami de Ren Tavian et Mira Celys.",
-      "visual": "Portrait manga fourni par l’auteur",
-      "image": "akira-sei"
+      "abilitySummary": "Après avoir touché deux points d’appui, il peut établir brièvement une liaison qui redistribue une partie d’un mouvement ou d’une contrainte déjà présente. Il ne crée pas de force et ne peut pas annuler une conséquence sans limite.",
+      "relations": "Fils de Tarek et Éliane Seï ; frère aîné de Noa. Ami de longue date de Ren Tavian et Mira Celys. Ses relations avec Darel, Elin, Iven et Soren évoluent au fil des expéditions.",
+      "visual": "Portrait manga disponible",
+      "image": "akira-sei",
+      "sections": [
+        {
+          "title": "Avant l’incident",
+          "text": "Akira grandit à Valdéris dans une famille présente, sans privilèges particuliers. Il va au lycée en train et retrouve régulièrement Ren et Mira. Il aime le basket et la compétition, sans être présenté comme le meilleur joueur : son énergie et sa volonté de recommencer comptent davantage que les résultats."
+        },
+        {
+          "title": "Personnalité",
+          "text": "Sociable, curieux, déterminé et protecteur, Akira masque parfois ses inquiétudes par l’humour ou l’action. Il supporte mal l’impuissance et peut agir avant d’avoir mesuré les conséquences. Son évolution ne doit pas le rendre froid ou solennel."
+        },
+        {
+          "title": "Rupture de Valdéris",
+          "text": "La disparition de Ren et Mira bouleverse son quotidien. Le terrain de basket, le trajet en train et les lieux partagés deviennent des rappels de leur absence. Même après avoir appris son Éveil à l’Institut, son premier objectif reste de retrouver ses amis."
+        },
+        {
+          "title": "Objectifs et évolution",
+          "text": "Il cherche d’abord à retrouver Ren et Mira, puis à comprendre l’incident et son propre Éveil. Il apprend à explorer sans mettre son équipe en danger, à prendre du recul et à comprendre que protéger quelqu’un ne signifie pas décider à sa place. Il devient un explorateur expérimenté, mais ne devient ni invincible ni dirigeant mondial."
+        },
+        {
+          "title": "Limites de la Résonance d’appui",
+          "text": "Le contact préalable avec les deux points est nécessaire. La liaison est brève ; une mauvaise sélection des points réduit la précision ; le nombre de liaisons reste limité. La concentration et la fatigue imposent des pauses. La capacité ne crée pas d’énergie et sa maîtrise ne la rend jamais illimitée."
+        }
+      ]
     },
     {
       "name": "Ren TAVIAN",
-      "age": "Âge à confirmer dans la fiche finale",
+      "age": "16 ans",
       "origin": "Valdéris · Vérénia",
       "role": "Personnage principal",
-      "status": "Éveillé",
-      "summary": "Ami d’Akira et de Mira. Sa trajectoire se poursuit après sa disparition et son adaptation à un nouvel environnement.",
+      "status": "Éveillé après sa disparition",
+      "summary": "Réfléchi, observateur, loyal et patient. Il cherche souvent à être fiable pour les autres, mais peut garder ses difficultés pour lui et assumer trop de responsabilités.",
       "ability": "Repère latent",
-      "abilitySummary": "Conserve une orientation sensorielle vers un lieu ou un objet choisi comme repère. Ce n’est ni une carte ni une vision.",
-      "relations": "Fils d’Eron et Selma Tavian ; frère cadet de Nilo Tavian. Ami d’Akira et Mira.",
-      "visual": "Portrait à intégrer"
+      "abilitySummary": "Le Repère latent lui donne une orientation sensorielle vers un lieu ou un objet qu’il a touché et consciemment choisi comme repère. Il ressent une direction et une distance approximative, jamais une carte ni une vision.",
+      "relations": "Fils d’Eron et Selma Tavian ; frère aîné de Nilo. Ami de longue date d’Akira et Mira. Basile devient un compagnon important après sa disparition.",
+      "visual": "Portrait manga disponible",
+      "image": "ren-tavian",
+      "sections": [
+        {
+          "title": "Famille et vie à Valdéris",
+          "text": "Ren grandit dans une famille qui valorise l’autonomie, le travail et la responsabilité. Son père, Eron, est technicien spécialisé dans les systèmes de transport urbain ; sa mère, Selma, travaille dans un établissement scolaire. Son frère cadet Nilo, âgé de douze ans au début, est plus bavard et démonstratif que lui."
+        },
+        {
+          "title": "Personnalité",
+          "text": "Ren observe avant de parler et n’aime pas attirer l’attention. Avec Akira, il se permet davantage de plaisanter et de se montrer compétitif. Il est loyal et patient, mais peut devenir méfiant, garder ses problèmes pour lui et accepter trop de responsabilités sans demander d’aide."
+        },
+        {
+          "title": "Parcours après la disparition",
+          "text": "Après sa disparition, Ren doit apprendre à vivre sans ses repères habituels. Il rencontre Basile ; leur relation commence par une coopération prudente, traverse des désaccords et évolue progressivement vers la confiance. Basile conserve un objectif personnel indépendant de Ren."
+        },
+        {
+          "title": "Relations et évolution",
+          "text": "Ren reste attaché à Akira et Mira, mais leurs retrouvailles ne peuvent pas simplement ramener leur ancienne relation à son état initial. Ren apprend à demander de l’aide, à choisir pour lui-même et à construire de nouveaux liens sans renier son passé."
+        },
+        {
+          "title": "Limites du Repère latent",
+          "text": "Ren doit toucher et choisir consciemment son repère. La distance réduit la précision ; les obstacles et les changements de terrain ne lui sont pas révélés ; le nombre de repères est limité et ils ne sont pas permanents. Sa capacité ne lui permet jamais de retrouver automatiquement Akira ou Mira."
+        }
+      ]
     },
     {
       "name": "Mira CELYS",
@@ -41,59 +86,178 @@
       "origin": "Valdéris · Vérénia",
       "role": "Personnage principal",
       "status": "Non-Éveillée",
-      "summary": "Observatrice, réfléchie, indépendante et déterminée. Elle enquête et avance par ses propres décisions ; ses interprétations peuvent parfois être erronées.",
-      "ability": "Aucune capacité surnaturelle établie",
-      "abilitySummary": "Son rôle repose sur l’observation, l’enquête, la négociation et son autonomie.",
-      "relations": "Fille de Yoren et Amara Celys ; cousine de Lina Celys. Amie d’Akira et Ren.",
-      "visual": "Portrait à intégrer"
+      "summary": "Observatrice, réfléchie, déterminée et indépendante. Elle remarque les contradictions, mais peut surestimer la justesse de ses interprétations.",
+      "ability": "Aucune capacité surnaturelle",
+      "abilitySummary": "Mira agit grâce à l’observation, au recoupement des témoignages, à la négociation et à l’organisation de ses propres recherches. Elle peut se tromper : son attention aux détails ne rend pas ses conclusions infaillibles.",
+      "relations": "Fille de Yoren et Amara Celys ; cousine de Lina Celys, qui occupe une place proche de celle d’une sœur. Amie de longue date d’Akira et Ren. Sava devient une alliée de son parcours indépendant.",
+      "visual": "Portrait manga disponible",
+      "image": "mira-celys",
+      "sections": [
+        {
+          "title": "Famille et environnement",
+          "text": "Mira grandit dans un environnement qui encourage la réflexion et l’expression personnelle. Son père, Yoren, travaille dans les infrastructures et la cartographie urbaine ; sa mère, Amara, enseigne et participe à des programmes éducatifs locaux. Sa cousine Lina, âgée de dix-sept ans, est très proche d’elle."
+        },
+        {
+          "title": "Personnalité",
+          "text": "Mira écoute les formulations, remarque les contradictions et cherche les raisons derrière les comportements. Elle n’est pas nécessairement timide : elle choisit ses moments pour parler. Elle peut s’entêter lorsqu’elle pense avoir raison et confondre parfois un détail pertinent avec une compréhension complète."
+        },
+        {
+          "title": "Rôle à Valdéris",
+          "text": "Dans le secteur portuaire, Mira est la première à suggérer de partir lorsque le phénomène semble avoir disparu. Ce choix révèle son rapport au risque et sa capacité à remarquer une anomalie dans l’ambiance du lieu ; elle n’est pas seulement un déclencheur de l’incident."
+        },
+        {
+          "title": "Parcours autonome",
+          "text": "Mira rencontre Sava, qui connaît les réseaux de relations locales et les échanges informels. Leur relation commence avec prudence et peut comporter des désaccords sur la manière d’obtenir une information ou sur le prix d’un compromis. Mira développe ainsi ses propres objectifs, sans être définie uniquement par son lien avec Akira et Ren."
+        },
+        {
+          "title": "Compétences et trajectoire",
+          "text": "Non-Éveillée, Mira progresse dans l’observation des comportements, le recoupement des documents et témoignages, la négociation et l’organisation autonome de ses recherches. Elle apprend à accepter qu’une observation juste peut conduire à une interprétation erronée et que toute décision comporte une part d’incertitude."
+        }
+      ]
+    },
+    {
+      "name": "Darel VOSSAN",
+      "age": "36 ans",
+      "origin": "Valdéris · Vérénia",
+      "role": "Personnage principal",
+      "status": "Non-Éveillé",
+      "summary": "Prospecteur expérimenté, calme et pragmatique. Exigeant dans la préparation, il doit apprendre à distinguer prudence et contrôle et à laisser les autres prendre des responsabilités.",
+      "ability": "Aucune capacité surnaturelle",
+      "abilitySummary": "Ses atouts sont la préparation, la logistique, la coordination des équipes, l’évaluation des contraintes et la lecture des risques.",
+      "relations": "Fils de Maren et Iria Vossan ; frère aîné de Léna. Ancien compagnon d’expédition d’Oren Tal. Il devient le mentor exigeant d’Akira.",
+      "visual": "Portrait manga disponible",
+      "image": "darel-vossan",
+      "sections": [
+        {
+          "title": "Origines et famille",
+          "text": "Darel grandit dans l’environnement portuaire de Valdéris. Son père, Maren, a été responsable d’équipe dans le transport portuaire ; sa mère, Iria, a occupé une fonction administrative dans une structure de transport. Sa sœur cadette Léna reste à développer."
+        },
+        {
+          "title": "Parcours professionnel",
+          "text": "Il commence dans la logistique et le transport. Il apprend à préparer des itinéraires, gérer du matériel, anticiper les contraintes, coordonner des équipes et évaluer les risques. Après l’Éveil, il se rapproche du réseau indépendant des Prospecteurs."
+        },
+        {
+          "title": "L’expédition de Lorn",
+          "text": "Plusieurs années avant le parcours d’Akira, Darel participe à une expédition difficile dans la zone de Lorn. Une équipe sous-estime les contraintes du terrain ; la mission est interrompue et plusieurs membres sont temporairement séparés. Oren Tal, compagnon de Darel, subit un accident et une longue rééducation. Darel estime qu’une meilleure préparation aurait pu éviter une partie de la situation."
+        },
+        {
+          "title": "Personnalité et relations",
+          "text": "Darel est calme, pragmatique, exigeant et parfois difficile à convaincre. Il possède un humour discret, mais peut confondre prudence et contrôle et tarder à déléguer. Il accepte Akira sous conditions, puis apprend à reconnaître sa persévérance sans excuser son imprudence."
+        },
+        {
+          "title": "Trajectoire",
+          "text": "Darel continue les expéditions et transmet son expérience. Il apprend progressivement à laisser ses compagnons prendre des responsabilités et reste un personnage important sans monopoliser les décisions."
+        }
+      ]
+    },
+    {
+      "name": "Elin DELYS",
+      "age": "25 ans",
+      "origin": "Montclair · Vérénia",
+      "role": "Personnage principal",
+      "status": "Non-Éveillée",
+      "summary": "Directe, organisée, indépendante, ambitieuse et exigeante. Spécialiste de terrain, elle revendique la valeur des compétences pratiques et veut diriger ses propres expéditions.",
+      "ability": "Aucune capacité surnaturelle",
+      "abilitySummary": "Ses compétences portent sur l’orientation, la préparation matérielle, l’évaluation du terrain, la sécurité pratique et la préparation des missions.",
+      "relations": "Fille de Joran et Sélia Delys ; sœur aînée de Milo. Ses désaccords professionnels avec Akira évoluent vers une reconnaissance mutuelle.",
+      "visual": "Portrait manga disponible",
+      "image": "elin-delys",
+      "sections": [
+        {
+          "title": "Famille et formation",
+          "text": "Son père, Joran, est technicien spécialisé dans les équipements de terrain. Sa mère, Sélia, enseigne dans un établissement technique et son frère cadet Milo suit une formation technique. Elin se forme à l’environnement, à l’orientation et aux interventions de terrain."
+        },
+        {
+          "title": "Personnalité",
+          "text": "Elin est directe, organisée, indépendante, ambitieuse et exigeante. Elle supporte mal l’improvisation évitable et n’aime pas répéter une consigne. Elle peut sembler froide, mais prend les responsabilités de l’équipe très au sérieux. Elle doit apprendre à déléguer."
+        },
+        {
+          "title": "Ambition",
+          "text": "Elle veut devenir responsable d’expédition et démontrer qu’une personne non-Éveillée peut diriger une mission complexe. Son objectif est aussi de faire reconnaître les compétences pratiques à leur juste valeur."
+        },
+        {
+          "title": "Relation avec Akira",
+          "text": "Akira représente d’abord le type de personne qui l’agace : enthousiaste, rapide et parfois imprudent. Elin apprend à distinguer l’improvisation dangereuse de l’adaptation pertinente ; Akira comprend que l’énergie ne remplace pas la préparation."
+        },
+        {
+          "title": "Trajectoire",
+          "text": "Elin devient progressivement capable de diriger ses propres équipes, de déléguer et de reconnaître les compétences d’autrui sans craindre de perdre sa propre valeur."
+        }
+      ]
+    },
+    {
+      "name": "Iven NORELL",
+      "age": "19 ans",
+      "origin": "Lumeris · Eldoria",
+      "role": "Personnage principal",
+      "status": "Éveillé",
+      "summary": "Méthodique, réservé, curieux et perfectionniste. Analyste de terrain, il cherche à distinguer les sensations, les mesures et les hypothèses.",
+      "ability": "Écho de structure",
+      "abilitySummary": "Par contact physique, Iven perçoit certaines vibrations traversant les matériaux et des variations de structure. Il peut détecter des cavités, des irrégularités et des vibrations inhabituelles, mais ne voit pas à travers les surfaces.",
+      "relations": "Fils d’Elias et Nadine Norell ; frère cadet de Lenn. Il apprend auprès d’Akira, Elin et Darel à relier intuition, théorie et expérience de terrain.",
+      "visual": "Portrait manga disponible",
+      "image": "iven-norell",
+      "sections": [
+        {
+          "title": "Famille et formation",
+          "text": "Son père, Elias, est ingénieur en structures et infrastructures ; sa mère, Nadine, travaille dans les archives scientifiques ; son frère aîné, Lenn, exerce dans une institution technique d’Eldoria. Iven suit une formation scientifique à Lumeris et s’intéresse aux matériaux, aux structures et aux phénomènes physiques."
+        },
+        {
+          "title": "Déclenchement de l’Éveil",
+          "text": "La base de travail du dossier situe son Éveil après un incident structurel dans un établissement qu’il fréquente. Il perçoit des vibrations inhabituelles avant les autres, sans obtenir pour autant une interprétation complète de la situation."
+        },
+        {
+          "title": "Personnalité",
+          "text": "Iven est méthodique, réservé, curieux et perfectionniste. Il supporte mal de présenter une conclusion lorsque les données lui semblent insuffisantes. Il apprend à prendre certaines décisions malgré l’incertitude et à reconnaître la valeur des observations de terrain."
+        },
+        {
+          "title": "Limites de l’Écho de structure",
+          "text": "Le contact physique est nécessaire. Le bruit réduit la précision et la distance dégrade les informations. Une utilisation prolongée provoque une fatigue sensorielle et des troubles de l’équilibre. Iven ne voit pas à travers les matériaux et ne sait pas automatiquement ce qui se trouve derrière une surface."
+        },
+        {
+          "title": "Trajectoire",
+          "text": "Il rejoint les Prospecteurs pour confronter ses connaissances aux observations réelles. Avec Akira, il découvre l’utilité de l’intuition ; avec Elin, le poids des contraintes pratiques ; avec Darel, la valeur de l’expérience. Il poursuit ses recherches sans prétendre abolir les limites de la connaissance."
+        }
+      ]
     },
     {
       "name": "Soren VEYRAN",
       "age": "16 ans",
       "origin": "Nocterre",
       "role": "Personnage principal",
-      "status": "Éveillé",
-      "summary": "Vigilant, déterminé, protecteur et prudent. Son expérience familiale nourrit sa méfiance, sans le réduire à un rôle de gardien.",
+      "status": "Éveillé · non déclaré",
+      "summary": "Vigilant, déterminé, protecteur et prudent. Il anticipe parfois tant de menaces qu’il peine à profiter des moments ordinaires.",
       "ability": "Dissipation résonante",
-      "abilitySummary": "Répartit une partie d’une contrainte reçue sur une surface touchée. Il s’agit d’une défense limitée, et non d’une annulation absolue.",
-      "relations": "Fils de Lysa Veyran ; frère cadet de Nila VEYRAN et neveu de Darven Veyran.",
-      "visual": "Portrait à intégrer"
-    },
-    {
-      "name": "Darel VOSSAN",
-      "age": "À préciser",
-      "origin": "À préciser",
-      "role": "Personnage principal",
-      "status": "Non-Éveillé",
-      "summary": "Prospecteur expérimenté, prudent et habitué à la logistique des expéditions. Il transmet son expérience puis apprend à laisser les autres prendre la tête.",
-      "ability": "Aucune capacité surnaturelle établie",
-      "abilitySummary": "Son expertise de terrain, sa préparation et son expérience sont ses principaux atouts.",
-      "relations": "Ancien compagnon d’expédition d’Oren TAL.",
-      "visual": "Portrait à intégrer"
-    },
-    {
-      "name": "Elin DELYS",
-      "age": "À préciser",
-      "origin": "À préciser",
-      "role": "Personnage principal",
-      "status": "Non-Éveillée",
-      "summary": "Rejoint l’équipe et développe ses compétences au fil des entraînements et des missions. Ses désaccords avec Akira participent à son évolution.",
-      "ability": "Aucune capacité surnaturelle établie",
-      "abilitySummary": "Compétences de terrain et progression par l’expérience.",
-      "relations": "Famille Delys mentionnée dans le dossier de consolidation.",
-      "visual": "Portrait à intégrer"
-    },
-    {
-      "name": "Iven NORELL",
-      "age": "À préciser",
-      "origin": "À préciser",
-      "role": "Personnage principal",
-      "status": "Éveillé",
-      "summary": "Profil scientifique qui apprend à relier ses connaissances théoriques aux contraintes du terrain et aux limites de sa capacité.",
-      "ability": "Écho de structure",
-      "abilitySummary": "Capacité à présenter selon la fiche détaillée validée ; limites et fatigue doivent être respectées.",
-      "relations": "Famille Norell mentionnée dans le dossier de consolidation.",
-      "visual": "Portrait à intégrer"
+      "abilitySummary": "La Dissipation résonante permet de répartir une partie d’une contrainte reçue sur une surface maintenue au contact. L’effet est défensif et limité : il n’annule pas l’impact et ne crée pas de bouclier absolu.",
+      "relations": "Fils de Lysa Veyran ; frère cadet de Nila et neveu de Darven. Nila et Darven vivent à l’étranger, séparément l’un de l’autre.",
+      "visual": "Portrait manga disponible",
+      "image": "soren-veyran",
+      "sections": [
+        {
+          "title": "Famille et situation à Nocterre",
+          "text": "Soren vit à Nocterre avec sa mère Lysa. Sa sœur aînée Nila et son oncle Darven sont des exilés vivant à l’étranger, mais dans des lieux distincts. Les informations fragmentaires, les déplacements difficiles et les inquiétudes familiales pèsent sur ses décisions."
+        },
+        {
+          "title": "Éveil et personnalité",
+          "text": "Soren s’est éveillé en protégeant un membre de sa famille. Il est vigilant, déterminé, protecteur et prudent. Il peut anticiper tant de menaces qu’il finit par perdre de vue les moments ordinaires. Selon la décision canonique du dossier, sa capacité ne laisse pas de trace visible et il n’est jamais déclaré à Nocterre ; Lysa le protège."
+        },
+        {
+          "title": "Méfiance et responsabilité",
+          "text": "Il se méfie d’un ancien collaborateur de l’OAI qui a changé de position après avoir découvert l’innocence d’une famille qu’il avait contribué à poursuivre. Le changement de cet homme ne garantit ni confiance ni pardon ; Soren conserve le droit de garder ses distances."
+        },
+        {
+          "title": "Rencontre avec Akira",
+          "text": "Akira agit spontanément et pose beaucoup de questions ; Soren connaît mieux les risques et les habitudes locales. Leur alliance se construit après des désaccords, lorsqu’ils comprennent que leurs expériences sont complémentaires."
+        },
+        {
+          "title": "Trajectoire",
+          "text": "Soren contribue à rendre visibles les conséquences humaines de l’isolement nocterrien. Il participe à la transformation de son pays sans devenir dirigeant ni héros officiel. Il reste lié à Nocterre tout en pouvant voyager."
+        },
+        {
+          "title": "Limites de la Dissipation résonante",
+          "text": "Le contact avec une surface capable de transmettre la contrainte est nécessaire. L’effet dure peu de temps ; protéger plusieurs personnes réduit la précision ; une utilisation prolongée provoque fatigue et perte de stabilité. Certaines surfaces ne permettent qu’une faible redistribution."
+        }
+      ]
     }
   ],
   "states": [
@@ -182,178 +346,533 @@
       "name": "Tarek SEÏ",
       "role": "Père d’Akira et de Noa",
       "note": "Entourage familial de Valdéris.",
-      "image": "tarek-sei"
+      "image": "tarek-sei",
+      "sections": [
+        {
+          "title": "Fonction et quotidien",
+          "text": "Tarek travaille dans un domaine civil lié à la maintenance et à la coordination technique portuaire. Il connaît l’activité du port, ses infrastructures et les changements de la ville."
+        },
+        {
+          "title": "Lien familial",
+          "text": "Il est le père d’Akira et de Noa. Les discussions avec Akira peuvent notamment porter sur le port et les transports."
+        }
+      ]
     },
     {
       "name": "Éliane SEÏ",
       "role": "Mère d’Akira et de Noa",
       "note": "Entourage familial de Valdéris.",
-      "image": "eliane-sei"
+      "image": "eliane-sei",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "L’Annexe A du dossier maître fixe sa fonction canonique : infirmière au port de Valdéris."
+        },
+        {
+          "title": "Lien familial et repère de continuité",
+          "text": "Éliane est la mère d’Akira et de Noa. Le dossier contient une ancienne description d’activité administrative indépendante ; la décision validée de l’Annexe A (16 novembre 2026) prévaut et retient la fonction d’infirmière au port."
+        }
+      ]
     },
     {
       "name": "Noa SEÏ",
       "role": "Petite sœur d’Akira",
-      "note": "Ancrage affectif et vie familiale."
+      "note": "Ancrage affectif et vie familiale.",
+      "age": "10 ans au début de l’histoire",
+      "sections": [
+        {
+          "title": "Personnalité et rôle",
+          "text": "Noa est la petite sœur d’Akira. Vive, bavarde et souvent taquine, elle apporte un ancrage quotidien à la famille Seï et rappelle à Akira sa vie en dehors des expéditions."
+        }
+      ]
     },
     {
       "name": "Eron TAVIAN",
       "role": "Père de Ren",
-      "note": "Entourage familial de Ren."
+      "note": "Entourage familial de Ren.",
+      "sections": [
+        {
+          "title": "Profession",
+          "text": "Eron est technicien spécialisé dans les systèmes de transport urbain."
+        },
+        {
+          "title": "Lien familial",
+          "text": "Il est le père de Ren et Nilo. Dans l’environnement familial Tavian, le travail, l’autonomie et la responsabilité occupent une place importante."
+        }
+      ]
     },
     {
       "name": "Selma TAVIAN",
       "role": "Mère de Ren",
-      "note": "Soutien et mémoire de la disparition."
+      "note": "Soutien et mémoire de la disparition.",
+      "sections": [
+        {
+          "title": "Profession et rôle",
+          "text": "Selma travaille dans un établissement scolaire. Elle représente un soutien familial et une présence importante après la disparition de Ren."
+        },
+        {
+          "title": "Lien familial",
+          "text": "Elle est la mère de Ren et Nilo."
+        }
+      ]
     },
     {
       "name": "Nilo TAVIAN",
       "role": "Frère cadet de Ren",
-      "note": "Relation fraternelle."
+      "note": "Relation fraternelle.",
+      "age": "12 ans au début de l’histoire",
+      "sections": [
+        {
+          "title": "Personnalité et rôle",
+          "text": "Nilo est le frère cadet de Ren. Plus bavard et démonstratif que son aîné, il partage avec lui une relation fraternelle faite de taquineries, de petites rivalités et d’une affection peu démonstrative."
+        }
+      ]
     },
     {
       "name": "Yoren CELYS",
       "role": "Père de Mira",
-      "note": "Infrastructures et cartographie urbaine."
+      "note": "Infrastructures et cartographie urbaine.",
+      "sections": [
+        {
+          "title": "Profession",
+          "text": "Yoren travaille dans les infrastructures et la cartographie urbaine."
+        },
+        {
+          "title": "Lien familial",
+          "text": "Il est le père de Mira. Son domaine professionnel place les cartes, les infrastructures et la compréhension de la ville dans l’environnement familial de sa fille."
+        }
+      ]
     },
     {
       "name": "Amara CELYS",
       "role": "Mère de Mira",
-      "note": "Enseignement et programmes éducatifs."
+      "note": "Enseignement et programmes éducatifs.",
+      "sections": [
+        {
+          "title": "Profession",
+          "text": "Amara est enseignante et participe à des programmes éducatifs locaux."
+        },
+        {
+          "title": "Lien familial",
+          "text": "Elle est la mère de Mira et contribue à un environnement familial qui encourage la réflexion et l’expression personnelle."
+        }
+      ]
     },
     {
       "name": "Lina CELYS",
       "role": "Cousine de Mira",
-      "note": "Lien proche, presque fraternel."
+      "note": "Lien proche, presque fraternel.",
+      "age": "17 ans au début de l’histoire",
+      "sections": [
+        {
+          "title": "Lien familial",
+          "text": "Lina est la cousine de Mira et occupe une place proche de celle d’une sœur. Leur proximité constitue un lien familial important pour Mira."
+        }
+      ]
     },
     {
       "name": "Lysa VEYRAN",
       "role": "Mère de Soren",
-      "note": "Enjeu central de la protection familiale."
+      "note": "Enjeu central de la protection familiale.",
+      "origin": "Nocterre",
+      "sections": [
+        {
+          "title": "Lien familial et protection",
+          "text": "Lysa est la mère de Soren et vit avec lui à Nocterre. Elle le protège et garde secret son Éveil : selon la décision validée du dossier, Soren n’est jamais déclaré aux autorités nocterriennes."
+        }
+      ]
     },
     {
       "name": "Nila VEYRAN",
       "role": "Sœur aînée de Soren",
-      "note": "Vit à l’étranger."
+      "note": "Vit à l’étranger.",
+      "origin": "Exilée à l’étranger · lieu à fixer",
+      "sections": [
+        {
+          "title": "Lien familial et situation",
+          "text": "Nila est la sœur aînée de Soren. Elle a quitté Nocterre et vit à l’étranger. Elle est distincte de Darven : les deux membres de la famille vivent séparément."
+        }
+      ]
     },
     {
       "name": "Darven VEYRAN",
       "role": "Oncle de Soren",
-      "note": "Vit à l’étranger, séparément de Nila."
+      "note": "Vit à l’étranger, séparément de Nila.",
+      "origin": "Exilé à l’étranger · lieu à fixer",
+      "sections": [
+        {
+          "title": "Lien familial et situation",
+          "text": "Darven est l’oncle de Soren. Il vit à l’étranger, séparément de Nila. Cette séparation est un élément établi du noyau familial Veyran."
+        }
+      ]
     },
     {
       "name": "Maren VOSSAN",
       "role": "Père de Darel",
-      "note": "Mémoire du travail portuaire."
+      "note": "Mémoire du travail portuaire.",
+      "sections": [
+        {
+          "title": "Parcours professionnel",
+          "text": "Maren, père de Darel, a été responsable d’équipe dans le transport portuaire. Son parcours fait partie de la mémoire familiale du travail portuaire."
+        }
+      ]
     },
     {
       "name": "Iria VOSSAN",
       "role": "Mère de Darel",
-      "note": "Ancrage familial et administratif."
+      "note": "Ancrage familial et administratif.",
+      "sections": [
+        {
+          "title": "Parcours professionnel",
+          "text": "Iria, mère de Darel, a occupé une fonction administrative dans une structure de transport. Elle constitue un ancrage familial lié au monde du transport."
+        }
+      ]
     },
     {
       "name": "Léna VOSSAN",
       "role": "Sœur cadette de Darel",
-      "note": "Lien familial hors expédition."
+      "note": "Lien familial hors expédition.",
+      "sections": [
+        {
+          "title": "Lien familial",
+          "text": "Léna est la sœur cadette de Darel. Le dossier laisse son parcours personnel à développer ; sa fonction connue est de rappeler à Darel qu’il conserve une vie familiale hors des expéditions."
+        }
+      ]
     },
     {
       "name": "Joran DELYS",
       "role": "Père de Elin",
-      "note": "Équipements et compétences pratiques."
+      "note": "Équipements et compétences pratiques.",
+      "sections": [
+        {
+          "title": "Profession et lien familial",
+          "text": "Joran est technicien spécialisé dans les équipements de terrain. Il est le père d’Elin et de Milo."
+        }
+      ]
     },
     {
       "name": "Sélia DELYS",
       "role": "Mère de Elin",
-      "note": "Formation et exigence."
+      "note": "Formation et exigence.",
+      "sections": [
+        {
+          "title": "Profession et lien familial",
+          "text": "Sélia enseigne dans un établissement technique. Elle est la mère d’Elin et de Milo ; la formation et l’exigence font partie de l’environnement familial Delys."
+        }
+      ]
     },
     {
       "name": "Milo DELYS",
       "role": "Frère cadet de Elin",
-      "note": "Lien familial et regard extérieur sur son ambition."
+      "note": "Lien familial et regard extérieur sur son ambition.",
+      "sections": [
+        {
+          "title": "Formation et lien familial",
+          "text": "Milo est le frère cadet d’Elin et suit une formation technique. Il offre un regard familial extérieur sur l’ambition et le parcours de sa sœur."
+        }
+      ]
     },
     {
       "name": "Elias NORELL",
       "role": "Père d’Iven",
-      "note": "Ingénierie des structures."
+      "note": "Ingénierie des structures.",
+      "origin": "Lumeris · Eldoria (environnement familial)",
+      "sections": [
+        {
+          "title": "Profession et lien familial",
+          "text": "Elias est ingénieur en structures et infrastructures. Il est le père d’Iven et de Lenn."
+        }
+      ]
     },
     {
       "name": "Nadine NORELL",
       "role": "Mère d’Iven",
-      "note": "Archives scientifiques."
+      "note": "Archives scientifiques.",
+      "origin": "Lumeris · Eldoria (environnement familial)",
+      "sections": [
+        {
+          "title": "Profession et lien familial",
+          "text": "Nadine travaille dans les archives scientifiques. Elle est la mère d’Iven et de Lenn."
+        }
+      ]
     },
     {
       "name": "Lenn NORELL",
       "role": "Frère aîné d’Iven",
-      "note": "Contact avec les institutions techniques."
+      "note": "Contact avec les institutions techniques.",
+      "origin": "Eldoria",
+      "sections": [
+        {
+          "title": "Profession et lien familial",
+          "text": "Lenn est le frère aîné d’Iven et exerce dans une institution technique d’Eldoria. Son parcours le met en contact avec les institutions techniques du pays."
+        }
+      ]
     },
     {
       "name": "Néria VALT",
       "role": "Chercheuse à Therys",
-      "note": "Compare des archives de manifestations."
+      "note": "Compare des archives de manifestations.",
+      "age": "31 ans (âge proposé)",
+      "origin": "Therys · Drakor",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Néria mène des recherches comparatives sur les manifestations à partir de données provenant de plusieurs États. Elle remarque que les institutions ne décrivent pas toujours les phénomènes selon les mêmes méthodes."
+        },
+        {
+          "title": "Personnalité et contradiction",
+          "text": "Méthodique et curieuse, elle supporte mal les conclusions non documentées. Elle peut toutefois sous-estimer les contraintes politiques et économiques."
+        },
+        {
+          "title": "Parcours",
+          "text": "Elle rencontre l’équipe dans les premiers arcs drakoriens. Son enjeu est de préserver son indépendance scientifique tout en comprenant que publier une donnée peut avoir des conséquences pour un territoire ou une communauté."
+        }
+      ]
     },
     {
       "name": "Odran KESS",
       "role": "Représentant d’un consortium industriel",
-      "note": "Négociations et contrats."
+      "note": "Négociations et contrats.",
+      "age": "43 ans (âge proposé)",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Odran représente un consortium industriel actif dans plusieurs régions. Il maîtrise les contrats, le financement et les négociations."
+        },
+        {
+          "title": "Position et contradiction",
+          "text": "Il estime que les découvertes financées par les entreprises doivent être encadrées par des accords précis. Il peut toutefois traiter les informations comme des actifs avant de considérer les communautés qui les ont produites."
+        },
+        {
+          "title": "Parcours et relation avec Darel",
+          "text": "Il entre dans l’histoire à Therys. Il peut financer une expédition puis s’opposer à la diffusion de ses résultats. Sa relation avec Darel repose sur la négociation et une méfiance professionnelle ; il n’est pas un antagoniste absolu."
+        }
+      ]
     },
     {
-      "name": "Sélène ORVA",
+      "name": "Sélène AYRAL",
       "role": "Médiatrice de Solméra",
-      "note": "Défend l’autonomie locale et les habitants."
+      "note": "Défend l’autonomie locale et les habitants.",
+      "age": "38 ans (âge proposé)",
+      "origin": "Solméra",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Sélène est médiatrice entre les habitants, les autorités régionales et les équipes extérieures."
+        },
+        {
+          "title": "Position",
+          "text": "Elle défend l’autonomie locale et la participation des habitants aux décisions concernant leur territoire. Elle n’est pas opposée à la recherche, mais refuse qu’une île soit traitée comme un simple terrain d’observation ou de prélèvement."
+        },
+        {
+          "title": "Parcours",
+          "text": "Dans l’arc des Territoires oubliés, elle oblige les protagonistes à négocier et à respecter les accords. Elle poursuit ensuite ses activités locales."
+        }
+      ]
     },
     {
       "name": "Tévan RHOS",
       "role": "Conservateur local du patrimoine",
-      "note": "Recoupe archives et témoignages."
+      "note": "Recoupe archives et témoignages.",
+      "age": "57 ans (âge proposé)",
+      "origin": "Solméra",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Tévan est conservateur local du patrimoine. Il rassemble des documents, registres, récits oraux et traces matérielles."
+        },
+        {
+          "title": "Méthode et personnalité",
+          "text": "Il sait que les archives peuvent être incomplètes, mal datées ou interprétées selon les intérêts d’une époque. Il distingue le document, le témoignage, la mémoire et l’hypothèse."
+        },
+        {
+          "title": "Parcours",
+          "text": "Il aide le groupe à comparer des témoignages contradictoires et transmet une partie de ses archives aux générations suivantes."
+        }
+      ]
     },
     {
       "name": "Edris HALLEN",
       "role": "Archiviste d’Eldoria",
-      "note": "Veille à l’intégrité documentaire."
+      "note": "Veille à l’intégrité documentaire.",
+      "age": "46 ans (âge proposé)",
+      "origin": "Eldoria",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Edris est archiviste spécialisé dans les documents historiques. Il croit aux procédures de vérification et à la préservation des documents."
+        },
+        {
+          "title": "Conflit et évolution",
+          "text": "Il découvre que certaines archives ont été classées de manière trop restrictive et que des erreurs administratives ont modifié leur interprétation. Son désaccord avec Liora Sen l’amène à comprendre que préserver un document ne signifie pas en contrôler l’accès."
+        },
+        {
+          "title": "Point à fixer",
+          "text": "Sa fonction exacte dans la hiérarchie institutionnelle d’Eldoria reste à harmoniser."
+        }
+      ]
     },
     {
       "name": "Liora SEN",
       "role": "Conservatrice du patrimoine",
-      "note": "Préservation et circulation des documents."
+      "note": "Préservation et circulation des documents.",
+      "age": "51 ans (âge proposé)",
+      "origin": "Eldoria",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Liora est conservatrice du patrimoine. Elle estime que certaines pièces doivent être protégées tant que leur authenticité, leur stabilité et leur contexte ne sont pas établis."
+        },
+        {
+          "title": "Personnalité et contradiction",
+          "text": "Sa prudence est légitime, mais elle peut devenir excessive. Elle craint qu’une publication trop rapide ne provoque une dégradation ou une exploitation."
+        },
+        {
+          "title": "Parcours",
+          "text": "Elle confronte Edris et l’équipe à la responsabilité scientifique. Elle doit apprendre à distinguer une restriction justifiée d’une confiscation de connaissance."
+        }
+      ]
     },
     {
       "name": "Marek ILVAN",
       "role": "Conseiller auprès des Éveillés",
-      "note": "Les capacités ne définissent pas la valeur d’une personne."
+      "note": "Les capacités ne définissent pas la valeur d’une personne.",
+      "age": "34 ans (âge proposé)",
+      "origin": "Eldoria",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Marek conseille et accompagne des personnes Éveillées aux capacités diverses. Il refuse de considérer un pouvoir comme une mesure de la valeur d’une personne."
+        },
+        {
+          "title": "Relation avec Akira",
+          "text": "Il peut aider Akira à comprendre certaines limites, mais ne devient pas son mentor principal."
+        },
+        {
+          "title": "Contradiction",
+          "text": "Sa difficulté est de ne pas laisser les protocoles institutionnels remplacer l’écoute individuelle."
+        }
+      ]
     },
     {
       "name": "Tess ARVEN",
       "role": "Jeune Éveillée",
-      "note": "Refuse d’être réduite à son statut."
+      "note": "Refuse d’être réduite à son statut.",
+      "age": "17 ans (âge proposé)",
+      "origin": "Eldoria",
+      "status": "Éveillée",
+      "sections": [
+        {
+          "title": "Fonction et situation",
+          "text": "Tess est une jeune Éveillée rencontrée lors des évaluations. Elle subit les attentes de son entourage, des institutions et de personnes intéressées par sa capacité."
+        },
+        {
+          "title": "Personnalité et trajectoire",
+          "text": "Elle refuse d’être réduite à son statut. Sa relation avec Akira repose sur une reconnaissance mutuelle, mais leurs objectifs restent distincts. Son parcours porte sur l’autonomie et le droit de construire une identité qui ne se limite pas à l’Éveil."
+        }
+      ]
     },
     {
       "name": "Varek SOL",
       "role": "Intermédiaire indépendant",
-      "note": "Courtier en information, sans loyauté exclusive connue."
+      "note": "Courtier en information, sans loyauté exclusive connue.",
+      "age": "40 ans (âge proposé)",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Varek est un intermédiaire indépendant qui connaît des réseaux de contact dans les milieux scientifiques, économiques et exploratoires. Il ne dépend pas d’une organisation unique."
+        },
+        {
+          "title": "Personnalité et contradiction",
+          "text": "Il peut fournir une information utile tout en travaillant pour plusieurs clients. Il croit parfois pouvoir contrôler les conséquences des informations qu’il transmet."
+        },
+        {
+          "title": "Parcours",
+          "text": "Il joue un rôle dans la découverte du Cercle sans en connaître tous les secrets. Il devient progressivement plus sélectif dans ses échanges et limite certaines activités clandestines."
+        }
+      ]
     },
     {
       "name": "Basile",
       "role": "Compagnon de route de Ren",
-      "note": "Participe à son adaptation et à son parcours."
+      "note": "Participe à son adaptation et à son parcours.",
+      "sections": [
+        {
+          "title": "Fonction dans le récit",
+          "text": "Basile est le premier allié important de Ren après sa disparition. Leur coopération commence par intérêt pratique et prudence, non par une amitié immédiate."
+        },
+        {
+          "title": "Relation et éléments à fixer",
+          "text": "Leur confiance se construit à travers des désaccords sur les risques, les priorités et les décisions. Son nom complet, son origine et son objectif personnel restent à définir ; le dossier propose plusieurs pistes sans en valider une."
+        }
+      ]
     },
     {
       "name": "Sava",
-      "role": "Compagnon de route de Mira",
-      "note": "Compétences relationnelles et négociation locale."
+      "role": "Compagne de route de Mira",
+      "note": "Compétences relationnelles et négociation locale.",
+      "sections": [
+        {
+          "title": "Fonction dans le récit",
+          "text": "Sava est une alliée et un contrepoint de Mira. Elle connaît les réseaux de relations locales et les échanges informels, et sait négocier."
+        },
+        {
+          "title": "Personnalité et éléments à fixer",
+          "text": "Elle n’est pas moralement parfaite : elle peut protéger une information parce qu’elle l’a promis ou parce qu’elle y trouve un intérêt. Son nom complet et son passé restent à définir."
+        }
+      ]
     },
     {
       "name": "Ena RHOV",
       "role": "Responsable d’une équipe de Prospecteurs concurrente",
-      "note": "Rivale professionnelle à l’occasion."
+      "note": "Rivale professionnelle à l’occasion.",
+      "age": "33 ans (âge proposé)",
+      "sections": [
+        {
+          "title": "Fonction",
+          "text": "Ena dirige une équipe concurrente de Prospecteurs."
+        },
+        {
+          "title": "Position et personnalité",
+          "text": "Elle croit à la préparation, à la discipline et à la clarté des contrats. Elle estime que Darel accorde parfois trop de liberté à Akira."
+        },
+        {
+          "title": "Parcours",
+          "text": "Elle peut être rivale, partenaire ou adversaire ponctuelle. Elle n’est pas hostile par principe et continue de diriger sa propre équipe."
+        }
+      ]
     },
     {
       "name": "Oren TAL",
       "role": "Ancien compagnon d’expédition de Darel",
-      "note": "Conséquence durable de l’expédition de Lorn."
+      "note": "Conséquence durable de l’expédition de Lorn.",
+      "sections": [
+        {
+          "title": "Lien avec Darel",
+          "text": "Oren est un ancien compagnon d’expédition de Darel. Lors de l’expédition de Lorn, il est victime d’un accident qui entraîne une longue rééducation."
+        },
+        {
+          "title": "Fonction narrative",
+          "text": "Son parcours représente une conséquence durable de cette expédition et rappelle pourquoi Darel accorde autant d’importance à la préparation."
+        }
+      ]
     },
     {
       "name": "Aren DRAYE",
       "role": "L’Inconnu",
-      "note": "Connaît le mécanisme central du déclenchement de l’Éveil humain, pas l’origine ultime de L’Écho."
+      "note": "Connaît le mécanisme central du déclenchement de l’Éveil humain, pas l’origine ultime de L’Écho.",
+      "ability": "Sourdine",
+      "abilitySummary": "Sa capacité peut interrompre temporairement la relation entre une personne Éveillée et L’Écho, empêchant l’utilisation de son pouvoir sans supprimer définitivement l’Éveil. L’effet reste limité et ne neutralise pas toutes les manifestations environnementales.",
+      "sections": [
+        {
+          "title": "Identité et rôle",
+          "text": "Aren est connu sous le nom de L’Inconnu. Il comprend le mécanisme central du déclenchement de l’Éveil humain, mais ne connaît pas l’origine ultime de L’Écho."
+        },
+        {
+          "title": "Sourdine et limites",
+          "text": "La proximité et la concentration sont nécessaires. L’effet est temporaire et ne concerne qu’un nombre limité de personnes ; les manifestations environnementales ne sont pas toutes neutralisées. Cette capacité demeure une anomalie personnelle et ne devient pas un outil reproductible par les protagonistes."
+        }
+      ]
     }
   ],
   "arcs": [
@@ -531,7 +1050,7 @@
       "members": [
         "Eron TAVIAN — père",
         "Selma TAVIAN — mère",
-        "Ren TAVIAN — fils",
+        "Ren TAVIAN — fils aîné",
         "Nilo TAVIAN — frère cadet de Ren"
       ],
       "summary": "La famille de Ren, marquée par sa disparition et ses conséquences."
@@ -564,8 +1083,8 @@
       "members": [
         "Maren VOSSAN — père de Darel",
         "Iria VOSSAN — mère de Darel",
-        "Léna VOSSAN — sœur cadette de Darel",
-        "Darel — membre de la famille"
+        "Darel VOSSAN — fils et frère aîné",
+        "Léna VOSSAN — sœur cadette de Darel"
       ],
       "summary": "Les proches de Darel, liés notamment au monde portuaire."
     },
@@ -573,10 +1092,10 @@
       "name": "Famille Delys",
       "place": "Localisation à préciser",
       "members": [
-        "Joran DELYS — père de Elin",
-        "Sélia DELYS — mère de Elin",
-        "Elin — membre de la famille",
-        "Milo DELYS — frère cadet de Elin"
+        "Joran DELYS — père d’Elin",
+        "Sélia DELYS — mère d’Elin",
+        "Elin DELYS — fille et sœur aînée",
+        "Milo DELYS — frère cadet d’Elin"
       ],
       "summary": "L’entourage familial de Elin et son rapport à la formation et aux compétences pratiques."
     },
@@ -586,7 +1105,7 @@
       "members": [
         "Elias NORELL — père d’Iven",
         "Nadine NORELL — mère d’Iven",
-        "Iven — membre de la famille",
+        "Iven NORELL — fils et frère cadet",
         "Lenn NORELL — frère aîné d’Iven"
       ],
       "summary": "Une famille liée à l’ingénierie des structures et aux archives scientifiques."
