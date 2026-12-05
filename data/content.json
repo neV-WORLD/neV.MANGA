@@ -1,1599 +1,1604 @@
 {
-  "project": {
-    "title": "PROJECT: BEYOND",
-    "subtitle": "Un monde contemporain bouleversé par l’Éveil",
-    "genre": "Aventure · Fantastique · Exploration · Mystère",
-    "status": "Développement narratif",
-    "summary": "Sur Néréth, l’Éveil a transformé le monde sans le faire s’effondrer. Cinq États adaptent leurs sociétés à l’apparition de manifestations surnaturelles, tandis que des individus tentent de comprendre les conséquences de ce bouleversement.",
-    "world": "Néréth",
-    "event": "L’Éveil — année 0",
-    "notes": "L’origine ultime de L’Écho demeure inconnue. Les informations de cette fiche distinguent les éléments établis des pistes encore ouvertes."
+ "project": {
+  "title": "PROJECT: BEYOND",
+  "subtitle": "Un monde contemporain bouleversé par l’Éveil",
+  "genre": "Aventure · Fantastique · Exploration · Mystère",
+  "status": "Développement narratif",
+  "summary": "Sur Néréth, l’Éveil a transformé le monde sans le faire s’effondrer. Cinq États adaptent leurs sociétés à l’apparition de manifestations surnaturelles, tandis que des individus tentent de comprendre les conséquences de ce bouleversement.",
+  "world": "Néréth",
+  "event": "L’Éveil — année 0",
+  "notes": "L’origine ultime de L’Écho demeure inconnue. Les informations de cette fiche distinguent les éléments établis des pistes encore ouvertes."
+ },
+ "characters": [
+  {
+   "name": "Akira SEÏ",
+   "age": "16 ans",
+   "origin": "Valdéris · Vérénia",
+   "role": "Personnage principal",
+   "status": "Éveillé",
+   "summary": "Énergique, sociable, curieux, impulsif et protecteur. Sa persévérance est sa plus grande force ; son défaut est de confondre parfois courage et précipitation.",
+   "ability": "Résonance d’appui",
+   "abilitySummary": "Après avoir touché deux points d’appui, il peut établir brièvement une liaison qui redistribue une partie d’un mouvement ou d’une contrainte déjà présente. Il ne crée pas de force et ne peut pas annuler une conséquence sans limite.",
+   "relations": "Fils de Tarek et Éliane Seï ; frère aîné de Noa. Ami de longue date de Ren Tavian et Mira Celys. Ses relations avec Darel, Elin, Iven et Soren évoluent au fil des expéditions.",
+   "visual": "Portrait manga disponible",
+   "image": "akira-sei",
+   "sections": [
+    {
+     "title": "Avant l’incident",
+     "text": "Akira grandit à Valdéris dans une famille présente, sans privilèges particuliers. Il va au lycée en train et retrouve régulièrement Ren et Mira. Il aime le basket et la compétition, sans être présenté comme le meilleur joueur : son énergie et sa volonté de recommencer comptent davantage que les résultats."
+    },
+    {
+     "title": "Personnalité",
+     "text": "Sociable, curieux, déterminé et protecteur, Akira masque parfois ses inquiétudes par l’humour ou l’action. Il supporte mal l’impuissance et peut agir avant d’avoir mesuré les conséquences. Son évolution ne doit pas le rendre froid ou solennel."
+    },
+    {
+     "title": "Rupture de Valdéris",
+     "text": "La disparition de Ren et Mira bouleverse son quotidien. Le terrain de basket, le trajet en train et les lieux partagés deviennent des rappels de leur absence. Même après avoir appris son Éveil à l’Institut, son premier objectif reste de retrouver ses amis."
+    },
+    {
+     "title": "Objectifs et évolution",
+     "text": "Il cherche d’abord à retrouver Ren et Mira, puis à comprendre l’incident et son propre Éveil. Il apprend à explorer sans mettre son équipe en danger, à prendre du recul et à comprendre que protéger quelqu’un ne signifie pas décider à sa place. Il devient un explorateur expérimenté, mais ne devient ni invincible ni dirigeant mondial."
+    },
+    {
+     "title": "Limites de la Résonance d’appui",
+     "text": "Le contact préalable avec les deux points est nécessaire. La liaison est brève ; une mauvaise sélection des points réduit la précision ; le nombre de liaisons reste limité. La concentration et la fatigue imposent des pauses. La capacité ne crée pas d’énergie et sa maîtrise ne la rend jamais illimitée."
+    }
+   ]
   },
-  "characters": [
+  {
+   "name": "Ren TAVIAN",
+   "age": "16 ans",
+   "origin": "Valdéris · Vérénia",
+   "role": "Personnage principal",
+   "status": "Éveillé après sa disparition",
+   "summary": "Réfléchi, observateur, loyal et patient. Il cherche souvent à être fiable pour les autres, mais peut garder ses difficultés pour lui et assumer trop de responsabilités.",
+   "ability": "Repère latent",
+   "abilitySummary": "Le Repère latent lui donne une orientation sensorielle vers un lieu ou un objet qu’il a touché et consciemment choisi comme repère. Il ressent une direction et une distance approximative, jamais une carte ni une vision.",
+   "relations": "Fils d’Eron et Selma Tavian ; frère aîné de Nilo. Ami de longue date d’Akira et Mira. Basile devient un compagnon important après sa disparition.",
+   "visual": "Portrait manga disponible",
+   "image": "ren-tavian",
+   "sections": [
     {
-      "name": "Akira SEÏ",
-      "age": "16 ans",
-      "origin": "Valdéris · Vérénia",
-      "role": "Personnage principal",
-      "status": "Éveillé",
-      "summary": "Énergique, sociable, curieux, impulsif et protecteur. Sa persévérance est sa plus grande force ; son défaut est de confondre parfois courage et précipitation.",
-      "ability": "Résonance d’appui",
-      "abilitySummary": "Après avoir touché deux points d’appui, il peut établir brièvement une liaison qui redistribue une partie d’un mouvement ou d’une contrainte déjà présente. Il ne crée pas de force et ne peut pas annuler une conséquence sans limite.",
-      "relations": "Fils de Tarek et Éliane Seï ; frère aîné de Noa. Ami de longue date de Ren Tavian et Mira Celys. Ses relations avec Darel, Elin, Iven et Soren évoluent au fil des expéditions.",
-      "visual": "Portrait manga disponible",
-      "image": "akira-sei",
-      "sections": [
-        {
-          "title": "Avant l’incident",
-          "text": "Akira grandit à Valdéris dans une famille présente, sans privilèges particuliers. Il va au lycée en train et retrouve régulièrement Ren et Mira. Il aime le basket et la compétition, sans être présenté comme le meilleur joueur : son énergie et sa volonté de recommencer comptent davantage que les résultats."
-        },
-        {
-          "title": "Personnalité",
-          "text": "Sociable, curieux, déterminé et protecteur, Akira masque parfois ses inquiétudes par l’humour ou l’action. Il supporte mal l’impuissance et peut agir avant d’avoir mesuré les conséquences. Son évolution ne doit pas le rendre froid ou solennel."
-        },
-        {
-          "title": "Rupture de Valdéris",
-          "text": "La disparition de Ren et Mira bouleverse son quotidien. Le terrain de basket, le trajet en train et les lieux partagés deviennent des rappels de leur absence. Même après avoir appris son Éveil à l’Institut, son premier objectif reste de retrouver ses amis."
-        },
-        {
-          "title": "Objectifs et évolution",
-          "text": "Il cherche d’abord à retrouver Ren et Mira, puis à comprendre l’incident et son propre Éveil. Il apprend à explorer sans mettre son équipe en danger, à prendre du recul et à comprendre que protéger quelqu’un ne signifie pas décider à sa place. Il devient un explorateur expérimenté, mais ne devient ni invincible ni dirigeant mondial."
-        },
-        {
-          "title": "Limites de la Résonance d’appui",
-          "text": "Le contact préalable avec les deux points est nécessaire. La liaison est brève ; une mauvaise sélection des points réduit la précision ; le nombre de liaisons reste limité. La concentration et la fatigue imposent des pauses. La capacité ne crée pas d’énergie et sa maîtrise ne la rend jamais illimitée."
-        }
-      ]
+     "title": "Famille et vie à Valdéris",
+     "text": "Ren grandit dans une famille qui valorise l’autonomie, le travail et la responsabilité. Son père, Eron, est technicien spécialisé dans les systèmes de transport urbain ; sa mère, Selma, travaille dans un établissement scolaire. Son frère cadet Nilo, âgé de douze ans au début, est plus bavard et démonstratif que lui."
     },
     {
-      "name": "Ren TAVIAN",
-      "age": "16 ans",
-      "origin": "Valdéris · Vérénia",
-      "role": "Personnage principal",
-      "status": "Éveillé après sa disparition",
-      "summary": "Réfléchi, observateur, loyal et patient. Il cherche souvent à être fiable pour les autres, mais peut garder ses difficultés pour lui et assumer trop de responsabilités.",
-      "ability": "Repère latent",
-      "abilitySummary": "Le Repère latent lui donne une orientation sensorielle vers un lieu ou un objet qu’il a touché et consciemment choisi comme repère. Il ressent une direction et une distance approximative, jamais une carte ni une vision.",
-      "relations": "Fils d’Eron et Selma Tavian ; frère aîné de Nilo. Ami de longue date d’Akira et Mira. Basile devient un compagnon important après sa disparition.",
-      "visual": "Portrait manga disponible",
-      "image": "ren-tavian",
-      "sections": [
-        {
-          "title": "Famille et vie à Valdéris",
-          "text": "Ren grandit dans une famille qui valorise l’autonomie, le travail et la responsabilité. Son père, Eron, est technicien spécialisé dans les systèmes de transport urbain ; sa mère, Selma, travaille dans un établissement scolaire. Son frère cadet Nilo, âgé de douze ans au début, est plus bavard et démonstratif que lui."
-        },
-        {
-          "title": "Personnalité",
-          "text": "Ren observe avant de parler et n’aime pas attirer l’attention. Avec Akira, il se permet davantage de plaisanter et de se montrer compétitif. Il est loyal et patient, mais peut devenir méfiant, garder ses problèmes pour lui et accepter trop de responsabilités sans demander d’aide."
-        },
-        {
-          "title": "Parcours après la disparition",
-          "text": "Après sa disparition, Ren doit apprendre à vivre sans ses repères habituels. Il rencontre Basile ; leur relation commence par une coopération prudente, traverse des désaccords et évolue progressivement vers la confiance. Basile conserve un objectif personnel indépendant de Ren."
-        },
-        {
-          "title": "Relations et évolution",
-          "text": "Ren reste attaché à Akira et Mira, mais leurs retrouvailles ne peuvent pas simplement ramener leur ancienne relation à son état initial. Ren apprend à demander de l’aide, à choisir pour lui-même et à construire de nouveaux liens sans renier son passé."
-        },
-        {
-          "title": "Limites du Repère latent",
-          "text": "Ren doit toucher et choisir consciemment son repère. La distance réduit la précision ; les obstacles et les changements de terrain ne lui sont pas révélés ; le nombre de repères est limité et ils ne sont pas permanents. Sa capacité ne lui permet jamais de retrouver automatiquement Akira ou Mira."
-        }
-      ]
+     "title": "Personnalité",
+     "text": "Ren observe avant de parler et n’aime pas attirer l’attention. Avec Akira, il se permet davantage de plaisanter et de se montrer compétitif. Il est loyal et patient, mais peut devenir méfiant, garder ses problèmes pour lui et accepter trop de responsabilités sans demander d’aide."
     },
     {
-      "name": "Mira CELYS",
-      "age": "16 ans",
-      "origin": "Valdéris · Vérénia",
-      "role": "Personnage principal",
-      "status": "Non-Éveillée",
-      "summary": "Observatrice, réfléchie, déterminée et indépendante. Elle remarque les contradictions, mais peut surestimer la justesse de ses interprétations.",
-      "ability": "Aucune capacité surnaturelle",
-      "abilitySummary": "Mira agit grâce à l’observation, au recoupement des témoignages, à la négociation et à l’organisation de ses propres recherches. Elle peut se tromper : son attention aux détails ne rend pas ses conclusions infaillibles.",
-      "relations": "Fille de Yoren et Amara Celys ; cousine de Lina Celys, qui occupe une place proche de celle d’une sœur. Amie de longue date d’Akira et Ren. Sava devient une alliée de son parcours indépendant.",
-      "visual": "Portrait manga disponible",
-      "image": "mira-celys",
-      "sections": [
-        {
-          "title": "Famille et environnement",
-          "text": "Mira grandit dans un environnement qui encourage la réflexion et l’expression personnelle. Son père, Yoren, travaille dans les infrastructures et la cartographie urbaine ; sa mère, Amara, enseigne et participe à des programmes éducatifs locaux. Sa cousine Lina, âgée de dix-sept ans, est très proche d’elle."
-        },
-        {
-          "title": "Personnalité",
-          "text": "Mira écoute les formulations, remarque les contradictions et cherche les raisons derrière les comportements. Elle n’est pas nécessairement timide : elle choisit ses moments pour parler. Elle peut s’entêter lorsqu’elle pense avoir raison et confondre parfois un détail pertinent avec une compréhension complète."
-        },
-        {
-          "title": "Rôle à Valdéris",
-          "text": "Dans le secteur portuaire, Mira est la première à suggérer de partir lorsque le phénomène semble avoir disparu. Ce choix révèle son rapport au risque et sa capacité à remarquer une anomalie dans l’ambiance du lieu ; elle n’est pas seulement un déclencheur de l’incident."
-        },
-        {
-          "title": "Parcours autonome",
-          "text": "Mira rencontre Sava, qui connaît les réseaux de relations locales et les échanges informels. Leur relation commence avec prudence et peut comporter des désaccords sur la manière d’obtenir une information ou sur le prix d’un compromis. Mira développe ainsi ses propres objectifs, sans être définie uniquement par son lien avec Akira et Ren."
-        },
-        {
-          "title": "Compétences et trajectoire",
-          "text": "Non-Éveillée, Mira progresse dans l’observation des comportements, le recoupement des documents et témoignages, la négociation et l’organisation autonome de ses recherches. Elle apprend à accepter qu’une observation juste peut conduire à une interprétation erronée et que toute décision comporte une part d’incertitude."
-        }
-      ]
+     "title": "Parcours après la disparition",
+     "text": "Après sa disparition, Ren doit apprendre à vivre sans ses repères habituels. Il rencontre Basile ; leur relation commence par une coopération prudente, traverse des désaccords et évolue progressivement vers la confiance. Basile conserve un objectif personnel indépendant de Ren."
     },
     {
-      "name": "Darel VOSSAN",
-      "age": "36 ans",
-      "origin": "Valdéris · Vérénia",
-      "role": "Personnage principal",
-      "status": "Non-Éveillé",
-      "summary": "Prospecteur expérimenté, calme et pragmatique. Exigeant dans la préparation, il doit apprendre à distinguer prudence et contrôle et à laisser les autres prendre des responsabilités.",
-      "ability": "Aucune capacité surnaturelle",
-      "abilitySummary": "Ses atouts sont la préparation, la logistique, la coordination des équipes, l’évaluation des contraintes et la lecture des risques.",
-      "relations": "Fils de Maren et Iria Vossan ; frère aîné de Léna. Ancien compagnon d’expédition d’Oren Tal. Il devient le mentor exigeant d’Akira.",
-      "visual": "Portrait manga disponible",
-      "image": "darel-vossan",
-      "sections": [
-        {
-          "title": "Origines et famille",
-          "text": "Darel grandit dans l’environnement portuaire de Valdéris. Son père, Maren, a été responsable d’équipe dans le transport portuaire ; sa mère, Iria, a occupé une fonction administrative dans une structure de transport. Sa sœur cadette Léna reste à développer."
-        },
-        {
-          "title": "Parcours professionnel",
-          "text": "Il commence dans la logistique et le transport. Il apprend à préparer des itinéraires, gérer du matériel, anticiper les contraintes, coordonner des équipes et évaluer les risques. Après l’Éveil, il se rapproche du réseau indépendant des Prospecteurs."
-        },
-        {
-          "title": "L’expédition de Lorn",
-          "text": "Plusieurs années avant le parcours d’Akira, Darel participe à une expédition difficile dans la zone de Lorn. Une équipe sous-estime les contraintes du terrain ; la mission est interrompue et plusieurs membres sont temporairement séparés. Oren Tal, compagnon de Darel, subit un accident et une longue rééducation. Darel estime qu’une meilleure préparation aurait pu éviter une partie de la situation."
-        },
-        {
-          "title": "Personnalité et relations",
-          "text": "Darel est calme, pragmatique, exigeant et parfois difficile à convaincre. Il possède un humour discret, mais peut confondre prudence et contrôle et tarder à déléguer. Il accepte Akira sous conditions, puis apprend à reconnaître sa persévérance sans excuser son imprudence."
-        },
-        {
-          "title": "Trajectoire",
-          "text": "Darel continue les expéditions et transmet son expérience. Il apprend progressivement à laisser ses compagnons prendre des responsabilités et reste un personnage important sans monopoliser les décisions."
-        }
-      ]
+     "title": "Relations et évolution",
+     "text": "Ren reste attaché à Akira et Mira, mais leurs retrouvailles ne peuvent pas simplement ramener leur ancienne relation à son état initial. Ren apprend à demander de l’aide, à choisir pour lui-même et à construire de nouveaux liens sans renier son passé."
     },
     {
-      "name": "Elin DELYS",
-      "age": "25 ans",
-      "origin": "Montclair · Vérénia",
-      "role": "Personnage principal",
-      "status": "Non-Éveillée",
-      "summary": "Directe, organisée, indépendante, ambitieuse et exigeante. Spécialiste de terrain, elle revendique la valeur des compétences pratiques et veut diriger ses propres expéditions.",
-      "ability": "Aucune capacité surnaturelle",
-      "abilitySummary": "Ses compétences portent sur l’orientation, la préparation matérielle, l’évaluation du terrain, la sécurité pratique et la préparation des missions.",
-      "relations": "Fille de Joran et Sélia Delys ; sœur aînée de Milo. Ses désaccords professionnels avec Akira évoluent vers une reconnaissance mutuelle.",
-      "visual": "Portrait manga disponible",
-      "image": "elin-delys",
-      "sections": [
-        {
-          "title": "Famille et formation",
-          "text": "Son père, Joran, est technicien spécialisé dans les équipements de terrain. Sa mère, Sélia, enseigne dans un établissement technique et son frère cadet Milo suit une formation technique. Elin se forme à l’environnement, à l’orientation et aux interventions de terrain."
-        },
-        {
-          "title": "Personnalité",
-          "text": "Elin est directe, organisée, indépendante, ambitieuse et exigeante. Elle supporte mal l’improvisation évitable et n’aime pas répéter une consigne. Elle peut sembler froide, mais prend les responsabilités de l’équipe très au sérieux. Elle doit apprendre à déléguer."
-        },
-        {
-          "title": "Ambition",
-          "text": "Elle veut devenir responsable d’expédition et démontrer qu’une personne non-Éveillée peut diriger une mission complexe. Son objectif est aussi de faire reconnaître les compétences pratiques à leur juste valeur."
-        },
-        {
-          "title": "Relation avec Akira",
-          "text": "Akira représente d’abord le type de personne qui l’agace : enthousiaste, rapide et parfois imprudent. Elin apprend à distinguer l’improvisation dangereuse de l’adaptation pertinente ; Akira comprend que l’énergie ne remplace pas la préparation."
-        },
-        {
-          "title": "Trajectoire",
-          "text": "Elin devient progressivement capable de diriger ses propres équipes, de déléguer et de reconnaître les compétences d’autrui sans craindre de perdre sa propre valeur."
-        }
-      ],
-      "height": "1,68 m"
-    },
-    {
-      "name": "Iven NORELL",
-      "age": "19 ans",
-      "origin": "Lumeris · Eldoria",
-      "role": "Personnage principal",
-      "status": "Éveillé",
-      "summary": "Méthodique, réservé, curieux et perfectionniste. Analyste de terrain, il cherche à distinguer les sensations, les mesures et les hypothèses.",
-      "ability": "Écho de Structure",
-      "abilitySummary": "Par contact physique, Iven perçoit certaines vibrations traversant les matériaux et des variations de structure. Il peut détecter des cavités, des irrégularités et des vibrations inhabituelles, mais ne voit pas à travers les surfaces.",
-      "relations": "Fils d’Elias et Nadine Norell ; frère cadet de Lenn. Il apprend auprès d’Akira, Elin et Darel à relier intuition, théorie et expérience de terrain.",
-      "visual": "Portrait manga disponible",
-      "image": "iven-norell",
-      "sections": [
-        {
-          "title": "Famille et formation",
-          "text": "Son père, Elias, est ingénieur en structures et infrastructures ; sa mère, Nadine, travaille dans les archives scientifiques ; son frère aîné, Lenn, exerce dans une institution technique d’Eldoria. Iven suit une formation scientifique à Lumeris et s’intéresse aux matériaux, aux structures et aux phénomènes physiques."
-        },
-        {
-          "title": "Déclenchement de l’Éveil",
-          "text": "La base de travail du dossier situe son Éveil après un incident structurel dans un établissement qu’il fréquente. Il perçoit des vibrations inhabituelles avant les autres, sans obtenir pour autant une interprétation complète de la situation."
-        },
-        {
-          "title": "Personnalité",
-          "text": "Iven est méthodique, réservé, curieux et perfectionniste. Il supporte mal de présenter une conclusion lorsque les données lui semblent insuffisantes. Il apprend à prendre certaines décisions malgré l’incertitude et à reconnaître la valeur des observations de terrain."
-        },
-        {
-          "title": "Limites de l’Écho de structure",
-          "text": "Le contact physique est nécessaire. Le bruit réduit la précision et la distance dégrade les informations. Une utilisation prolongée provoque une fatigue sensorielle et des troubles de l’équilibre. Iven ne voit pas à travers les matériaux et ne sait pas automatiquement ce qui se trouve derrière une surface."
-        },
-        {
-          "title": "Trajectoire",
-          "text": "Il rejoint les Prospecteurs pour confronter ses connaissances aux observations réelles. Avec Akira, il découvre l’utilité de l’intuition ; avec Elin, le poids des contraintes pratiques ; avec Darel, la valeur de l’expérience. Il poursuit ses recherches sans prétendre abolir les limites de la connaissance."
-        }
-      ],
-      "height": "1,70 m"
-    },
-    {
-      "name": "Soren VEYRAN",
-      "age": "16 ans",
-      "origin": "Nocterre",
-      "role": "Personnage principal",
-      "status": "Éveillé · non déclaré",
-      "summary": "Vigilant, déterminé, protecteur et prudent. Il anticipe parfois tant de menaces qu’il peine à profiter des moments ordinaires.",
-      "ability": "Dissipation résonante",
-      "abilitySummary": "La Dissipation résonante permet de répartir une partie d’une contrainte reçue sur une surface maintenue au contact. L’effet est défensif et limité : il n’annule pas l’impact et ne crée pas de bouclier absolu.",
-      "relations": "Fils de Lysa Veyran ; frère cadet de Nila et neveu de Darven. Nila et Darven vivent à l’étranger, séparément l’un de l’autre.",
-      "visual": "Portrait manga disponible",
-      "image": "soren-veyran",
-      "sections": [
-        {
-          "title": "Famille et situation à Nocterre",
-          "text": "Soren vit à Nocterre avec sa mère Lysa. Sa sœur aînée Nila et son oncle Darven sont des exilés vivant à l’étranger, mais dans des lieux distincts. Les informations fragmentaires, les déplacements difficiles et les inquiétudes familiales pèsent sur ses décisions."
-        },
-        {
-          "title": "Éveil et personnalité",
-          "text": "Soren s’est éveillé en protégeant un membre de sa famille. Il est vigilant, déterminé, protecteur et prudent. Il peut anticiper tant de menaces qu’il finit par perdre de vue les moments ordinaires. Selon la décision canonique du dossier, sa capacité ne laisse pas de trace visible et il n’est jamais déclaré à Nocterre ; Lysa le protège."
-        },
-        {
-          "title": "Méfiance et responsabilité",
-          "text": "Il se méfie d’un ancien collaborateur de l’OAI qui a changé de position après avoir découvert l’innocence d’une famille qu’il avait contribué à poursuivre. Le changement de cet homme ne garantit ni confiance ni pardon ; Soren conserve le droit de garder ses distances."
-        },
-        {
-          "title": "Rencontre avec Akira",
-          "text": "Akira agit spontanément et pose beaucoup de questions ; Soren connaît mieux les risques et les habitudes locales. Leur alliance se construit après des désaccords, lorsqu’ils comprennent que leurs expériences sont complémentaires."
-        },
-        {
-          "title": "Trajectoire",
-          "text": "Soren contribue à rendre visibles les conséquences humaines de l’isolement nocterrien. Il participe à la transformation de son pays sans devenir dirigeant ni héros officiel. Il reste lié à Nocterre tout en pouvant voyager."
-        },
-        {
-          "title": "Limites de la Dissipation résonante",
-          "text": "Le contact avec une surface capable de transmettre la contrainte est nécessaire. L’effet dure peu de temps ; protéger plusieurs personnes réduit la précision ; une utilisation prolongée provoque fatigue et perte de stabilité. Certaines surfaces ne permettent qu’une faible redistribution."
-        }
-      ],
-      "height": "1,76 m"
+     "title": "Limites du Repère latent",
+     "text": "Ren doit toucher et choisir consciemment son repère. La distance réduit la précision ; les obstacles et les changements de terrain ne lui sont pas révélés ; le nombre de repères est limité et ils ne sont pas permanents. Sa capacité ne lui permet jamais de retrouver automatiquement Akira ou Mira."
     }
-  ],
-  "states": [
-    {
-      "name": "Vérénia",
-      "capital": "Aurélys",
-      "identity": "Puissance commerciale et maritime de l’ouest, organisée autour d’une vallée fluviale.",
-      "centres": "Valdéris · Montclair",
-      "regions": "Aurélys · Valdéris · Erynd · Liorane · Valmore",
-      "note": "Le fleuve Auréon relie les Monts d’Erynd à l’estuaire de Valdéris.",
-      "population": "17,0 M"
-    },
-    {
-      "name": "Drakor",
-      "capital": "Karsen",
-      "identity": "État de direction industrielle, articulant pouvoir politique, défense et intérêts industriels.",
-      "centres": "Brask · Therys · Rhovak · Belkor",
-      "regions": "Karsen · Varkhane · Brask · Therys · Dornel",
-      "note": "Le Directoire comprend neuf membres répartis en trois collèges.",
-      "population": "22,0 M"
-    },
-    {
-      "name": "Eldoria",
-      "capital": "Lumeris",
-      "identity": "Puissance scientifique, académique et patrimoniale, associée aux montagnes, forêts et vestiges.",
-      "centres": "Arken · Vaelor · Sylven · Dalmor",
-      "regions": "Lumeris · Ormont · Vaeloria · Sylvaris · Caldris",
-      "note": "Le CNRP et la DNE structurent la recherche patrimoniale et les explorations.",
-      "population": "11,5 M"
-    },
-    {
-      "name": "Nocterre",
-      "capital": "Ysmark",
-      "identity": "République autoritaire isolée, marquée par l’autosuffisance et le contrôle intérieur.",
-      "centres": "Ostmar · Thalvek · Norvask",
-      "regions": "Plaines du Nord · Hautes Marches · Bassin central · Marches orientales",
-      "note": "L’OAI est une structure clandestine distincte de la population et de l’ensemble de l’État.",
-      "population": "5,5 M"
-    },
-    {
-      "name": "Solméra",
-      "capital": "Méridia",
-      "identity": "République maritime décentralisée, structurée autour d’une péninsule et d’archipels.",
-      "centres": "Nymara · Calyren",
-      "regions": "Méridia · Nym · Orvane · Sépulcre · Calyra",
-      "note": "Les conseils régionaux et les institutions maritimes participent à la gouvernance.",
-      "population": "9,0 M"
-    }
-  ],
-  "sagas": [
-    {
-      "name": "Saga I — Les premières traces",
-      "range": "Arcs 1 à 5"
-    },
-    {
-      "name": "Saga II — Les vérités fragmentées",
-      "range": "Arcs 6 à 11"
-    },
-    {
-      "name": "Saga III — Le pays qui se ferme",
-      "range": "Arcs 12 à 16"
-    },
-    {
-      "name": "Saga IV — Les retrouvailles et la seconde quête",
-      "range": "Arcs 17 à 20"
-    },
-    {
-      "name": "Saga V — Au-delà des frontières connues",
-      "range": "Arcs 21 à 26"
-    },
-    {
-      "name": "Saga VI — BEYOND",
-      "range": "Arcs 27 à 30"
-    }
-  ],
-  "principles": [
-    "Les éléments explicitement validés priment sur les propositions de travail.",
-    "L’origine ultime de L’Écho demeure inconnue.",
-    "Les pouvoirs possèdent des limites, des coûts et des conditions d’utilisation.",
-    "Le monde continue d’évoluer indépendamment du parcours d’Akira.",
-    "Une hypothèse ne devient pas un fait établi sans validation.",
-    "Source de référence : Dossier maître V4.0. Les noms de personnages suivent le format Prénom NOM.",
-    "Les fiches visuelles validées par l’auteur (âges, tailles, fonctions, citations) font foi et complètent le Dossier maître V4.0."
-  ],
-  "secondaryCharacters": [
-    {
-      "name": "Tarek SEÏ",
-      "role": "Père d’Akira et de Noa",
-      "note": "Entourage familial de Valdéris.",
-      "image": "tarek-sei",
-      "sections": [
-        {
-          "title": "Fonction et quotidien",
-          "text": "Tarek travaille dans un domaine civil lié à la maintenance et à la coordination technique portuaire. Il connaît l’activité du port, ses infrastructures et les changements de la ville."
-        },
-        {
-          "title": "Lien familial",
-          "text": "Il est le père d’Akira et de Noa. Les discussions avec Akira peuvent notamment porter sur le port et les transports."
-        }
-      ]
-    },
-    {
-      "name": "Éliane SEÏ",
-      "role": "Mère d’Akira et de Noa",
-      "note": "Entourage familial de Valdéris.",
-      "image": "eliane-sei",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "L’Annexe A du dossier maître fixe sa fonction canonique : infirmière au port de Valdéris."
-        },
-        {
-          "title": "Lien familial et repère de continuité",
-          "text": "Éliane est la mère d’Akira et de Noa. Le dossier contient une ancienne description d’activité administrative indépendante ; la décision validée de l’Annexe A (16 novembre 2026) prévaut et retient la fonction d’infirmière au port."
-        }
-      ]
-    },
-    {
-      "name": "Noa SEÏ",
-      "role": "Petite sœur d’Akira",
-      "note": "Ancrage affectif et vie familiale.",
-      "age": "10 ans au début de l’histoire",
-      "sections": [
-        {
-          "title": "Personnalité et rôle",
-          "text": "Noa est la petite sœur d’Akira. Vive, bavarde et souvent taquine, elle apporte un ancrage quotidien à la famille Seï et rappelle à Akira sa vie en dehors des expéditions."
-        }
-      ],
-      "height": "1,42 m"
-    },
-    {
-      "name": "Eron TAVIAN",
-      "role": "Père de Ren",
-      "note": "Entourage familial de Ren.",
-      "sections": [
-        {
-          "title": "Profession",
-          "text": "Eron est technicien spécialisé dans les systèmes de transport urbain."
-        },
-        {
-          "title": "Lien familial",
-          "text": "Il est le père de Ren et Nilo. Dans l’environnement familial Tavian, le travail, l’autonomie et la responsabilité occupent une place importante."
-        }
-      ]
-    },
-    {
-      "name": "Selma TAVIAN",
-      "role": "Mère de Ren",
-      "note": "Soutien et mémoire de la disparition.",
-      "sections": [
-        {
-          "title": "Profession et rôle",
-          "text": "Selma travaille dans un établissement scolaire. Elle représente un soutien familial et une présence importante après la disparition de Ren."
-        },
-        {
-          "title": "Lien familial",
-          "text": "Elle est la mère de Ren et Nilo."
-        }
-      ]
-    },
-    {
-      "name": "Nilo TAVIAN",
-      "role": "Frère cadet de Ren",
-      "note": "Relation fraternelle.",
-      "age": "12 ans au début de l’histoire",
-      "sections": [
-        {
-          "title": "Personnalité et rôle",
-          "text": "Nilo est le frère cadet de Ren. Plus bavard et démonstratif que son aîné, il partage avec lui une relation fraternelle faite de taquineries, de petites rivalités et d’une affection peu démonstrative."
-        }
-      ]
-    },
-    {
-      "name": "Yoren CELYS",
-      "role": "Père de Mira",
-      "note": "Infrastructures et cartographie urbaine.",
-      "sections": [
-        {
-          "title": "Profession",
-          "text": "Yoren travaille dans les infrastructures et la cartographie urbaine."
-        },
-        {
-          "title": "Lien familial",
-          "text": "Il est le père de Mira. Son domaine professionnel place les cartes, les infrastructures et la compréhension de la ville dans l’environnement familial de sa fille."
-        }
-      ]
-    },
-    {
-      "name": "Amara CELYS",
-      "role": "Mère de Mira",
-      "note": "Enseignement et programmes éducatifs.",
-      "sections": [
-        {
-          "title": "Profession",
-          "text": "Amara est enseignante et participe à des programmes éducatifs locaux."
-        },
-        {
-          "title": "Lien familial",
-          "text": "Elle est la mère de Mira et contribue à un environnement familial qui encourage la réflexion et l’expression personnelle."
-        }
-      ]
-    },
-    {
-      "name": "Lina CELYS",
-      "role": "Cousine de Mira",
-      "note": "Lien proche, presque fraternel.",
-      "age": "17 ans au début de l’histoire",
-      "sections": [
-        {
-          "title": "Lien familial",
-          "text": "Lina est la cousine de Mira et occupe une place proche de celle d’une sœur. Leur proximité constitue un lien familial important pour Mira."
-        }
-      ]
-    },
-    {
-      "name": "Lysa VEYRAN",
-      "role": "Mère de Soren",
-      "note": "Enjeu central de la protection familiale.",
-      "origin": "Nocterre",
-      "sections": [
-        {
-          "title": "Lien familial et protection",
-          "text": "Lysa est la mère de Soren et vit avec lui à Nocterre. Elle le protège et garde secret son Éveil : selon la décision validée du dossier, Soren n’est jamais déclaré aux autorités nocterriennes."
-        }
-      ],
-      "quote": "Mon fils… Tu es ma plus grande force."
-    },
-    {
-      "name": "Nila VEYRAN",
-      "role": "Sœur aînée de Soren",
-      "note": "Vit à l’étranger.",
-      "origin": "Exilée à l’étranger · lieu à fixer",
-      "sections": [
-        {
-          "title": "Lien familial et situation",
-          "text": "Nila est la sœur aînée de Soren. Elle a quitté Nocterre et vit à l’étranger. Elle est distincte de Darven : les deux membres de la famille vivent séparément."
-        }
-      ]
-    },
-    {
-      "name": "Darven VEYRAN",
-      "role": "Oncle de Soren",
-      "note": "Vit à l’étranger, séparément de Nila.",
-      "origin": "Exilé à l’étranger · lieu à fixer",
-      "sections": [
-        {
-          "title": "Lien familial et situation",
-          "text": "Darven est l’oncle de Soren. Il vit à l’étranger, séparément de Nila. Cette séparation est un élément établi du noyau familial Veyran."
-        }
-      ]
-    },
-    {
-      "name": "Maren VOSSAN",
-      "role": "Père de Darel",
-      "note": "Mémoire du travail portuaire.",
-      "sections": [
-        {
-          "title": "Parcours professionnel",
-          "text": "Maren, père de Darel, a été responsable d’équipe dans le transport portuaire. Son parcours fait partie de la mémoire familiale du travail portuaire."
-        }
-      ]
-    },
-    {
-      "name": "Iria VOSSAN",
-      "role": "Mère de Darel",
-      "note": "Ancrage familial et administratif.",
-      "sections": [
-        {
-          "title": "Parcours professionnel",
-          "text": "Iria, mère de Darel, a occupé une fonction administrative dans une structure de transport. Elle constitue un ancrage familial lié au monde du transport."
-        }
-      ]
-    },
-    {
-      "name": "Léna VOSSAN",
-      "role": "Sœur cadette de Darel",
-      "note": "Lien familial hors expédition.",
-      "sections": [
-        {
-          "title": "Lien familial",
-          "text": "Léna est la sœur cadette de Darel. Le dossier laisse son parcours personnel à développer ; sa fonction connue est de rappeler à Darel qu’il conserve une vie familiale hors des expéditions."
-        }
-      ]
-    },
-    {
-      "name": "Joran DELYS",
-      "role": "Père de Elin",
-      "note": "Équipements et compétences pratiques.",
-      "sections": [
-        {
-          "title": "Profession et lien familial",
-          "text": "Joran est technicien spécialisé dans les équipements de terrain. Il est le père d’Elin et de Milo."
-        }
-      ]
-    },
-    {
-      "name": "Sélia DELYS",
-      "role": "Mère de Elin",
-      "note": "Formation et exigence.",
-      "sections": [
-        {
-          "title": "Profession et lien familial",
-          "text": "Sélia enseigne dans un établissement technique. Elle est la mère d’Elin et de Milo ; la formation et l’exigence font partie de l’environnement familial Delys."
-        }
-      ]
-    },
-    {
-      "name": "Milo DELYS",
-      "role": "Frère cadet de Elin",
-      "note": "Lien familial et regard extérieur sur son ambition.",
-      "sections": [
-        {
-          "title": "Formation et lien familial",
-          "text": "Milo est le frère cadet d’Elin et suit une formation technique. Il offre un regard familial extérieur sur l’ambition et le parcours de sa sœur."
-        }
-      ]
-    },
-    {
-      "name": "Elias NORELL",
-      "role": "Père d’Iven",
-      "note": "Ingénierie des structures.",
-      "origin": "Lumeris · Eldoria (environnement familial)",
-      "sections": [
-        {
-          "title": "Profession et lien familial",
-          "text": "Elias est ingénieur en structures et infrastructures. Il est le père d’Iven et de Lenn."
-        }
-      ]
-    },
-    {
-      "name": "Nadine NORELL",
-      "role": "Mère d’Iven",
-      "note": "Archives scientifiques.",
-      "origin": "Lumeris · Eldoria (environnement familial)",
-      "sections": [
-        {
-          "title": "Profession et lien familial",
-          "text": "Nadine travaille dans les archives scientifiques. Elle est la mère d’Iven et de Lenn."
-        }
-      ]
-    },
-    {
-      "name": "Lenn NORELL",
-      "role": "Frère aîné d’Iven",
-      "note": "Contact avec les institutions techniques.",
-      "origin": "Eldoria",
-      "sections": [
-        {
-          "title": "Profession et lien familial",
-          "text": "Lenn est le frère aîné d’Iven et exerce dans une institution technique d’Eldoria. Son parcours le met en contact avec les institutions techniques du pays."
-        }
-      ]
-    },
-    {
-      "name": "Néria VALT",
-      "role": "Chercheuse à Therys",
-      "note": "Compare des archives de manifestations.",
-      "age": "31 ans",
-      "origin": "Therys · Drakor",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Néria mène des recherches comparatives sur les manifestations à partir de données provenant de plusieurs États. Elle remarque que les institutions ne décrivent pas toujours les phénomènes selon les mêmes méthodes."
-        },
-        {
-          "title": "Personnalité et contradiction",
-          "text": "Méthodique et curieuse, elle supporte mal les conclusions non documentées. Elle peut toutefois sous-estimer les contraintes politiques et économiques."
-        },
-        {
-          "title": "Parcours",
-          "text": "Elle rencontre l’équipe dans les premiers arcs drakoriens. Son enjeu est de préserver son indépendance scientifique tout en comprenant que publier une donnée peut avoir des conséquences pour un territoire ou une communauté."
-        }
-      ]
-    },
-    {
-      "name": "Odran KESS",
-      "role": "Représentant d’un consortium industriel",
-      "note": "Négociations et contrats.",
-      "age": "43 ans",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Odran représente un consortium industriel actif dans plusieurs régions. Il maîtrise les contrats, le financement et les négociations."
-        },
-        {
-          "title": "Position et contradiction",
-          "text": "Il estime que les découvertes financées par les entreprises doivent être encadrées par des accords précis. Il peut toutefois traiter les informations comme des actifs avant de considérer les communautés qui les ont produites."
-        },
-        {
-          "title": "Parcours et relation avec Darel",
-          "text": "Il entre dans l’histoire à Therys. Il peut financer une expédition puis s’opposer à la diffusion de ses résultats. Sa relation avec Darel repose sur la négociation et une méfiance professionnelle ; il n’est pas un antagoniste absolu."
-        }
-      ]
-    },
-    {
-      "name": "Sélène AYRAL",
-      "role": "Médiatrice de Solméra",
-      "note": "Défend l’autonomie locale et les habitants.",
-      "age": "38 ans",
-      "origin": "Solméra",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Sélène est médiatrice entre les habitants, les autorités régionales et les équipes extérieures."
-        },
-        {
-          "title": "Position",
-          "text": "Elle défend l’autonomie locale et la participation des habitants aux décisions concernant leur territoire. Elle n’est pas opposée à la recherche, mais refuse qu’une île soit traitée comme un simple terrain d’observation ou de prélèvement."
-        },
-        {
-          "title": "Parcours",
-          "text": "Dans l’arc des Territoires oubliés, elle oblige les protagonistes à négocier et à respecter les accords. Elle poursuit ensuite ses activités locales."
-        }
-      ],
-      "image": "selene-ayral",
-      "quote": "Une voix pour unir, une main pour apaiser."
-    },
-    {
-      "name": "Tévan RHOS",
-      "role": "Gardien des archives de Solméra",
-      "note": "Recoupe archives et témoignages.",
-      "age": "57 ans",
-      "origin": "Solméra",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Tévan est conservateur local du patrimoine. Il rassemble des documents, registres, récits oraux et traces matérielles."
-        },
-        {
-          "title": "Méthode et personnalité",
-          "text": "Il sait que les archives peuvent être incomplètes, mal datées ou interprétées selon les intérêts d’une époque. Il distingue le document, le témoignage, la mémoire et l’hypothèse."
-        },
-        {
-          "title": "Parcours",
-          "text": "Il aide le groupe à comparer des témoignages contradictoires et transmet une partie de ses archives aux générations suivantes."
-        }
-      ],
-      "image": "tevan-rhos",
-      "quote": "Les souvenirs d’un peuple sont sa plus grande force."
-    },
-    {
-      "name": "Edris HALLEN",
-      "role": "Archiviste d’Eldoria",
-      "note": "Veille à l’intégrité documentaire.",
-      "age": "46 ans",
-      "origin": "Eldoria",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Edris est archiviste spécialisé dans les documents historiques. Il croit aux procédures de vérification et à la préservation des documents."
-        },
-        {
-          "title": "Conflit et évolution",
-          "text": "Il découvre que certaines archives ont été classées de manière trop restrictive et que des erreurs administratives ont modifié leur interprétation. Son désaccord avec Liora Sen l’amène à comprendre que préserver un document ne signifie pas en contrôler l’accès."
-        },
-        {
-          "title": "Point à fixer",
-          "text": "Sa fonction exacte dans la hiérarchie institutionnelle d’Eldoria reste à harmoniser."
-        }
-      ],
-      "image": "edris-hallen"
-    },
-    {
-      "name": "Liora SEN",
-      "role": "Conservatrice du patrimoine d’Eldoria",
-      "note": "Préservation et circulation des documents.",
-      "age": "51 ans",
-      "origin": "Eldoria",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Liora est conservatrice du patrimoine. Elle estime que certaines pièces doivent être protégées tant que leur authenticité, leur stabilité et leur contexte ne sont pas établis."
-        },
-        {
-          "title": "Personnalité et contradiction",
-          "text": "Sa prudence est légitime, mais elle peut devenir excessive. Elle craint qu’une publication trop rapide ne provoque une dégradation ou une exploitation."
-        },
-        {
-          "title": "Parcours",
-          "text": "Elle confronte Edris et l’équipe à la responsabilité scientifique. Elle doit apprendre à distinguer une restriction justifiée d’une confiscation de connaissance."
-        }
-      ],
-      "image": "liora-sen",
-      "quote": "Protéger le passé est aussi façonner notre avenir."
-    },
-    {
-      "name": "Marek ILVAN",
-      "role": "Conseiller auprès des Éveillés",
-      "note": "Les capacités ne définissent pas la valeur d’une personne.",
-      "age": "34 ans",
-      "origin": "Eldoria",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Marek conseille et accompagne des personnes Éveillées aux capacités diverses. Il refuse de considérer un pouvoir comme une mesure de la valeur d’une personne."
-        },
-        {
-          "title": "Relation avec Akira",
-          "text": "Il peut aider Akira à comprendre certaines limites, mais ne devient pas son mentor principal."
-        },
-        {
-          "title": "Contradiction",
-          "text": "Sa difficulté est de ne pas laisser les protocoles institutionnels remplacer l’écoute individuelle."
-        }
-      ],
-      "image": "marek-ilvan"
-    },
-    {
-      "name": "Tess ARVEN",
-      "role": "Jeune Éveillée",
-      "note": "Refuse d’être réduite à son statut.",
-      "age": "17 ans",
-      "origin": "Eldoria",
-      "status": "Éveillée",
-      "sections": [
-        {
-          "title": "Fonction et situation",
-          "text": "Tess est une jeune Éveillée rencontrée lors des évaluations. Elle subit les attentes de son entourage, des institutions et de personnes intéressées par sa capacité."
-        },
-        {
-          "title": "Personnalité et trajectoire",
-          "text": "Elle refuse d’être réduite à son statut. Sa relation avec Akira repose sur une reconnaissance mutuelle, mais leurs objectifs restent distincts. Son parcours porte sur l’autonomie et le droit de construire une identité qui ne se limite pas à l’Éveil."
-        }
-      ]
-    },
-    {
-      "name": "Varek SOL",
-      "role": "Intermédiaire indépendant",
-      "note": "Courtier en information, sans loyauté exclusive connue.",
-      "age": "40 ans",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Varek est un intermédiaire indépendant qui connaît des réseaux de contact dans les milieux scientifiques, économiques et exploratoires. Il ne dépend pas d’une organisation unique."
-        },
-        {
-          "title": "Personnalité et contradiction",
-          "text": "Il peut fournir une information utile tout en travaillant pour plusieurs clients. Il croit parfois pouvoir contrôler les conséquences des informations qu’il transmet."
-        },
-        {
-          "title": "Parcours",
-          "text": "Il joue un rôle dans la découverte du Cercle sans en connaître tous les secrets. Il devient progressivement plus sélectif dans ses échanges et limite certaines activités clandestines."
-        }
-      ],
-      "image": "varek-sol",
-      "origin": "Inconnue",
-      "quote": "L’information est une arme… à condition de savoir s’en servir."
-    },
-    {
-      "name": "Basile",
-      "role": "Compagnon de route de Ren",
-      "note": "Participe à son adaptation et à son parcours.",
-      "sections": [
-        {
-          "title": "Fonction dans le récit",
-          "text": "Basile est le premier allié important de Ren après sa disparition. Leur coopération commence par intérêt pratique et prudence, non par une amitié immédiate."
-        },
-        {
-          "title": "Relation et éléments à fixer",
-          "text": "Leur confiance se construit à travers des désaccords sur les risques, les priorités et les décisions. Son nom complet, son origine et son objectif personnel restent à définir ; le dossier propose plusieurs pistes sans en valider une."
-        }
-      ]
-    },
-    {
-      "name": "Sava",
-      "role": "Compagne de route de Mira",
-      "note": "Compétences relationnelles et négociation locale.",
-      "sections": [
-        {
-          "title": "Fonction dans le récit",
-          "text": "Sava est une alliée et un contrepoint de Mira. Elle connaît les réseaux de relations locales et les échanges informels, et sait négocier."
-        },
-        {
-          "title": "Personnalité et éléments à fixer",
-          "text": "Elle n’est pas moralement parfaite : elle peut protéger une information parce qu’elle l’a promis ou parce qu’elle y trouve un intérêt. Son nom complet et son passé restent à définir."
-        }
-      ],
-      "image": "sava"
-    },
-    {
-      "name": "Ena RHOV",
-      "role": "Responsable d’une équipe de Prospecteurs concurrente",
-      "note": "Rivale professionnelle à l’occasion.",
-      "age": "33 ans",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Ena dirige une équipe concurrente de Prospecteurs."
-        },
-        {
-          "title": "Position et personnalité",
-          "text": "Elle croit à la préparation, à la discipline et à la clarté des contrats. Elle estime que Darel accorde parfois trop de liberté à Akira."
-        },
-        {
-          "title": "Parcours",
-          "text": "Elle peut être rivale, partenaire ou adversaire ponctuelle. Elle n’est pas hostile par principe et continue de diriger sa propre équipe."
-        }
-      ],
-      "image": "ena-rhov"
-    },
-    {
-      "name": "Oren TAL",
-      "role": "Ancien compagnon d’expédition de Darel",
-      "note": "Conséquence durable de l’expédition de Lorn.",
-      "sections": [
-        {
-          "title": "Lien avec Darel",
-          "text": "Oren est un ancien compagnon d’expédition de Darel. Lors de l’expédition de Lorn, il est victime d’un accident qui entraîne une longue rééducation."
-        },
-        {
-          "title": "Fonction narrative",
-          "text": "Son parcours représente une conséquence durable de cette expédition et rappelle pourquoi Darel accorde autant d’importance à la préparation."
-        }
-      ]
-    },
-    {
-      "name": "Aren DRAYE",
-      "role": "L’Inconnu",
-      "note": "Connaît le mécanisme central du déclenchement de l’Éveil humain, pas l’origine ultime de L’Écho.",
-      "ability": "Sourdine",
-      "abilitySummary": "Sa capacité peut interrompre temporairement la relation entre une personne Éveillée et L’Écho, empêchant l’utilisation de son pouvoir sans supprimer définitivement l’Éveil. L’effet reste limité et ne neutralise pas toutes les manifestations environnementales.",
-      "sections": [
-        {
-          "title": "Identité et rôle",
-          "text": "Aren est connu sous le nom de L’Inconnu. Il comprend le mécanisme central du déclenchement de l’Éveil humain, mais ne connaît pas l’origine ultime de L’Écho."
-        },
-        {
-          "title": "Sourdine et limites",
-          "text": "La proximité et la concentration sont nécessaires. L’effet est temporaire et ne concerne qu’un nombre limité de personnes ; les manifestations environnementales ne sont pas toutes neutralisées. Cette capacité demeure une anomalie personnelle et ne devient pas un outil reproductible par les protagonistes."
-        }
-      ]
-    },
-    {
-      "name": "Halvard STENN",
-      "role": "Chancelier de Nocterre",
-      "note": "Dirigeant autoritaire, attaché à la souveraineté nationale.",
-      "age": "63 ans",
-      "origin": "Nocterre",
-      "image": "halvard-stenn",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Dirigeant autoritaire, attaché à la souveraineté nationale."
-        }
-      ]
-    },
-    {
-      "name": "Maëlys EDRANE",
-      "role": "Présidente du Conseil des Vallées (Eldoria)",
-      "note": "Attachée à la recherche et à la préservation.",
-      "age": "55 ans",
-      "origin": "Eldoria",
-      "image": "maelys-edrane",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Attachée à la recherche et à la préservation."
-        }
-      ]
-    },
-    {
-      "name": "Alaric VEYMONT",
-      "role": "Président de la République (Vérénia)",
-      "note": "Dirigeant sage, ferme et visionnaire, au service de son peuple.",
-      "age": "58 ans",
-      "origin": "Vérénia",
-      "image": "alaric-veymont",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Dirigeant sage, ferme et visionnaire, au service de son peuple."
-        }
-      ]
-    },
-    {
-      "name": "Kael DRAVORN",
-      "role": "Président du Directoire (Drakor)",
-      "note": "Direction générale, affaires civiles et relations stratégiques.",
-      "age": "61 ans",
-      "origin": "Drakor",
-      "image": "kael-dravorn",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Direction générale, affaires civiles et relations stratégiques."
-        }
-      ]
-    },
-    {
-      "name": "Isolde MARÉAN",
-      "role": "Présidente du Conseil fédéral (Solméra)",
-      "note": "Dirigeante visionnaire, au service de l’unité nationale.",
-      "age": "50 ans",
-      "origin": "Solméra",
-      "image": "isolde-marean",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Dirigeante visionnaire, au service de l’unité nationale."
-        }
-      ]
-    },
-    {
-      "name": "Séral VENN",
-      "role": "Personnage à préciser",
-      "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
-        }
-      ],
-      "image": "seral-venn"
-    },
-    {
-      "name": "Sylvar PELL",
-      "role": "Personnage à préciser",
-      "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
-        }
-      ],
-      "image": "sylvar-pell"
-    },
-    {
-      "name": "Marden KORR",
-      "role": "Personnage lié à l’OAI",
-      "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
-        }
-      ],
-      "image": "marden-korr"
-    },
-    {
-      "name": "Joran HASK",
-      "role": "Le Pisteur",
-      "note": "Fiche à compléter : le Pisteur dans le canon validé.",
-      "sections": [
-        {
-          "title": "Fonction",
-          "text": "Fiche à compléter : le Pisteur dans le canon validé."
-        }
-      ],
-      "image": "joran-hask"
-    }
-  ],
-  "arcs": [
-    {
-      "n": 1,
-      "title": "L’Incident de Valdéris",
-      "desc": "Présenter le quotidien d’Akira, Ren et Mira, puis l’anomalie du port, les disparitions et les conséquences pour la ville et la famille Seï."
-    },
-    {
-      "n": 2,
-      "title": "Les Premières Traces",
-      "desc": "Introduire les Prospecteurs, Darel, Elin et Iven lors d’une première expédition en Vérénia."
-    },
-    {
-      "n": 3,
-      "title": "Au-delà des frontières",
-      "desc": "Découvrir Drakor et Therys, ses institutions scientifiques, ses acteurs industriels et une ancienne correspondance."
-    },
-    {
-      "n": 4,
-      "title": "Les Intérêts cachés",
-      "desc": "Explorer les contrats, les enjeux économiques et l’indépendance des équipes de Prospecteurs."
-    },
-    {
-      "n": 5,
-      "title": "Les Territoires oubliés",
-      "desc": "Rencontrer les habitants d’une île de Solméra et confronter mémoire locale et archives officielles."
-    },
-    {
-      "n": 6,
-      "title": "Les Héritages du passé",
-      "desc": "Explorer les archives d’Eldoria et les tensions entre recherche, conservation et contrôle documentaire."
-    },
-    {
-      "n": 7,
-      "title": "Les Frontières de l’Éveil",
-      "desc": "Étudier les conditions, les limites et les effets des capacités sans réduire les personnes à leur statut."
-    },
-    {
-      "n": 8,
-      "title": "Les Réseaux invisibles",
-      "desc": "Découvrir le Cercle, ses tendances internes et ses informations fragmentaires."
-    },
-    {
-      "n": 9,
-      "title": "Les Chemins de Ren",
-      "desc": "Suivre Ren de manière autonome, son adaptation et sa rencontre avec Basile."
-    },
-    {
-      "n": 10,
-      "title": "Les Chemins de Mira",
-      "desc": "Suivre le parcours indépendant de Mira, sa rencontre avec Sava et ses retrouvailles avec Ren."
-    },
-    {
-      "n": 11,
-      "title": "Le Monde en tension",
-      "desc": "Montrer les conséquences internationales des décisions locales et préparer l’arrivée à Nocterre."
-    },
-    {
-      "n": 12,
-      "title": "Les Portes de Nocterre",
-      "desc": "Entrer dans un État aux règles distinctes et découvrir la diversité de ses habitants."
-    },
-    {
-      "n": 13,
-      "title": "Soren VEYRAN",
-      "desc": "Introduire Soren comme protagoniste majeur, avec ses objectifs familiaux et sa méfiance."
-    },
-    {
-      "n": 14,
-      "title": "Les Ombres d’Ysmark",
-      "desc": "Enquêter sur l’OAI, ses pratiques clandestines et les personnes qui les contestent."
-    },
-    {
-      "n": 15,
-      "title": "Les Exilés",
-      "desc": "Explorer les conséquences humaines du régime et les parcours des familles séparées."
-    },
-    {
-      "n": 16,
-      "title": "L’Ouverture",
-      "desc": "Amorcer un dialogue limité entre Nocterre et Vérénia sans présenter le changement comme instantané."
-    },
-    {
-      "n": 17,
-      "title": "Les Retrouvailles",
-      "desc": "Réunir Akira, Ren et Mira et reconstruire progressivement leur relation."
-    },
-    {
-      "n": 18,
-      "title": "L’Homme qui éteint l’Éveil",
-      "desc": "Faire apparaître un individu capable d’interrompre l’accès d’Akira à sa capacité et lancer une nouvelle enquête."
-    },
-    {
-      "n": 19,
-      "title": "La Nouvelle Compagnie",
-      "desc": "Former une équipe élargie aux motivations diverses et apprendre à répartir les responsabilités."
-    },
-    {
-      "n": 20,
-      "title": "Les Fragments du secret",
-      "desc": "Rapprocher des informations issues des cinq États sans livrer prématurément les réponses."
-    },
-    {
-      "n": 21,
-      "title": "L’Affaire d’Orvane",
-      "desc": "Réexaminer l’incident secret de Solméra survenu en année 2 à partir de rapports et témoignages incomplets."
-    },
-    {
-      "n": 22,
-      "title": "Le Sépulcre",
-      "desc": "Explorer un territoire insulaire surveillé en respectant les autorisations et les stations d’expédition."
-    },
-    {
-      "n": 23,
-      "title": "Les Territoires éloignés",
-      "desc": "Développer des expéditions dans des environnements variés, avec leurs contraintes et leurs risques."
-    },
-    {
-      "n": 24,
-      "title": "Les Îles lointaines",
-      "desc": "Rencontrer des communautés insulaires et associer les habitants aux explorations."
-    },
-    {
-      "n": 25,
-      "title": "Les Abysses",
-      "desc": "Explorer les environnements maritimes profonds et leurs phénomènes encore mal compris."
-    },
-    {
-      "n": 26,
-      "title": "La Souveraineté des découvertes",
-      "desc": "Faire converger exploration, autorisations, partage des données et diplomatie."
-    },
-    {
-      "n": 27,
-      "title": "La Fracture du Cercle",
-      "desc": "Montrer les conséquences des divisions internes et les limites de l’influence du Cercle."
-    },
-    {
-      "n": 28,
-      "title": "Les Grandes convergences",
-      "desc": "Faire converger les conflits personnels, institutionnels et internationaux."
-    },
-    {
-      "n": 29,
-      "title": "Au bord de l’Inconnu",
-      "desc": "Rassembler les derniers indices et préparer la rencontre avec Aren."
-    },
-    {
-      "n": 30,
-      "title": "BEYOND",
-      "desc": "Conclure les parcours majeurs et révéler le mécanisme central de l’Éveil humain, sans expliquer l’origine ultime de L’Écho."
-    }
-  ],
-  "world": {
-    "total": "65 millions d’habitants",
-    "area": "≈ 775 000 km²",
-    "scale": "1° = 100 km"
+   ],
+   "height": "1,80 m",
+   "quote": "Tant que je suis là… rien ne nous arrêtera."
   },
-  "families": [
+  {
+   "name": "Mira CELYS",
+   "age": "16 ans",
+   "origin": "Valdéris · Vérénia",
+   "role": "Personnage principal",
+   "status": "Non-Éveillée",
+   "summary": "Observatrice, réfléchie, déterminée et indépendante. Elle remarque les contradictions, mais peut surestimer la justesse de ses interprétations.",
+   "ability": "Aucune capacité surnaturelle",
+   "abilitySummary": "Mira agit grâce à l’observation, au recoupement des témoignages, à la négociation et à l’organisation de ses propres recherches. Elle peut se tromper : son attention aux détails ne rend pas ses conclusions infaillibles.",
+   "relations": "Fille de Yoren et Amara Celys ; cousine de Lina Celys, qui occupe une place proche de celle d’une sœur. Amie de longue date d’Akira et Ren. Sava devient une alliée de son parcours indépendant.",
+   "visual": "Portrait manga disponible",
+   "image": "mira-celys",
+   "sections": [
     {
-      "name": "Famille Seï",
-      "place": "Valdéris · Vérénia",
-      "members": [
-        "Tarek SEÏ — père",
-        "Éliane SEÏ — mère",
-        "Akira SEÏ — fils aîné",
-        "Noa SEÏ — petite sœur"
-      ],
-      "summary": "Le foyer d’Akira et de Noa, au cœur de la vie familiale de Valdéris."
+     "title": "Famille et environnement",
+     "text": "Mira grandit dans un environnement qui encourage la réflexion et l’expression personnelle. Son père, Yoren, travaille dans les infrastructures et la cartographie urbaine ; sa mère, Amara, enseigne et participe à des programmes éducatifs locaux. Sa cousine Lina, âgée de dix-sept ans, est très proche d’elle."
     },
     {
-      "name": "Famille Tavian",
-      "place": "Valdéris · Vérénia",
-      "members": [
-        "Eron TAVIAN — père",
-        "Selma TAVIAN — mère",
-        "Ren TAVIAN — fils aîné",
-        "Nilo TAVIAN — frère cadet de Ren"
-      ],
-      "summary": "La famille de Ren, marquée par sa disparition et ses conséquences."
+     "title": "Personnalité",
+     "text": "Mira écoute les formulations, remarque les contradictions et cherche les raisons derrière les comportements. Elle n’est pas nécessairement timide : elle choisit ses moments pour parler. Elle peut s’entêter lorsqu’elle pense avoir raison et confondre parfois un détail pertinent avec une compréhension complète."
     },
     {
-      "name": "Famille Celys",
-      "place": "Valdéris · Vérénia",
-      "members": [
-        "Yoren CELYS — père",
-        "Amara CELYS — mère",
-        "Mira CELYS — fille",
-        "Lina CELYS — cousine de Mira"
-      ],
-      "summary": "L’entourage de Mira, entre cartographie urbaine, enseignement et liens familiaux."
+     "title": "Rôle à Valdéris",
+     "text": "Dans le secteur portuaire, Mira est la première à suggérer de partir lorsque le phénomène semble avoir disparu. Ce choix révèle son rapport au risque et sa capacité à remarquer une anomalie dans l’ambiance du lieu ; elle n’est pas seulement un déclencheur de l’incident."
     },
     {
-      "name": "Famille Veyran",
-      "place": "Nocterre",
-      "members": [
-        "Lysa VEYRAN — mère",
-        "Soren VEYRAN — fils",
-        "Nila VEYRAN — sœur aînée de Soren",
-        "Darven VEYRAN — oncle de Soren"
-      ],
-      "summary": "Une famille dont les séparations et les choix pèsent sur le parcours de Soren."
+     "title": "Parcours autonome",
+     "text": "Mira rencontre Sava, qui connaît les réseaux de relations locales et les échanges informels. Leur relation commence avec prudence et peut comporter des désaccords sur la manière d’obtenir une information ou sur le prix d’un compromis. Mira développe ainsi ses propres objectifs, sans être définie uniquement par son lien avec Akira et Ren."
     },
     {
-      "name": "Famille Vossan",
-      "place": "Localisation à préciser",
-      "members": [
-        "Maren VOSSAN — père de Darel",
-        "Iria VOSSAN — mère de Darel",
-        "Darel VOSSAN — fils et frère aîné",
-        "Léna VOSSAN — sœur cadette de Darel"
-      ],
-      "summary": "Les proches de Darel, liés notamment au monde portuaire."
-    },
-    {
-      "name": "Famille Delys",
-      "place": "Localisation à préciser",
-      "members": [
-        "Joran DELYS — père d’Elin",
-        "Sélia DELYS — mère d’Elin",
-        "Elin DELYS — fille et sœur aînée",
-        "Milo DELYS — frère cadet d’Elin"
-      ],
-      "summary": "L’entourage familial de Elin et son rapport à la formation et aux compétences pratiques."
-    },
-    {
-      "name": "Famille Norell",
-      "place": "Localisation à préciser",
-      "members": [
-        "Elias NORELL — père d’Iven",
-        "Nadine NORELL — mère d’Iven",
-        "Iven NORELL — fils et frère cadet",
-        "Lenn NORELL — frère aîné d’Iven"
-      ],
-      "summary": "Une famille liée à l’ingénierie des structures et aux archives scientifiques."
+     "title": "Compétences et trajectoire",
+     "text": "Non-Éveillée, Mira progresse dans l’observation des comportements, le recoupement des documents et témoignages, la négociation et l’organisation autonome de ses recherches. Elle apprend à accepter qu’une observation juste peut conduire à une interprétation erronée et que toute décision comporte une part d’incertitude."
     }
-  ],
-  "galleryArchive": [
+   ]
+  },
+  {
+   "name": "Darel VOSSAN",
+   "age": "36 ans",
+   "origin": "Valdéris · Vérénia",
+   "role": "Personnage principal",
+   "status": "Non-Éveillé",
+   "summary": "Prospecteur expérimenté, calme et pragmatique. Exigeant dans la préparation, il doit apprendre à distinguer prudence et contrôle et à laisser les autres prendre des responsabilités.",
+   "ability": "Aucune capacité surnaturelle",
+   "abilitySummary": "Ses atouts sont la préparation, la logistique, la coordination des équipes, l’évaluation des contraintes et la lecture des risques.",
+   "relations": "Fils de Maren et Iria Vossan ; frère aîné de Léna. Ancien compagnon d’expédition d’Oren Tal. Il devient le mentor exigeant d’Akira.",
+   "visual": "Portrait manga disponible",
+   "image": "darel-vossan",
+   "sections": [
     {
-      "src": "capitales-nereth",
-      "title": "Les cinq capitales de Néréth",
-      "caption": "Ysmark, Aurélys, Karsen, Lumeris et Méridia, une capitale par État, chacune avec sa trame et son architecture.",
-      "group": "Néréth"
+     "title": "Origines et famille",
+     "text": "Darel grandit dans l’environnement portuaire de Valdéris. Son père, Maren, a été responsable d’équipe dans le transport portuaire ; sa mère, Iria, a occupé une fonction administrative dans une structure de transport. Sa sœur cadette Léna reste à développer."
     },
     {
-      "src": "carte-nereth",
-      "title": "Carte de Néréth",
-      "caption": "Les cinq États, leurs reliefs, fleuves, villes et la mer de l’Aube. Échelle : 1° = 100 km.",
-      "group": "Néréth"
+     "title": "Parcours professionnel",
+     "text": "Il commence dans la logistique et le transport. Il apprend à préparer des itinéraires, gérer du matériel, anticiper les contraintes, coordonner des équipes et évaluer les risques. Après l’Éveil, il se rapproche du réseau indépendant des Prospecteurs."
     },
     {
-      "src": "carte-nereth-axes",
-      "title": "Carte de Néréth — axes de transport",
-      "caption": "Version complète avec les grands axes de transport entre les États.",
-      "group": "Néréth"
+     "title": "L’expédition de Lorn",
+     "text": "Plusieurs années avant le parcours d’Akira, Darel participe à une expédition difficile dans la zone de Lorn. Une équipe sous-estime les contraintes du terrain ; la mission est interrompue et plusieurs membres sont temporairement séparés. Oren Tal, compagnon de Darel, subit un accident et une longue rééducation. Darel estime qu’une meilleure préparation aurait pu éviter une partie de la situation."
     },
     {
-      "src": "planche-verenia",
-      "title": "Vérénia",
-      "caption": "Ports, brique et verre, ponts et tramways : la puissance commerciale de l’ouest.",
-      "group": "Les États"
+     "title": "Personnalité et relations",
+     "text": "Darel est calme, pragmatique, exigeant et parfois difficile à convaincre. Il possède un humour discret, mais peut confondre prudence et contrôle et tarder à déléguer. Il accepte Akira sous conditions, puis apprend à reconnaître sa persévérance sans excuser son imprudence."
     },
     {
-      "src": "planche-drakor",
-      "title": "Drakor",
-      "caption": "Fer riveté, cheminées, viaducs et engrenages : l’État industriel.",
-      "group": "Les États"
-    },
-    {
-      "src": "planche-eldoria",
-      "title": "Eldoria",
-      "caption": "Tours de pierre, bibliothèques, lierre et forêts : l’État du savoir.",
-      "group": "Les États"
-    },
-    {
-      "src": "planche-nocterre",
-      "title": "Nocterre",
-      "caption": "Blocs bas, neige et tour centrale : la république isolée.",
-      "group": "Les États"
-    },
-    {
-      "src": "planche-solmera",
-      "title": "Solméra",
-      "caption": "Villes portuaires de pierre blanche, phares et voiles.",
-      "group": "Les États"
-    },
-    {
-      "src": "akira-sei",
-      "title": "Akira SEÏ",
-      "caption": "Portrait du personnage principal.",
-      "group": "Personnages"
-    },
-    {
-      "src": "eliane-sei",
-      "title": "Éliane SEÏ",
-      "caption": "Portrait de la mère d’Akira et de Noa.",
-      "group": "Personnages"
-    },
-    {
-      "src": "tarek-sei",
-      "title": "Tarek SEÏ",
-      "caption": "Portrait du père d’Akira et de Noa.",
-      "group": "Personnages"
+     "title": "Trajectoire",
+     "text": "Darel continue les expéditions et transmet son expérience. Il apprend progressivement à laisser ses compagnons prendre des responsabilités et reste un personnage important sans monopoliser les décisions."
     }
-  ],
-  "gallery": [],
-  "history": [
+   ]
+  },
+  {
+   "name": "Elin DELYS",
+   "age": "25 ans",
+   "origin": "Montclair · Vérénia",
+   "role": "Personnage principal",
+   "status": "Non-Éveillée",
+   "summary": "Directe, organisée, indépendante, ambitieuse et exigeante. Spécialiste de terrain, elle revendique la valeur des compétences pratiques et veut diriger ses propres expéditions.",
+   "ability": "Aucune capacité surnaturelle",
+   "abilitySummary": "Ses compétences portent sur l’orientation, la préparation matérielle, l’évaluation du terrain, la sécurité pratique et la préparation des missions.",
+   "relations": "Fille de Joran et Sélia Delys ; sœur aînée de Milo. Ses désaccords professionnels avec Akira évoluent vers une reconnaissance mutuelle.",
+   "visual": "Portrait manga disponible",
+   "image": "elin-delys",
+   "sections": [
     {
-      "kicker": "PROLOGUE",
-      "title": "Le monde avant l'inconnu",
-      "paragraphs": [
-        "Bien avant que l'Éveil ne bouleverse Néréth, le monde avait déjà connu des siècles de transformations.",
-        "Les civilisations s'étaient développées, les villes avaient grandi, les routes commerciales avaient relié les régions et les puissances avaient progressivement construit les États qui allaient former le monde contemporain.",
-        "Les peuples avaient connu des périodes d'expansion, des rivalités et des changements politiques. Au fil du temps, les sociétés avaient développé leurs sciences, leurs techniques et leurs infrastructures.",
-        "Pourtant, certaines traces anciennes demeuraient inexpliquées. Des archives et des vestiges témoignaient de phénomènes que les anciennes civilisations avaient parfois ressentis sans parvenir à les nommer. Bien plus tard, ces traces attireraient l'attention des chercheurs, notamment dans les institutions scientifiques d'Eldoria.",
-        "À l'approche de l'Année 0, Néréth était un monde contemporain fonctionnel, composé de cinq États aux identités politiques, économiques et culturelles distinctes. Aucune énergie surnaturelle n'était alors publiquement reconnue.",
-        "Les populations vivaient, travaillaient, étudiaient, construisaient et échangeaient sans savoir que leur monde allait bientôt connaître une transformation majeure."
-      ]
+     "title": "Famille et formation",
+     "text": "Son père, Joran, est technicien spécialisé dans les équipements de terrain. Sa mère, Sélia, enseigne dans un établissement technique et son frère cadet Milo suit une formation technique. Elin se forme à l’environnement, à l’orientation et aux interventions de terrain."
     },
     {
-      "kicker": "ANNÉE 0",
-      "title": "L'Éveil",
-      "paragraphs": [
-        "Puis vint l'Année 0. Le phénomène apparut presque simultanément dans différentes régions de Néréth.",
-        "Des anomalies furent observées dans plusieurs territoires. Des manifestations inhabituelles commencèrent à être signalées et, progressivement, des individus découvrirent qu'ils possédaient des capacités dépassant les limites habituellement admises.",
-        "Le phénomène reçut un nom : l'Éveil.",
-        "L'apparition des premiers Éveillés bouleversa les connaissances scientifiques, les institutions et les conceptions habituelles de la réalité. Cependant, contrairement à ce que certains auraient pu craindre, le monde ne s'effondra pas.",
-        "Les villes continuèrent de fonctionner. Les gouvernements conservèrent leurs institutions. Les populations poursuivirent leurs activités, même si les événements suscitaient progressivement de nouvelles inquiétudes.",
-        "Les premières autorités tentèrent de comprendre ce qui se produisait. Les scientifiques observèrent les manifestations. Les responsables politiques cherchèrent à établir des procédures. Les institutions de sécurité étudièrent les risques potentiels.",
-        "Une question traversait désormais toutes les sociétés : comment vivre dans un monde où certains individus peuvent manifester des capacités que personne ne comprend encore complètement ?",
-        "L'Éveil n'avait pas seulement introduit de nouvelles capacités dans le monde. Il avait contraint les sociétés à repenser leur rapport à la sécurité, à la liberté, à la connaissance et à la responsabilité.",
-        "Mais une question demeurait sans réponse : l'origine ultime de L'Écho."
-      ]
+     "title": "Personnalité",
+     "text": "Elin est directe, organisée, indépendante, ambitieuse et exigeante. Elle supporte mal l’improvisation évitable et n’aime pas répéter une consigne. Elle peut sembler froide, mais prend les responsabilités de l’équipe très au sérieux. Elle doit apprendre à déléguer."
     },
     {
-      "kicker": "ANNÉES 1 À 3 · VÉRÉNIA",
-      "title": "Comprendre et encadrer",
-      "paragraphs": [
-        "À Vérénia, les premières manifestations conduisirent à la création de procédures temporaires d'identification, d'étude et de protection des droits.",
-        "L'État cherchait à comprendre les capacités tout en évitant que leur apparition ne devienne une menace pour les libertés individuelles. La question de la déclaration des Éveillés devint rapidement un sujet politique et juridique.",
-        "Valdéris, important centre économique et portuaire, connut également des tensions après un incident surnaturel public dont les circonstances furent rapportées de différentes manières.",
-        "Les débats portaient notamment sur les responsabilités, la possession et l'utilisation illégale des capacités. En Année 3, Vérénia adopta une loi destinée à identifier et encadrer les manifestations.",
-        "Cette évolution allait progressivement préparer le développement de l'Institut, institution publique chargée notamment de l'étude et de l'encadrement des Éveillés."
-      ]
+     "title": "Ambition",
+     "text": "Elle veut devenir responsable d’expédition et démontrer qu’une personne non-Éveillée peut diriger une mission complexe. Son objectif est aussi de faire reconnaître les compétences pratiques à leur juste valeur."
     },
     {
-      "kicker": "ANNÉES 1 À 3 · DRAKOR",
-      "title": "Le contrôle stratégique",
-      "paragraphs": [
-        "Drakor choisit une orientation davantage centrée sur la sécurité nationale. Son Directoire de neuf membres considérait que certaines manifestations pouvaient avoir des conséquences importantes sur les infrastructures, la défense et les intérêts industriels.",
-        "L'État renforça progressivement l'enregistrement et le contrôle des capacités sensibles.",
-        "En Année 2, un phénomène anormal perturba une infrastructure stratégique lors de l'Incident du Réseau central. Ses responsabilités demeuraient initialement inconnues.",
-        "En Année 3, Drakor structura davantage ses lois de sécurité et de contrôle des manifestations. L'État ne transforma pas pour autant tous ses Éveillés en membres des forces militaires.",
-        "Des compromis furent maintenus autour du travail, de la résidence et des activités économiques. Drakor poursuivit son développement industriel tout en renforçant son contrôle sur les phénomènes considérés comme sensibles."
-      ]
+     "title": "Relation avec Akira",
+     "text": "Akira représente d’abord le type de personne qui l’agace : enthousiaste, rapide et parfois imprudent. Elin apprend à distinguer l’improvisation dangereuse de l’adaptation pertinente ; Akira comprend que l’énergie ne remplace pas la préparation."
     },
     {
-      "kicker": "ANNÉES 1 À 3 · ELDORIA",
-      "title": "La recherche et le patrimoine",
-      "paragraphs": [
-        "Eldoria aborda l'Éveil sous un angle scientifique et patrimonial. Ses montagnes, ses forêts et ses nombreux sites anciens attirèrent l'attention des chercheurs qui souhaitaient étudier les manifestations.",
-        "Les premières observations soulevèrent des interrogations sur d'éventuelles corrélations entre certains phénomènes et des sites historiques. Aucune preuve définitive ne permettait toutefois d'établir un lien.",
-        "En Année 2, une crise éclata autour de découvertes et d'un phénomène archéologique. La question de la souveraineté scientifique et de l'accès des chercheurs étrangers conduisit à la suspension temporaire de certaines explorations.",
-        "En Année 3, Eldoria réforma son régime patrimonial et établit des règles plus précises concernant les permis et la protection des sites.",
-        "En Année 4, deux structures importantes virent le jour : le CNRP et la DNE. La recherche, la conservation et l'exploration allaient progressivement devenir des éléments centraux de l'identité eldorianne."
-      ]
-    },
-    {
-      "kicker": "ANNÉES 1 À 3 · NOCTERRE",
-      "title": "L'exclusion",
-      "paragraphs": [
-        "Nocterre choisit une voie radicalement différente. La république autoritaire considérait les manifestations comme une menace pour son système de contrôle intérieur.",
-        "Dès les premières années, les Éveillés furent placés sous une surveillance croissante. En Année 1, une doctrine d'interdiction commença à se structurer.",
-        "En Année 2, certains responsables créèrent clandestinement l'OAI, une structure qui allait participer aux pratiques de surveillance et de contrôle.",
-        "En Année 3, une législation d'exclusion fut instaurée. Les citoyens Éveillés concernés pouvaient être soumis à une procédure judiciaire, tandis que leur résidence dans le pays devenait interdite. Les retours des personnes ayant fui étaient également interdits.",
-        "Mais Nocterre ne se résumait pas à ses institutions. Derrière son système politique existaient des familles, des habitants, des fonctionnaires et des individus qui ne partageaient pas nécessairement les décisions de leurs dirigeants.",
-        "Des oppositions limitées commencèrent à se former. Certains cherchèrent à protéger des familles, d'autres à conserver des preuves ou à contester discrètement les pratiques de l'administration."
-      ]
-    },
-    {
-      "kicker": "ANNÉES 1 À 3 · SOLMÉRA",
-      "title": "L'autonomie des territoires",
-      "paragraphs": [
-        "Solméra, république maritime décentralisée, dut principalement répondre aux tensions entre la sécurité des populations insulaires et l'autonomie des conseils régionaux.",
-        "Les premières manifestations furent observées sur la péninsule et dans les îles. Les autorités cherchèrent à protéger les habitants tout en évitant de concentrer toutes les décisions au niveau central.",
-        "L'année 2 fut également marquée par un événement secret survenu à Orvane. Sa nature et ses causes ne furent pas établies publiquement.",
-        "En Année 3, Solméra réforma sa gouvernance maritime et surnaturelle en préservant une autonomie régionale importante.",
-        "Cette orientation allait contribuer à faire de Solméra un État où les relations entre communautés, conseils régionaux et institutions maritimes occupaient une place essentielle."
-      ]
-    },
-    {
-      "kicker": "ANNÉES 4 À 6",
-      "title": "La structuration du nouveau monde",
-      "paragraphs": [
-        "Au fil des années, les réponses provisoires laissèrent progressivement place à des institutions plus structurées.",
-        "À Vérénia, l'Institut se développa et les dispositifs d'étude des Éveillés gagnèrent en importance. À Eldoria, la recherche scientifique et la protection du patrimoine s'organisèrent autour du CNRP et de la DNE. À Solméra, l'ANEM renforça son activité.",
-        "Les expéditions se multiplièrent dans différentes régions. Des chercheurs, des techniciens, des scientifiques et des spécialistes de terrain commencèrent à s'intéresser aux manifestations et aux vestiges.",
-        "Les découvertes soulevèrent cependant de nouvelles questions : à qui appartiennent les informations obtenues lors d'une expédition ? Une équipe peut-elle revendiquer une découverte simplement parce qu'elle l'a documentée ? Comment protéger les populations locales lorsqu'un territoire devient un lieu de recherche ?",
-        "Ces interrogations contribuèrent à donner davantage d'importance aux réseaux indépendants de Prospecteurs. Ces derniers ne constituaient ni une armée ni un gouvernement. Ils formaient un réseau indépendant dont les membres pouvaient organiser des missions, documenter des découvertes et collaborer avec différentes institutions.",
-        "En Année 6, les discussions internationales s'intensifièrent autour de la souveraineté, des garanties et de la coopération. Les États commençaient à comprendre qu'aucun territoire ne pourrait nécessairement résoudre seul toutes les questions soulevées par l'Éveil."
-      ]
-    },
-    {
-      "kicker": "ANNÉE 7",
-      "title": "La coopération internationale",
-      "paragraphs": [
-        "Une nouvelle étape fut franchie en Année 7. Vérénia, Drakor, Eldoria et Solméra signèrent la CIMS, une convention internationale destinée à structurer leur coopération.",
-        "Cette convention devait notamment permettre d'encadrer certains échanges et de favoriser la coopération entre les États signataires.",
-        "Nocterre refusa d'y adhérer. Son gouvernement maintint sa politique d'isolement et conserva une position hostile à toute coopération institutionnelle de cette nature.",
-        "Les quatre États signataires ne formaient pas pour autant un gouvernement mondial. Chacun conservait sa souveraineté et ses propres institutions.",
-        "La coopération reposait sur des engagements entre États, non sur une autorité supranationale disposant d'une armée ou d'une police."
-      ]
-    },
-    {
-      "kicker": "ANNÉES 8 À 9",
-      "title": "Un monde qui continue d'avancer",
-      "paragraphs": [
-        "Deux années supplémentaires passèrent. Les expéditions continuèrent de se développer, les institutions poursuivirent leurs activités et les sociétés s'adaptèrent progressivement aux conséquences de l'Éveil.",
-        "Néréth n'était pas devenu un monde parfait. Les désaccords politiques persistaient. Les intérêts économiques pouvaient s'opposer aux impératifs scientifiques. Les populations ne partageaient pas toutes les mêmes opinions sur les Éveillés.",
-        "Les personnes possédant des capacités n'étaient pas automatiquement des héros, pas plus que celles qui n'en possédaient pas étaient dépourvues d'importance. Les compétences humaines, techniques, scientifiques et organisationnelles conservaient toute leur valeur.",
-        "À l'aube de l'Année 9, Néréth comptait cinq États toujours fonctionnels et une population totale de référence d'environ 65 millions d'habitants. Le monde était transformé par les conséquences de l'Éveil, mais il continuait d'avancer.",
-        "Chacun des cinq États avait désormais sa propre identité : Vérénia, puissance commerciale et maritime ; Drakor, puissance industrielle et technologique ; Eldoria, puissance scientifique et patrimoniale ; Nocterre, république autoritaire isolée ; Solméra, république maritime décentralisée."
-      ]
-    },
-    {
-      "kicker": "ANNÉE 9 · VALDÉRIS",
-      "title": "Une vie ordinaire avant l'extraordinaire",
-      "paragraphs": [
-        "Dans cette partie du monde, loin des grands débats internationaux et des institutions qui étudiaient l'Éveil, une ville poursuivait simplement son quotidien.",
-        "Valdéris. Centre portuaire important de Vérénia, la ville vivait au rythme de ses infrastructures, de ses transports et de ses activités commerciales.",
-        "Les trains reliaient les quartiers. Les marchandises circulaient sur les voies prévues à cet effet. Les marchés accueillaient les habitants et les quais continuaient de recevoir l'activité du port. Les zones anciennes et les nouveaux quartiers coexistaient dans une ville en transformation.",
-        "C'est dans cet environnement que vivait Akira SEÏ. À seize ans, il menait une existence relativement ordinaire. Il allait au lycée, retrouvait ses amis et participait au club de basket. Il n'était pas présenté comme un élève exceptionnel dans toutes les matières, mais il possédait une énergie et une persévérance qui le poussaient à recommencer lorsqu'il échouait.",
-        "Chez lui, sa vie était celle d'un adolescent dans une famille présente. Son père, Tarek, travaillait dans un domaine civil lié à la maintenance et à la coordination technique portuaire. Sa mère, Éliane, infirmière au port, partageait son temps avec ses responsabilités professionnelles et familiales. Sa petite sœur, Noa, âgée de dix ans, était vive, bavarde et souvent taquine.",
-        "Leurs journées n'étaient pas toujours parfaitement organisées. Les horaires ne coïncidaient pas nécessairement et les désaccords ordinaires faisaient partie de leur vie.",
-        "Akira avait également deux personnes importantes dans son quotidien : Ren TAVIAN et Mira CELYS.",
-        "Ren était son ami de longue date. Il était réfléchi, observateur et patient, mais se permettait davantage de plaisanter lorsqu'il était avec Akira.",
-        "Mira, quant à elle, observait davantage les situations avant de prendre position. Elle remarquait les contradictions et les détails qui échappaient parfois aux deux garçons.",
-        "Leur relation reposait sur des habitudes communes, des discussions, des moments de complicité et des désaccords.",
-        "Ils n'étaient pas encore des explorateurs. Ils étaient simplement trois adolescents qui partageaient leur quotidien.",
-        "Du moins, jusqu'à ce qu'une journée ordinaire commence à prendre une tournure inattendue."
-      ]
-    },
-    {
-      "kicker": "CHAPITRE 1",
-      "title": "THE FIRST RIPPLE — L'Incident de Valdéris",
-      "paragraphs": [
-        "Le chapitre s'ouvre sur une pleine page représentant le ciel de l'Année 0. Des anneaux d'Écho traversent l'ensemble de la composition. Une seule légende apparaît : « Année 0. » Puis le récit revient à l'Année 9.",
-        "Akira se réveille à Valdéris. Dans la cuisine, le quotidien reprend ses habitudes. Sa mère, infirmière au port, s'apprête à partir pour son service.",
-        "Elle lui rappelle : « Le café est sur la table. Ne rate pas le train de 7 h 12. »",
-        "Akira, encore fatigué, répond : « Encore cinq minutes… »",
-        "La journée commence. Sur le trajet, Akira prend le train et retrouve Ren et Mira. Ren engage la conversation à propos du basket : « Tu as vu le match d'hier soir ? Cette année, c'est la ligue ! »",
-        "Les trois poursuivent leur journée au lycée. Pendant que Ren fait le pitre au club de basket, Mira remarque une affiche concernant le secteur ancien du port.",
-        "Les rumeurs circulent depuis quelque temps parmi les travailleurs du port. Certains parlent de changements inhabituels dans cette zone. Mais rien ne justifie encore, aux yeux de tous, une véritable inquiétude.",
-        "Plus tard, Darel VOSSAN, Prospecteur expérimenté, aperçoit un groupe de jeunes et les avertit à distance : « Pas aujourd'hui. Restez en ville. »",
-        "La mise en garde ne suffit pourtant pas à effacer la curiosité des trois amis. Le soir venu, Akira, Ren et Mira traversent le secteur ancien.",
-        "Au fil de leur progression, quelque chose change. Les trames semblent progressivement se vider. L'environnement devient inhabituellement calme.",
-        "Mira finit par exprimer son malaise : « Je ne le sens pas. Rentrons. » Akira, toujours tenté par la curiosité, répond : « Cinq minutes. On regarde, c'est tout. »",
-        "Puis vient le premier signe. Un bourdonnement. Des anneaux apparaissent sur l'eau. Les ombres s'étirent. Ren remarque lui aussi que quelque chose ne va pas : « Tu entends ça ? »",
-        "Le phénomène semble ensuite se dissiper. Pendant un instant, le soulagement paraît possible.",
-        "Mira observe la situation et comprend qu'il vaut mieux ne pas attendre davantage : « Ça se dissipe… Venez, partons. »",
-        "Mais l'anomalie n'a pas disparu. Elle apparaît derrière Mira et l'aspire.",
-        "Ren réagit immédiatement. Il se jette pour tenter de la retenir : « Mira ! Attrape ma main ! » Il disparaît à son tour.",
-        "Akira se précipite vers eux : « REN ! MIRA ! » Il est à son tour happé par le phénomène. L'Écho se manifeste dans une expérience qu'il ne comprend pas.",
-        "Lorsque les unités de l'Institut arrivent sur le secteur, le quai est déjà encerclé. L'anomalie provoque une explosion surnaturelle qui endommage une partie du port.",
-        "Akira perd progressivement connaissance. Sa dernière inquiétude reste celle de ses amis : « Où… sont-ils ? »",
-        "La page suivante est blanche. Une impression confuse apparaît : un plafond d'hôpital, encore flou.",
-        "L'histoire s'arrête sur cette image. Fin du chapitre 1. Le chapitre 2 commencera avec son réveil dans l'établissement de l'Institut."
-      ]
-    },
-    {
-      "kicker": "FIN DE LA PREMIÈRE PARTIE",
-      "title": "Une histoire qui commence par une absence",
-      "paragraphs": [
-        "Le monde a changé depuis l'Année 0. Les États se sont adaptés. Les institutions se sont organisées. Les capacités ont commencé à être étudiées et les expéditions ont ouvert de nouvelles perspectives.",
-        "Mais pour Akira, l'histoire ne commence pas par une ambition scientifique ou une volonté de découvrir le monde.",
-        "Elle commence par une absence.",
-        "Et c'est cette absence qui va progressivement l'entraîner bien au-delà de Valdéris."
-      ]
-    },
-    {
-      "kicker": "CHAPITRE 2",
-      "title": "NO TRACE — Les absents",
-      "paragraphs": [
-        "Le plafond blanc se dessine progressivement devant les yeux d'Akira. Un signal régulier accompagne le silence de la pièce. Il tente de comprendre où il se trouve, mais ses souvenirs restent confus. La dernière chose dont il se rappelle clairement est le vieux port, les anneaux sur l'eau et la disparition de ses deux amis.",
-        "Lorsqu'il tourne la tête, il aperçoit ses parents. Éliane est assise près de son lit. Tarek se tient à quelques pas. Tous deux semblent avoir passé de longues heures à attendre son réveil.",
-        "Éliane remarque immédiatement qu'il reprend connaissance. Elle lui prend la main et lui demande doucement s'il l'entend. Akira répond faiblement. Pendant quelques secondes, il ne dit rien. Il regarde simplement ses parents, comme s'il cherchait à retrouver ses repères.",
-        "Mais les souvenirs reviennent rapidement.",
-        "Il se redresse avec difficulté et demande où sont Ren et Mira. Éliane essaie de le calmer. Tarek lui explique que ses deux amis ont disparu pendant l'incident et que les recherches se poursuivent.",
-        "Akira refuse de considérer cette réponse comme suffisante. Il veut savoir où ils se trouvent, ce que les équipes ont découvert et pourquoi personne ne peut lui dire ce qui leur est arrivé. Ses parents n'ont malheureusement aucune certitude à lui apporter.",
-        "Un représentant de l'Institut vient ensuite faire le point sur la situation. Il confirme que les opérations de recherche se poursuivent dans le secteur portuaire et dans les environs. Les équipes n'ont toutefois pas encore localisé Ren et Mira.",
-        "Akira écoute attentivement chacune de ses paroles. Il demande si les recherches vont continuer et insiste pour que ses amis ne soient pas abandonnés. Le représentant lui assure que les opérations restent en cours. Il ne lui promet pas un résultat qu'il ne peut garantir.",
-        "L'entretien se poursuit ensuite en privé. Le représentant de l'Institut explique à Akira que les observations réalisées pendant l'incident ont révélé une manifestation liée à l'Écho. Il lui annonce qu'il est Éveillé.",
-        "La nouvelle le laisse perplexe. Akira connaît l'existence des Éveillés, comme tous les habitants de Néréth, mais il n'avait jamais imaginé être directement concerné. Il cherche à comprendre ce que cette découverte signifie pour lui.",
-        "Pourtant, sa première préoccupation reste la même. Il demande si son Éveil pourrait permettre de retrouver Ren et Mira. Le représentant lui explique qu'il faudra étudier sa manifestation et en comprendre les limites. Il ne prétend pas disposer d'une solution immédiate.",
-        "Akira découvre ainsi une nouvelle réalité à laquelle il n'était pas préparé. Il est désormais concerné personnellement par le phénomène qui a bouleversé Néréth, mais cette découverte ne lui apporte aucune réponse sur la disparition de ses amis.",
-        "Son statut est traité de manière confidentielle par l'Institut. Ses parents sont informés de son état et des circonstances générales de l'incident, mais ne reçoivent pas d'information sur son Éveil. Cette confidentialité vise notamment à protéger les mineurs des pressions familiales.",
-        "Les jours suivants sont consacrés à son rétablissement. Les examens médicaux et les visites rythment son séjour. Akira espère chaque fois qu'une nouvelle information lui sera communiquée au sujet de Ren et Mira. Mais les recherches ne donnent toujours aucun résultat permettant de les retrouver.",
-        "Lorsqu'il peut enfin rentrer chez lui, il retrouve un environnement familier. Pourtant, quelque chose a changé. Les habitudes de la maison continuent, mais Akira ne participe plus aux conversations avec la même spontanéité.",
-        "Noa, sa petite sœur, essaie de retrouver leur complicité habituelle. Elle lui parle de l'école, lui pose des questions sur son séjour et tente parfois de le taquiner comme avant. Akira répond, mais son attention se détourne souvent vers les nouvelles concernant ses amis.",
-        "Noa finit par lui demander si Ren et Mira vont revenir. Akira ne sait pas quoi lui répondre. Il refuse toutefois de croire que leur disparition constitue la fin de leur histoire.",
-        "Pendant ce temps, l'incident du vieux port devient un sujet public. Les médias diffusent les premières informations sur les dégâts, les témoignages et les opérations de recherche. Les habitants de Valdéris cherchent à comprendre ce qui s'est produit et quelles conséquences l'événement pourrait avoir sur le secteur portuaire.",
-        "Une enquête publique doit également examiner les circonstances de l'incident et ses répercussions sur les travailleurs et les habitants. Les informations restent cependant incomplètes. Plusieurs témoignages ne permettent pas encore de reconstituer précisément le déroulement du phénomène.",
-        "L'identité d'Akira comme Éveillé ne fait pas partie des informations communiquées au public. À l'extérieur de l'Institut, il est simplement considéré comme un adolescent rescapé de l'incident. Le caractère confidentiel de son statut demeure préservé.",
-        "Son retour au lycée ne lui permet pas davantage de retrouver son quotidien. Certains camarades veulent connaître les détails de cette nuit. D'autres répètent des rumeurs ou lui posent sans cesse des questions sur Ren et Mira. Akira répond parfois, puis préfère progressivement garder ses distances.",
-        "Le club de basket reste ouvert. Les trajets en train continuent. Les lieux où les trois amis avaient l'habitude de se retrouver n'ont pas changé. Pourtant, leur absence modifie désormais la manière dont Akira les perçoit.",
-        "Il comprend peu à peu qu'attendre les nouvelles de l'Institut ne lui suffira pas. Il reprend les informations accessibles sur l'incident, relit les articles et rassemble les éléments dont il dispose. Il commence à distinguer les faits observés des suppositions qui circulent.",
-        "Son carnet devient le premier support de ses recherches. Il y note le lieu de l'incident, les manifestations observées, l'intervention des unités de l'Institut, l'explosion et la disparition de ses amis. Plusieurs questions restent sans réponse, mais il décide de ne pas les remplacer par des conclusions hâtives.",
-        "Akira ne sait pas encore comment mener une véritable enquête. Il ignore également jusqu'où ses recherches pourront le conduire. Mais une décision devient de plus en plus claire : il ne veut plus rester passif.",
-        "Il veut comprendre ce qui s'est passé au vieux port. Il veut retrouver Ren et Mira.",
-        "Pour la première fois depuis l'incident, Akira choisit lui-même la direction qu'il souhaite donner à la suite de sa vie. Son objectif n'est pas encore de devenir un explorateur ni de maîtriser son Éveil. Il veut simplement retrouver ses amis et obtenir les réponses qui lui manquent.",
-        "La vie ordinaire continue autour de lui. Mais pour Akira, elle ne sera plus jamais exactement la même."
-      ]
-    },
-    {
-      "kicker": "CHAPITRE 3",
-      "title": "ECHOES OF THE HARBOR — Les voix du port",
-      "paragraphs": [
-        "Le port de Valdéris avait repris une partie de son activité, mais le secteur ancien restait marqué par l'incident. Depuis les zones accessibles, on distinguait encore les installations endommagées et les passages dont l'accès demeurait encadré. Les équipes avaient réorganisé certaines circulations pour permettre aux autres secteurs de continuer à fonctionner.",
-        "Les travailleurs ne parlaient pas tous de la même chose. Certains s'inquiétaient des retards et des changements d'horaires ; d'autres revenaient sans cesse sur ce qu'ils avaient entendu ou aperçu cette nuit-là. Les conversations s'interrompaient souvent lorsqu'un responsable passait à proximité.",
-        "Tarek devait se rendre près du port pour suivre des questions de coordination liées aux opérations en cours. Akira l'accompagna jusqu'à la limite de la zone ouverte au public. Il ne cherchait pas à franchir les barrières. Il voulait simplement revoir les lieux de jour, sans les ombres ni le silence de cette nuit.",
-        "Tarek observa les installations avant de reprendre la marche. « Les équipes font ce qu'elles peuvent pour remettre les choses en ordre. Mais certains accès resteront fermés tant que les vérifications ne seront pas terminées. »",
-        "Akira regarda les barrières. « Et après ? On pourra retourner partout comme avant ? »",
-        "« Pas partout immédiatement. Il faudra d'abord savoir ce qui peut être remis en service sans risque. » Tarek marqua une pause. « Je sais que tu voudrais une réponse plus simple. Je n'en ai pas. »",
-        "Akira lui demanda si les travailleurs avaient parlé de l'anomalie. Son père répondit que les témoignages étaient nombreux, mais parfois contradictoires. Certains avaient entendu un bruit inhabituel sans voir quoi que ce soit. D'autres décrivaient une lumière ou un mouvement qu'ils n'arrivaient pas à situer précisément.",
-        "« Tu ne peux pas choisir le témoignage qui te plaît le plus et en faire une certitude », ajouta Tarek. « Il faut savoir qui a vu quoi, depuis quel endroit, et ce qu'il a réellement pu observer. »",
-        "La remarque resta dans l'esprit d'Akira. Il avait déjà commencé à séparer les faits de ses suppositions dans son carnet. Pourtant, face à l'absence de Ren et de Mira, il lui arrivait encore de chercher une réponse dans chaque phrase entendue.",
-        "Une première séance publique consacrée à l'incident devait permettre aux habitants et aux travailleurs de transmettre leurs observations. Akira demanda à Tarek s'il pouvait y assister. Son père hésita, puis lui rappela qu'il n'était pas obligé d'écouter toutes les discussions ni de répondre à chaque question.",
-        "La salle accueillait des personnes venues pour des raisons différentes. Des travailleurs voulaient comprendre les conséquences sur leurs activités. Des habitants cherchaient à savoir si les secteurs voisins étaient sûrs. D'autres espéraient obtenir des informations sur les recherches concernant les deux adolescents disparus.",
-        "La personne chargée de recueillir les témoignages rappela que la séance ne devait pas devenir un concours d'explications. Il fallait distinguer ce que chacun avait directement observé, ce qu'il avait appris d'une autre personne et ce qu'il supposait seulement.",
-        "Un travailleur expliqua qu'il avait entendu un bourdonnement, mais qu'il n'avait pas vu l'origine du son. Une habitante raconta avoir remarqué un changement inhabituel à la surface de l'eau depuis un autre point du port. Un troisième témoin reconnut qu'il avait quitté les lieux avant le début de l'incident et ne pouvait donc pas confirmer les récits entendus ensuite.",
-        "Akira écoutait sans prendre immédiatement position. Les descriptions ne correspondaient pas toujours, mais cela ne signifiait pas nécessairement que quelqu'un mentait. Les personnes n'avaient pas occupé les mêmes endroits et n'avaient pas observé les mêmes choses.",
-        "Lorsqu'on lui donna la parole, Akira expliqua qu'il se trouvait dans le secteur avec Ren et Mira. Il décrivit les anneaux apparus sur l'eau, le bourdonnement et les ombres qui s'étaient étirées. Il raconta ensuite la disparition de Mira, la tentative de Ren pour la retenir, puis le moment où il avait lui-même été entraîné.",
-        "Il s'arrêta avant de prétendre comprendre ce qui s'était produit. « Après, je ne sais pas. Je me suis réveillé à l'Institut. Je ne peux pas expliquer ce qui nous a pris ni pourquoi mes amis ont disparu. »",
-        "La personne chargée de la séance le remercia et lui demanda si certains détails pouvaient être précisés plus tard, dans le cadre du suivi de l'enquête. Akira accepta. Il n'avait pas obtenu de réponse, mais il avait pu faire consigner ce qu'il avait réellement vu.",
-        "En sortant, il entendit plusieurs conversations reprendre. Certains rapprochaient les témoignages ; d'autres continuaient à avancer des explications différentes. Un journaliste lui posa une question sur la nuit de l'incident. Akira répondit qu'il avait déjà transmis son témoignage et qu'il n'avait rien de plus à ajouter.",
-        "Sur le chemin du retour, il consulta les notes qu'il avait prises. Il ajouta une nouvelle distinction : les observations directes, les témoignages rapportés et les interprétations. Il comprenait mieux pourquoi l'enquête ne pouvait pas conclure en quelques heures.",
-        "À la maison, Noa l'attendait avec une question. « Alors, ils ont trouvé quelque chose ? » Akira posa son carnet sur la table. « Ils ont recueilli des témoignages. Mais personne ne sait encore exactement ce qui s'est passé. »",
-        "Noa baissa les yeux. « Et pour Ren et Mira ? » Akira secoua la tête. Il aurait voulu lui annoncer une bonne nouvelle. À la place, il lui dit qu'il continuerait à chercher. Noa ne répondit pas tout de suite, puis lui demanda s'il voulait manger avant que le repas refroidisse.",
-        "Plus tard, Éliane remarqua qu'il avait passé une grande partie de la soirée à relire ses notes. Elle lui conseilla de faire une pause. Akira protesta qu'il ne voulait pas perdre de temps, mais elle lui rappela qu'une recherche menée avec fatigue pouvait aussi conduire à de mauvaises conclusions.",
-        "Il finit par refermer son carnet. Les paroles de son père et celles des personnes présentes à la séance se rejoignaient sur un point : une information n'avait de valeur que si l'on savait d'où elle venait et ce qu'elle permettait réellement d'affirmer.",
-        "Akira ne renonçait pas à retrouver ses amis. Il comprenait seulement que l'enquête publique et sa recherche personnelle n'étaient pas exactement la même chose. La première devait établir les circonstances de l'incident ; la seconde devait aussi retrouver la trace de Ren et de Mira.",
-        "Avant de dormir, il relut les deux noms inscrits en haut d'une page. Il ajouta dessous une phrase courte : « Ne pas confondre une piste avec une réponse. »",
-        "Le lendemain, il lui faudrait reprendre ses recherches avec davantage de méthode. Les témoignages du port avaient ouvert plusieurs questions, mais aucune ne lui permettait encore de comprendre l'anomalie. Pour avancer, il lui faudrait des informations plus précises que les rumeurs et les souvenirs isolés.",
-        "À Valdéris, les activités reprenaient peu à peu. Pourtant, derrière les barrières du vieux port, les vérifications continuaient. Et dans le carnet d'Akira, la liste des questions sans réponse restait plus longue que celle des faits établis."
-      ]
-    },
-    {
-      "kicker": "CHAPITRE 4",
-      "title": "AFTER THE SILENCE — Ce qui reste",
-      "paragraphs": [
-        "Le lundi suivant, Akira arriva au lycée avant la sonnerie. La cour n'était pas encore pleine. Quelques élèves traversaient déjà l'espace entre les bâtiments, leurs sacs à l'épaule, tandis que les conversations du matin se formaient par petits groupes.",
-        "Il avait repris son carnet avec lui. Depuis la séance publique, il y avait ajouté des témoignages, des dates et plusieurs questions. Les pages lui semblaient plus ordonnées qu'auparavant, mais aucune ne contenait le renseignement qu'il attendait.",
-        "Un camarade l'interpella près de l'entrée. Il lui demanda si les recherches au port avaient avancé et s'il avait appris quelque chose sur Ren et Mira. Akira répondit qu'il n'y avait pas de nouvelle confirmée.",
-        "L'élève hésita, puis évoqua une discussion entendue la veille. Quelqu'un prétendait que les disparus avaient été emmenés loin de Valdéris. Akira lui demanda d'où venait cette information. Le camarade ne sut pas répondre.",
-        "« Alors, ce n'est pas une information », conclut Akira. Il n'avait pas voulu être sec. Pourtant, il vit son interlocuteur se refermer et comprit que sa réponse avait pu paraître brutale.",
-        "En classe, il essaya de suivre le cours. Il prit des notes, répondit lorsqu'on l'interrogea et termina l'exercice demandé. Mais chaque fois qu'un bruit de pas s'arrêtait dans le couloir, son attention se détournait quelques secondes.",
-        "À la pause, il retrouva le terrain du club de basket. Les lignes blanches étaient toujours là, les ballons rebondissaient avec le même bruit et les joueurs reprenaient leurs habitudes. Cette normalité lui parut presque déplacée.",
-        "Un des élèves lui lança un ballon. Akira le rattrapa et rejoignit l'exercice. Il manqua son premier tir, récupéra le rebond et recommença. Personne ne lui demanda de raconter l'incident ; pendant quelques minutes, on lui parla seulement du jeu.",
-        "À la fin de la séance, il resta près du panier pour ranger les ballons. Un coéquipier lui demanda s'il comptait revenir régulièrement. Akira répondit qu'il essaierait. Il ne voulait pas promettre une présence qu'il ne savait pas encore tenir.",
-        "« Tu n'es pas obligé de faire comme si rien ne s'était passé », lui dit l'autre garçon. Akira hocha la tête. « Je sais. Mais je ne veux pas non plus laisser tout le reste disparaître. »",
-        "Sur le trajet du retour, le train longea les installations portuaires. Depuis la fenêtre, Akira distingua les grues, les voies de service et les zones où l'activité avait repris. Plus loin, les barrières du secteur ancien interrompaient encore la continuité des quais.",
-        "Il essaya de retrouver mentalement la position des trois amis cette nuit-là. Il se souvenait de l'eau, du bourdonnement et des anneaux. Mais les distances exactes lui échappaient. Il nota cette incertitude dans son carnet au lieu de dessiner un plan qu'il aurait été incapable de justifier.",
-        "À la maison, Noa avait étalé ses affaires sur la table. Elle déplaça ses cahiers pour lui faire une place. « Tu travailles encore sur le port ? » demanda-t-elle.",
-        "« Oui. J'essaie de remettre les choses dans l'ordre. »",
-        "Noa regarda les pages couvertes de mots. « Tu écris beaucoup, mais tu trouves quelque chose ? »",
-        "Akira prit un instant avant de répondre. « Pas encore. Écrire ne fait pas apparaître les réponses. Ça m'aide surtout à ne pas mélanger ce que je sais avec ce que j'imagine. »",
-        "Elle sembla réfléchir à cette distinction. Puis elle lui demanda si Ren et Mira avaient l'habitude de venir chez eux après les cours. Akira lui rappela quelques après-midi où Ren s'installait sans attendre qu'on l'invite et où Mira vérifiait toujours qu'elle n'oubliait rien en repartant.",
-        "Noa eut un petit sourire. « Ren prenait toujours le dernier verre. »",
-        "« Il disait qu'il avait besoin de récupérer après le basket. »",
-        "« Et Mira disait qu'il avait surtout besoin d'apprendre à demander. »",
-        "Le souvenir les fit sourire tous les deux, mais le silence revint rapidement. Akira ne chercha pas à le remplir. Il comprenait que Noa aussi avait besoin de parler de ses amis comme de personnes qui avaient réellement partagé leur vie, et pas seulement comme de deux noms dans une enquête.",
-        "Plus tard, Tarek demanda à voir les notes. Il les parcourut sans les prendre à sa place. Certaines lignes distinguaient clairement les faits des récits rapportés ; d'autres mélangeaient encore une heure approximative, un lieu et une interprétation.",
-        "« Tu as fait un effort pour classer tout ça », dit-il. « Mais ici, tu as écrit que le phénomène s'est déplacé vers l'ouest. Tu l'as vu toi-même ? »",
-        "Akira relut la phrase. Il avait déduit cette direction d'un témoignage recueilli pendant la séance. « Non. C'est ce que la personne a compris depuis son poste. Je vais le préciser. »",
-        "Tarek lui rendit le carnet. « C'est important. Si tu veux comprendre, tu dois aussi accepter de corriger tes propres notes. »",
-        "Akira barra la phrase et la réécrivit. Il ne ressentit pas cette correction comme un recul. Au contraire, elle lui évitait de bâtir la suite sur une certitude qui n'en était pas une.",
-        "Éliane passa dans la pièce après sa journée. Elle demanda à Akira s'il avait mangé et lui rappela qu'il devait dormir suffisamment pour reprendre les cours. Il répondit qu'il allait terminer une dernière page. Elle ne lui interdit pas de continuer, mais resta près de lui le temps qu'il range ses affaires.",
-        "Lorsqu'il fut seul, Akira ouvrit une page vierge. Il écrivit trois colonnes : « Observé », « Rapporté », « À vérifier ». Sous la dernière, il inscrivit les questions qui revenaient le plus souvent : les comptes rendus accessibles de l'incident, les relevés publics concernant le secteur ancien et les informations confirmées sur les recherches.",
-        "Il savait que les documents officiels ne lui donneraient pas nécessairement toutes les réponses. Certains éléments pouvaient être absents, incomplets ou réservés aux équipes chargées de l'enquête. Mais les archives publiques constituaient un point de départ plus solide que les conversations anonymes.",
-        "Il referma le carnet et regarda les deux noms inscrits sur la première page. Il n'avait toujours aucune nouvelle de Ren et Mira. Il ne pouvait pas promettre à Noa qu'ils reviendraient, ni prétendre savoir ce qui leur était arrivé.",
-        "En revanche, il pouvait choisir sa prochaine démarche. Le lendemain, il chercherait les documents publics liés à l'incident et vérifierait ce qu'ils permettaient réellement d'établir. Il ne savait pas encore qui pourrait l'aider à les interpréter, ni jusqu'où cette recherche le conduirait.",
-        "Pour cette fois, il ne nota pas une hypothèse de plus. Il écrivit simplement : « Commencer par les sources. » Puis il rangea le carnet dans son sac, prêt à reprendre le lendemain."
-      ]
+     "title": "Trajectoire",
+     "text": "Elin devient progressivement capable de diriger ses propres équipes, de déléguer et de reconnaître les compétences d’autrui sans craindre de perdre sa propre valeur."
     }
-  ]
+   ],
+   "height": "1,68 m"
+  },
+  {
+   "name": "Iven NORELL",
+   "age": "19 ans",
+   "origin": "Lumeris · Eldoria",
+   "role": "Personnage principal",
+   "status": "Éveillé",
+   "summary": "Méthodique, réservé, curieux et perfectionniste. Analyste de terrain, il cherche à distinguer les sensations, les mesures et les hypothèses.",
+   "ability": "Écho de Structure",
+   "abilitySummary": "Par contact physique, Iven perçoit certaines vibrations traversant les matériaux et des variations de structure. Il peut détecter des cavités, des irrégularités et des vibrations inhabituelles, mais ne voit pas à travers les surfaces.",
+   "relations": "Fils d’Elias et Nadine Norell ; frère cadet de Lenn. Il apprend auprès d’Akira, Elin et Darel à relier intuition, théorie et expérience de terrain.",
+   "visual": "Portrait manga disponible",
+   "image": "iven-norell",
+   "sections": [
+    {
+     "title": "Famille et formation",
+     "text": "Son père, Elias, est ingénieur en structures et infrastructures ; sa mère, Nadine, travaille dans les archives scientifiques ; son frère aîné, Lenn, exerce dans une institution technique d’Eldoria. Iven suit une formation scientifique à Lumeris et s’intéresse aux matériaux, aux structures et aux phénomènes physiques."
+    },
+    {
+     "title": "Déclenchement de l’Éveil",
+     "text": "La base de travail du dossier situe son Éveil après un incident structurel dans un établissement qu’il fréquente. Il perçoit des vibrations inhabituelles avant les autres, sans obtenir pour autant une interprétation complète de la situation."
+    },
+    {
+     "title": "Personnalité",
+     "text": "Iven est méthodique, réservé, curieux et perfectionniste. Il supporte mal de présenter une conclusion lorsque les données lui semblent insuffisantes. Il apprend à prendre certaines décisions malgré l’incertitude et à reconnaître la valeur des observations de terrain."
+    },
+    {
+     "title": "Limites de l’Écho de structure",
+     "text": "Le contact physique est nécessaire. Le bruit réduit la précision et la distance dégrade les informations. Une utilisation prolongée provoque une fatigue sensorielle et des troubles de l’équilibre. Iven ne voit pas à travers les matériaux et ne sait pas automatiquement ce qui se trouve derrière une surface."
+    },
+    {
+     "title": "Trajectoire",
+     "text": "Il rejoint les Prospecteurs pour confronter ses connaissances aux observations réelles. Avec Akira, il découvre l’utilité de l’intuition ; avec Elin, le poids des contraintes pratiques ; avec Darel, la valeur de l’expérience. Il poursuit ses recherches sans prétendre abolir les limites de la connaissance."
+    }
+   ],
+   "height": "1,70 m"
+  },
+  {
+   "name": "Soren VEYRAN",
+   "age": "16 ans",
+   "origin": "Nocterre",
+   "role": "Personnage principal",
+   "status": "Éveillé · non déclaré",
+   "summary": "Vigilant, déterminé, protecteur et prudent. Il anticipe parfois tant de menaces qu’il peine à profiter des moments ordinaires.",
+   "ability": "Dissipation résonante",
+   "abilitySummary": "La Dissipation résonante permet de répartir une partie d’une contrainte reçue sur une surface maintenue au contact. L’effet est défensif et limité : il n’annule pas l’impact et ne crée pas de bouclier absolu.",
+   "relations": "Fils de Lysa Veyran ; frère cadet de Nila et neveu de Darven. Nila et Darven vivent à l’étranger, séparément l’un de l’autre.",
+   "visual": "Portrait manga disponible",
+   "image": "soren-veyran",
+   "sections": [
+    {
+     "title": "Famille et situation à Nocterre",
+     "text": "Soren vit à Nocterre avec sa mère Lysa. Sa sœur aînée Nila et son oncle Darven sont des exilés vivant à l’étranger, mais dans des lieux distincts. Les informations fragmentaires, les déplacements difficiles et les inquiétudes familiales pèsent sur ses décisions."
+    },
+    {
+     "title": "Éveil et personnalité",
+     "text": "Soren s’est éveillé en protégeant un membre de sa famille. Il est vigilant, déterminé, protecteur et prudent. Il peut anticiper tant de menaces qu’il finit par perdre de vue les moments ordinaires. Selon la décision canonique du dossier, sa capacité ne laisse pas de trace visible et il n’est jamais déclaré à Nocterre ; Lysa le protège."
+    },
+    {
+     "title": "Méfiance et responsabilité",
+     "text": "Il se méfie d’un ancien collaborateur de l’OAI qui a changé de position après avoir découvert l’innocence d’une famille qu’il avait contribué à poursuivre. Le changement de cet homme ne garantit ni confiance ni pardon ; Soren conserve le droit de garder ses distances."
+    },
+    {
+     "title": "Rencontre avec Akira",
+     "text": "Akira agit spontanément et pose beaucoup de questions ; Soren connaît mieux les risques et les habitudes locales. Leur alliance se construit après des désaccords, lorsqu’ils comprennent que leurs expériences sont complémentaires."
+    },
+    {
+     "title": "Trajectoire",
+     "text": "Soren contribue à rendre visibles les conséquences humaines de l’isolement nocterrien. Il participe à la transformation de son pays sans devenir dirigeant ni héros officiel. Il reste lié à Nocterre tout en pouvant voyager."
+    },
+    {
+     "title": "Limites de la Dissipation résonante",
+     "text": "Le contact avec une surface capable de transmettre la contrainte est nécessaire. L’effet dure peu de temps ; protéger plusieurs personnes réduit la précision ; une utilisation prolongée provoque fatigue et perte de stabilité. Certaines surfaces ne permettent qu’une faible redistribution."
+    }
+   ],
+   "height": "1,76 m"
+  }
+ ],
+ "states": [
+  {
+   "name": "Vérénia",
+   "capital": "Aurélys",
+   "identity": "Puissance commerciale et maritime de l’ouest, organisée autour d’une vallée fluviale.",
+   "centres": "Valdéris · Montclair",
+   "regions": "Aurélys · Valdéris · Erynd · Liorane · Valmore",
+   "note": "Le fleuve Auréon relie les Monts d’Erynd à l’estuaire de Valdéris.",
+   "population": "17,0 M"
+  },
+  {
+   "name": "Drakor",
+   "capital": "Karsen",
+   "identity": "État de direction industrielle, articulant pouvoir politique, défense et intérêts industriels.",
+   "centres": "Brask · Therys · Rhovak · Belkor",
+   "regions": "Karsen · Varkhane · Brask · Therys · Dornel",
+   "note": "Le Directoire comprend neuf membres répartis en trois collèges.",
+   "population": "22,0 M"
+  },
+  {
+   "name": "Eldoria",
+   "capital": "Lumeris",
+   "identity": "Puissance scientifique, académique et patrimoniale, associée aux montagnes, forêts et vestiges.",
+   "centres": "Arken · Vaelor · Sylven · Dalmor",
+   "regions": "Lumeris · Ormont · Vaeloria · Sylvaris · Caldris",
+   "note": "Le CNRP et la DNE structurent la recherche patrimoniale et les explorations.",
+   "population": "11,5 M"
+  },
+  {
+   "name": "Nocterre",
+   "capital": "Ysmark",
+   "identity": "République autoritaire isolée, marquée par l’autosuffisance et le contrôle intérieur.",
+   "centres": "Ostmar · Thalvek · Norvask",
+   "regions": "Plaines du Nord · Hautes Marches · Bassin central · Marches orientales",
+   "note": "L’OAI est une structure clandestine distincte de la population et de l’ensemble de l’État.",
+   "population": "5,5 M"
+  },
+  {
+   "name": "Solméra",
+   "capital": "Méridia",
+   "identity": "République maritime décentralisée, structurée autour d’une péninsule et d’archipels.",
+   "centres": "Nymara · Calyren",
+   "regions": "Méridia · Nym · Orvane · Sépulcre · Calyra",
+   "note": "Les conseils régionaux et les institutions maritimes participent à la gouvernance.",
+   "population": "9,0 M"
+  }
+ ],
+ "sagas": [
+  {
+   "name": "Saga I — Les premières traces",
+   "range": "Arcs 1 à 5"
+  },
+  {
+   "name": "Saga II — Les vérités fragmentées",
+   "range": "Arcs 6 à 11"
+  },
+  {
+   "name": "Saga III — Le pays qui se ferme",
+   "range": "Arcs 12 à 16"
+  },
+  {
+   "name": "Saga IV — Les retrouvailles et la seconde quête",
+   "range": "Arcs 17 à 20"
+  },
+  {
+   "name": "Saga V — Au-delà des frontières connues",
+   "range": "Arcs 21 à 26"
+  },
+  {
+   "name": "Saga VI — BEYOND",
+   "range": "Arcs 27 à 30"
+  }
+ ],
+ "principles": [
+  "Les éléments explicitement validés priment sur les propositions de travail.",
+  "L’origine ultime de L’Écho demeure inconnue.",
+  "Les pouvoirs possèdent des limites, des coûts et des conditions d’utilisation.",
+  "Le monde continue d’évoluer indépendamment du parcours d’Akira.",
+  "Une hypothèse ne devient pas un fait établi sans validation.",
+  "Source de référence : Dossier maître V4.0. Les noms de personnages suivent le format Prénom NOM.",
+  "Les fiches visuelles validées par l’auteur (âges, tailles, fonctions, citations) font foi et complètent le Dossier maître V4.0."
+ ],
+ "secondaryCharacters": [
+  {
+   "name": "Tarek SEÏ",
+   "role": "Père d’Akira et de Noa",
+   "note": "Entourage familial de Valdéris.",
+   "image": "tarek-sei",
+   "sections": [
+    {
+     "title": "Fonction et quotidien",
+     "text": "Tarek travaille dans un domaine civil lié à la maintenance et à la coordination technique portuaire. Il connaît l’activité du port, ses infrastructures et les changements de la ville."
+    },
+    {
+     "title": "Lien familial",
+     "text": "Il est le père d’Akira et de Noa. Les discussions avec Akira peuvent notamment porter sur le port et les transports."
+    }
+   ]
+  },
+  {
+   "name": "Éliane SEÏ",
+   "role": "Mère d’Akira et de Noa",
+   "note": "Entourage familial de Valdéris.",
+   "image": "eliane-sei",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "L’Annexe A du dossier maître fixe sa fonction canonique : infirmière au port de Valdéris."
+    },
+    {
+     "title": "Lien familial et repère de continuité",
+     "text": "Éliane est la mère d’Akira et de Noa. Le dossier contient une ancienne description d’activité administrative indépendante ; la décision validée de l’Annexe A (16 novembre 2026) prévaut et retient la fonction d’infirmière au port."
+    }
+   ]
+  },
+  {
+   "name": "Noa SEÏ",
+   "role": "Petite sœur d’Akira",
+   "note": "Ancrage affectif et vie familiale.",
+   "age": "10 ans au début de l’histoire",
+   "sections": [
+    {
+     "title": "Personnalité et rôle",
+     "text": "Noa est la petite sœur d’Akira. Vive, bavarde et souvent taquine, elle apporte un ancrage quotidien à la famille Seï et rappelle à Akira sa vie en dehors des expéditions."
+    }
+   ],
+   "height": "1,42 m"
+  },
+  {
+   "name": "Eron TAVIAN",
+   "role": "Père de Ren",
+   "note": "Entourage familial de Ren.",
+   "sections": [
+    {
+     "title": "Profession",
+     "text": "Eron est technicien spécialisé dans les systèmes de transport urbain."
+    },
+    {
+     "title": "Lien familial",
+     "text": "Il est le père de Ren et Nilo. Dans l’environnement familial Tavian, le travail, l’autonomie et la responsabilité occupent une place importante."
+    }
+   ]
+  },
+  {
+   "name": "Selma TAVIAN",
+   "role": "Mère de Ren",
+   "note": "Soutien et mémoire de la disparition.",
+   "sections": [
+    {
+     "title": "Profession et rôle",
+     "text": "Selma travaille dans un établissement scolaire. Elle représente un soutien familial et une présence importante après la disparition de Ren."
+    },
+    {
+     "title": "Lien familial",
+     "text": "Elle est la mère de Ren et Nilo."
+    }
+   ]
+  },
+  {
+   "name": "Nilo TAVIAN",
+   "role": "Frère cadet de Ren",
+   "note": "Relation fraternelle.",
+   "age": "12 ans au début de l’histoire",
+   "sections": [
+    {
+     "title": "Personnalité et rôle",
+     "text": "Nilo est le frère cadet de Ren. Plus bavard et démonstratif que son aîné, il partage avec lui une relation fraternelle faite de taquineries, de petites rivalités et d’une affection peu démonstrative."
+    }
+   ]
+  },
+  {
+   "name": "Yoren CELYS",
+   "role": "Père de Mira",
+   "note": "Infrastructures et cartographie urbaine.",
+   "sections": [
+    {
+     "title": "Profession",
+     "text": "Yoren travaille dans les infrastructures et la cartographie urbaine."
+    },
+    {
+     "title": "Lien familial",
+     "text": "Il est le père de Mira. Son domaine professionnel place les cartes, les infrastructures et la compréhension de la ville dans l’environnement familial de sa fille."
+    }
+   ]
+  },
+  {
+   "name": "Amara CELYS",
+   "role": "Mère de Mira",
+   "note": "Enseignement et programmes éducatifs.",
+   "sections": [
+    {
+     "title": "Profession",
+     "text": "Amara est enseignante et participe à des programmes éducatifs locaux."
+    },
+    {
+     "title": "Lien familial",
+     "text": "Elle est la mère de Mira et contribue à un environnement familial qui encourage la réflexion et l’expression personnelle."
+    }
+   ]
+  },
+  {
+   "name": "Lina CELYS",
+   "role": "Cousine de Mira",
+   "note": "Lien proche, presque fraternel.",
+   "age": "17 ans au début de l’histoire",
+   "sections": [
+    {
+     "title": "Lien familial",
+     "text": "Lina est la cousine de Mira et occupe une place proche de celle d’une sœur. Leur proximité constitue un lien familial important pour Mira."
+    }
+   ]
+  },
+  {
+   "name": "Lysa VEYRAN",
+   "role": "Mère de Soren",
+   "note": "Enjeu central de la protection familiale.",
+   "origin": "Nocterre",
+   "sections": [
+    {
+     "title": "Lien familial et protection",
+     "text": "Lysa est la mère de Soren et vit avec lui à Nocterre. Elle le protège et garde secret son Éveil : selon la décision validée du dossier, Soren n’est jamais déclaré aux autorités nocterriennes."
+    }
+   ],
+   "quote": "Mon fils… Tu es ma plus grande force."
+  },
+  {
+   "name": "Nila VEYRAN",
+   "role": "Sœur aînée de Soren",
+   "note": "Vit à l’étranger.",
+   "origin": "Exilée à l’étranger · lieu à fixer",
+   "sections": [
+    {
+     "title": "Lien familial et situation",
+     "text": "Nila est la sœur aînée de Soren. Elle a quitté Nocterre et vit à l’étranger. Elle est distincte de Darven : les deux membres de la famille vivent séparément."
+    }
+   ]
+  },
+  {
+   "name": "Darven VEYRAN",
+   "role": "Oncle de Soren",
+   "note": "Vit à l’étranger, séparément de Nila.",
+   "origin": "Exilé à l’étranger · lieu à fixer",
+   "sections": [
+    {
+     "title": "Lien familial et situation",
+     "text": "Darven est l’oncle de Soren. Il vit à l’étranger, séparément de Nila. Cette séparation est un élément établi du noyau familial Veyran."
+    }
+   ]
+  },
+  {
+   "name": "Maren VOSSAN",
+   "role": "Père de Darel",
+   "note": "Mémoire du travail portuaire.",
+   "sections": [
+    {
+     "title": "Parcours professionnel",
+     "text": "Maren, père de Darel, a été responsable d’équipe dans le transport portuaire. Son parcours fait partie de la mémoire familiale du travail portuaire."
+    }
+   ]
+  },
+  {
+   "name": "Iria VOSSAN",
+   "role": "Mère de Darel",
+   "note": "Ancrage familial et administratif.",
+   "sections": [
+    {
+     "title": "Parcours professionnel",
+     "text": "Iria, mère de Darel, a occupé une fonction administrative dans une structure de transport. Elle constitue un ancrage familial lié au monde du transport."
+    }
+   ]
+  },
+  {
+   "name": "Léna VOSSAN",
+   "role": "Sœur cadette de Darel",
+   "note": "Lien familial hors expédition.",
+   "sections": [
+    {
+     "title": "Lien familial",
+     "text": "Léna est la sœur cadette de Darel. Le dossier laisse son parcours personnel à développer ; sa fonction connue est de rappeler à Darel qu’il conserve une vie familiale hors des expéditions."
+    }
+   ]
+  },
+  {
+   "name": "Joran DELYS",
+   "role": "Père de Elin",
+   "note": "Équipements et compétences pratiques.",
+   "sections": [
+    {
+     "title": "Profession et lien familial",
+     "text": "Joran est technicien spécialisé dans les équipements de terrain. Il est le père d’Elin et de Milo."
+    }
+   ]
+  },
+  {
+   "name": "Sélia DELYS",
+   "role": "Mère de Elin",
+   "note": "Formation et exigence.",
+   "sections": [
+    {
+     "title": "Profession et lien familial",
+     "text": "Sélia enseigne dans un établissement technique. Elle est la mère d’Elin et de Milo ; la formation et l’exigence font partie de l’environnement familial Delys."
+    }
+   ]
+  },
+  {
+   "name": "Milo DELYS",
+   "role": "Frère cadet de Elin",
+   "note": "Lien familial et regard extérieur sur son ambition.",
+   "sections": [
+    {
+     "title": "Formation et lien familial",
+     "text": "Milo est le frère cadet d’Elin et suit une formation technique. Il offre un regard familial extérieur sur l’ambition et le parcours de sa sœur."
+    }
+   ]
+  },
+  {
+   "name": "Elias NORELL",
+   "role": "Père d’Iven",
+   "note": "Ingénierie des structures.",
+   "origin": "Lumeris · Eldoria (environnement familial)",
+   "sections": [
+    {
+     "title": "Profession et lien familial",
+     "text": "Elias est ingénieur en structures et infrastructures. Il est le père d’Iven et de Lenn."
+    }
+   ]
+  },
+  {
+   "name": "Nadine NORELL",
+   "role": "Mère d’Iven",
+   "note": "Archives scientifiques.",
+   "origin": "Lumeris · Eldoria (environnement familial)",
+   "sections": [
+    {
+     "title": "Profession et lien familial",
+     "text": "Nadine travaille dans les archives scientifiques. Elle est la mère d’Iven et de Lenn."
+    }
+   ]
+  },
+  {
+   "name": "Lenn NORELL",
+   "role": "Frère aîné d’Iven",
+   "note": "Contact avec les institutions techniques.",
+   "origin": "Eldoria",
+   "sections": [
+    {
+     "title": "Profession et lien familial",
+     "text": "Lenn est le frère aîné d’Iven et exerce dans une institution technique d’Eldoria. Son parcours le met en contact avec les institutions techniques du pays."
+    }
+   ]
+  },
+  {
+   "name": "Néria VALT",
+   "role": "Chercheuse à Therys",
+   "note": "Compare des archives de manifestations.",
+   "age": "31 ans",
+   "origin": "Therys · Drakor",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Néria mène des recherches comparatives sur les manifestations à partir de données provenant de plusieurs États. Elle remarque que les institutions ne décrivent pas toujours les phénomènes selon les mêmes méthodes."
+    },
+    {
+     "title": "Personnalité et contradiction",
+     "text": "Méthodique et curieuse, elle supporte mal les conclusions non documentées. Elle peut toutefois sous-estimer les contraintes politiques et économiques."
+    },
+    {
+     "title": "Parcours",
+     "text": "Elle rencontre l’équipe dans les premiers arcs drakoriens. Son enjeu est de préserver son indépendance scientifique tout en comprenant que publier une donnée peut avoir des conséquences pour un territoire ou une communauté."
+    }
+   ]
+  },
+  {
+   "name": "Odran KESS",
+   "role": "Représentant d’un consortium industriel",
+   "note": "Négociations et contrats.",
+   "age": "43 ans",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Odran représente un consortium industriel actif dans plusieurs régions. Il maîtrise les contrats, le financement et les négociations."
+    },
+    {
+     "title": "Position et contradiction",
+     "text": "Il estime que les découvertes financées par les entreprises doivent être encadrées par des accords précis. Il peut toutefois traiter les informations comme des actifs avant de considérer les communautés qui les ont produites."
+    },
+    {
+     "title": "Parcours et relation avec Darel",
+     "text": "Il entre dans l’histoire à Therys. Il peut financer une expédition puis s’opposer à la diffusion de ses résultats. Sa relation avec Darel repose sur la négociation et une méfiance professionnelle ; il n’est pas un antagoniste absolu."
+    }
+   ]
+  },
+  {
+   "name": "Sélène AYRAL",
+   "role": "Médiatrice de Solméra",
+   "note": "Défend l’autonomie locale et les habitants.",
+   "age": "38 ans",
+   "origin": "Solméra",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Sélène est médiatrice entre les habitants, les autorités régionales et les équipes extérieures."
+    },
+    {
+     "title": "Position",
+     "text": "Elle défend l’autonomie locale et la participation des habitants aux décisions concernant leur territoire. Elle n’est pas opposée à la recherche, mais refuse qu’une île soit traitée comme un simple terrain d’observation ou de prélèvement."
+    },
+    {
+     "title": "Parcours",
+     "text": "Dans l’arc des Territoires oubliés, elle oblige les protagonistes à négocier et à respecter les accords. Elle poursuit ensuite ses activités locales."
+    }
+   ],
+   "image": "selene-ayral",
+   "quote": "Une voix pour unir, une main pour apaiser."
+  },
+  {
+   "name": "Tévan RHOS",
+   "role": "Gardien des archives de Solméra",
+   "note": "Recoupe archives et témoignages.",
+   "age": "57 ans",
+   "origin": "Solméra",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Tévan est conservateur local du patrimoine. Il rassemble des documents, registres, récits oraux et traces matérielles."
+    },
+    {
+     "title": "Méthode et personnalité",
+     "text": "Il sait que les archives peuvent être incomplètes, mal datées ou interprétées selon les intérêts d’une époque. Il distingue le document, le témoignage, la mémoire et l’hypothèse."
+    },
+    {
+     "title": "Parcours",
+     "text": "Il aide le groupe à comparer des témoignages contradictoires et transmet une partie de ses archives aux générations suivantes."
+    }
+   ],
+   "image": "tevan-rhos",
+   "quote": "Les souvenirs d’un peuple sont sa plus grande force."
+  },
+  {
+   "name": "Edris HALLEN",
+   "role": "Archiviste d’Eldoria",
+   "note": "Veille à l’intégrité documentaire.",
+   "age": "46 ans",
+   "origin": "Eldoria",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Edris est archiviste spécialisé dans les documents historiques. Il croit aux procédures de vérification et à la préservation des documents."
+    },
+    {
+     "title": "Conflit et évolution",
+     "text": "Il découvre que certaines archives ont été classées de manière trop restrictive et que des erreurs administratives ont modifié leur interprétation. Son désaccord avec Liora Sen l’amène à comprendre que préserver un document ne signifie pas en contrôler l’accès."
+    },
+    {
+     "title": "Point à fixer",
+     "text": "Sa fonction exacte dans la hiérarchie institutionnelle d’Eldoria reste à harmoniser."
+    }
+   ],
+   "image": "edris-hallen"
+  },
+  {
+   "name": "Liora SEN",
+   "role": "Conservatrice du patrimoine d’Eldoria",
+   "note": "Préservation et circulation des documents.",
+   "age": "51 ans",
+   "origin": "Eldoria",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Liora est conservatrice du patrimoine. Elle estime que certaines pièces doivent être protégées tant que leur authenticité, leur stabilité et leur contexte ne sont pas établis."
+    },
+    {
+     "title": "Personnalité et contradiction",
+     "text": "Sa prudence est légitime, mais elle peut devenir excessive. Elle craint qu’une publication trop rapide ne provoque une dégradation ou une exploitation."
+    },
+    {
+     "title": "Parcours",
+     "text": "Elle confronte Edris et l’équipe à la responsabilité scientifique. Elle doit apprendre à distinguer une restriction justifiée d’une confiscation de connaissance."
+    }
+   ],
+   "image": "liora-sen",
+   "quote": "Protéger le passé est aussi façonner notre avenir."
+  },
+  {
+   "name": "Marek ILVAN",
+   "role": "Conseiller auprès des Éveillés",
+   "note": "Les capacités ne définissent pas la valeur d’une personne.",
+   "age": "34 ans",
+   "origin": "Eldoria",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Marek conseille et accompagne des personnes Éveillées aux capacités diverses. Il refuse de considérer un pouvoir comme une mesure de la valeur d’une personne."
+    },
+    {
+     "title": "Relation avec Akira",
+     "text": "Il peut aider Akira à comprendre certaines limites, mais ne devient pas son mentor principal."
+    },
+    {
+     "title": "Contradiction",
+     "text": "Sa difficulté est de ne pas laisser les protocoles institutionnels remplacer l’écoute individuelle."
+    }
+   ],
+   "image": "marek-ilvan"
+  },
+  {
+   "name": "Tess ARVEN",
+   "role": "Jeune Éveillée",
+   "note": "Refuse d’être réduite à son statut.",
+   "age": "17 ans",
+   "origin": "Eldoria",
+   "status": "Éveillée",
+   "sections": [
+    {
+     "title": "Fonction et situation",
+     "text": "Tess est une jeune Éveillée rencontrée lors des évaluations. Elle subit les attentes de son entourage, des institutions et de personnes intéressées par sa capacité."
+    },
+    {
+     "title": "Personnalité et trajectoire",
+     "text": "Elle refuse d’être réduite à son statut. Sa relation avec Akira repose sur une reconnaissance mutuelle, mais leurs objectifs restent distincts. Son parcours porte sur l’autonomie et le droit de construire une identité qui ne se limite pas à l’Éveil."
+    }
+   ],
+   "image": "tess-arven"
+  },
+  {
+   "name": "Varek SOL",
+   "role": "Intermédiaire indépendant",
+   "note": "Courtier en information, sans loyauté exclusive connue.",
+   "age": "40 ans",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Varek est un intermédiaire indépendant qui connaît des réseaux de contact dans les milieux scientifiques, économiques et exploratoires. Il ne dépend pas d’une organisation unique."
+    },
+    {
+     "title": "Personnalité et contradiction",
+     "text": "Il peut fournir une information utile tout en travaillant pour plusieurs clients. Il croit parfois pouvoir contrôler les conséquences des informations qu’il transmet."
+    },
+    {
+     "title": "Parcours",
+     "text": "Il joue un rôle dans la découverte du Cercle sans en connaître tous les secrets. Il devient progressivement plus sélectif dans ses échanges et limite certaines activités clandestines."
+    }
+   ],
+   "image": "varek-sol",
+   "origin": "Inconnue",
+   "quote": "L’information est une arme… à condition de savoir s’en servir."
+  },
+  {
+   "name": "Basile",
+   "role": "Compagnon de route de Ren",
+   "note": "Participe à son adaptation et à son parcours.",
+   "sections": [
+    {
+     "title": "Fonction dans le récit",
+     "text": "Basile est le premier allié important de Ren après sa disparition. Leur coopération commence par intérêt pratique et prudence, non par une amitié immédiate."
+    },
+    {
+     "title": "Relation et éléments à fixer",
+     "text": "Leur confiance se construit à travers des désaccords sur les risques, les priorités et les décisions. Son nom complet, son origine et son objectif personnel restent à définir ; le dossier propose plusieurs pistes sans en valider une."
+    }
+   ]
+  },
+  {
+   "name": "Sava",
+   "role": "Compagne de route de Mira",
+   "note": "Compétences relationnelles et négociation locale.",
+   "sections": [
+    {
+     "title": "Fonction dans le récit",
+     "text": "Sava est une alliée et un contrepoint de Mira. Elle connaît les réseaux de relations locales et les échanges informels, et sait négocier."
+    },
+    {
+     "title": "Personnalité et éléments à fixer",
+     "text": "Elle n’est pas moralement parfaite : elle peut protéger une information parce qu’elle l’a promis ou parce qu’elle y trouve un intérêt. Son nom complet et son passé restent à définir."
+    }
+   ],
+   "image": "sava"
+  },
+  {
+   "name": "Ena RHOV",
+   "role": "Responsable d’une équipe de Prospecteurs concurrente",
+   "note": "Rivale professionnelle à l’occasion.",
+   "age": "33 ans",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Ena dirige une équipe concurrente de Prospecteurs."
+    },
+    {
+     "title": "Position et personnalité",
+     "text": "Elle croit à la préparation, à la discipline et à la clarté des contrats. Elle estime que Darel accorde parfois trop de liberté à Akira."
+    },
+    {
+     "title": "Parcours",
+     "text": "Elle peut être rivale, partenaire ou adversaire ponctuelle. Elle n’est pas hostile par principe et continue de diriger sa propre équipe."
+    }
+   ],
+   "image": "ena-rhov"
+  },
+  {
+   "name": "Oren TAL",
+   "role": "Ancien compagnon d’expédition de Darel",
+   "note": "Conséquence durable de l’expédition de Lorn.",
+   "sections": [
+    {
+     "title": "Lien avec Darel",
+     "text": "Oren est un ancien compagnon d’expédition de Darel. Lors de l’expédition de Lorn, il est victime d’un accident qui entraîne une longue rééducation."
+    },
+    {
+     "title": "Fonction narrative",
+     "text": "Son parcours représente une conséquence durable de cette expédition et rappelle pourquoi Darel accorde autant d’importance à la préparation."
+    }
+   ],
+   "image": "oren-tal"
+  },
+  {
+   "name": "Aren DRAYE",
+   "role": "L’Inconnu",
+   "note": "Connaît le mécanisme central du déclenchement de l’Éveil humain, pas l’origine ultime de L’Écho.",
+   "ability": "Sourdine",
+   "abilitySummary": "Sa capacité peut interrompre temporairement la relation entre une personne Éveillée et L’Écho, empêchant l’utilisation de son pouvoir sans supprimer définitivement l’Éveil. L’effet reste limité et ne neutralise pas toutes les manifestations environnementales.",
+   "sections": [
+    {
+     "title": "Identité et rôle",
+     "text": "Aren est connu sous le nom de L’Inconnu. Il comprend le mécanisme central du déclenchement de l’Éveil humain, mais ne connaît pas l’origine ultime de L’Écho."
+    },
+    {
+     "title": "Sourdine et limites",
+     "text": "La proximité et la concentration sont nécessaires. L’effet est temporaire et ne concerne qu’un nombre limité de personnes ; les manifestations environnementales ne sont pas toutes neutralisées. Cette capacité demeure une anomalie personnelle et ne devient pas un outil reproductible par les protagonistes."
+    }
+   ],
+   "image": "aren-draye"
+  },
+  {
+   "name": "Halvard STENN",
+   "role": "Chancelier de Nocterre",
+   "note": "Dirigeant autoritaire, attaché à la souveraineté nationale.",
+   "age": "63 ans",
+   "origin": "Nocterre",
+   "image": "halvard-stenn",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Dirigeant autoritaire, attaché à la souveraineté nationale."
+    }
+   ]
+  },
+  {
+   "name": "Maëlys EDRANE",
+   "role": "Présidente du Conseil des Vallées (Eldoria)",
+   "note": "Attachée à la recherche et à la préservation.",
+   "age": "55 ans",
+   "origin": "Eldoria",
+   "image": "maelys-edrane",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Attachée à la recherche et à la préservation."
+    }
+   ]
+  },
+  {
+   "name": "Alaric VEYMONT",
+   "role": "Président de la République (Vérénia)",
+   "note": "Dirigeant sage, ferme et visionnaire, au service de son peuple.",
+   "age": "58 ans",
+   "origin": "Vérénia",
+   "image": "alaric-veymont",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Dirigeant sage, ferme et visionnaire, au service de son peuple."
+    }
+   ]
+  },
+  {
+   "name": "Kael DRAVORN",
+   "role": "Président du Directoire (Drakor)",
+   "note": "Direction générale, affaires civiles et relations stratégiques.",
+   "age": "61 ans",
+   "origin": "Drakor",
+   "image": "kael-dravorn",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Direction générale, affaires civiles et relations stratégiques."
+    }
+   ]
+  },
+  {
+   "name": "Isolde MARÉAN",
+   "role": "Présidente du Conseil fédéral (Solméra)",
+   "note": "Dirigeante visionnaire, au service de l’unité nationale.",
+   "age": "50 ans",
+   "origin": "Solméra",
+   "image": "isolde-marean",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Dirigeante visionnaire, au service de l’unité nationale."
+    }
+   ]
+  },
+  {
+   "name": "Séral VENN",
+   "role": "Personnage à préciser",
+   "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
+    }
+   ],
+   "image": "seral-venn"
+  },
+  {
+   "name": "Sylvar PELL",
+   "role": "Personnage à préciser",
+   "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
+    }
+   ],
+   "image": "sylvar-pell"
+  },
+  {
+   "name": "Marden KORR",
+   "role": "Personnage lié à l’OAI",
+   "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
+    }
+   ],
+   "image": "marden-korr"
+  },
+  {
+   "name": "Joran HASK",
+   "role": "Le Pisteur",
+   "note": "Fiche à compléter : le Pisteur dans le canon validé.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : le Pisteur dans le canon validé."
+    }
+   ],
+   "image": "joran-hask"
+  }
+ ],
+ "arcs": [
+  {
+   "n": 1,
+   "title": "L’Incident de Valdéris",
+   "desc": "Présenter le quotidien d’Akira, Ren et Mira, puis l’anomalie du port, les disparitions et les conséquences pour la ville et la famille Seï."
+  },
+  {
+   "n": 2,
+   "title": "Les Premières Traces",
+   "desc": "Introduire les Prospecteurs, Darel, Elin et Iven lors d’une première expédition en Vérénia."
+  },
+  {
+   "n": 3,
+   "title": "Au-delà des frontières",
+   "desc": "Découvrir Drakor et Therys, ses institutions scientifiques, ses acteurs industriels et une ancienne correspondance."
+  },
+  {
+   "n": 4,
+   "title": "Les Intérêts cachés",
+   "desc": "Explorer les contrats, les enjeux économiques et l’indépendance des équipes de Prospecteurs."
+  },
+  {
+   "n": 5,
+   "title": "Les Territoires oubliés",
+   "desc": "Rencontrer les habitants d’une île de Solméra et confronter mémoire locale et archives officielles."
+  },
+  {
+   "n": 6,
+   "title": "Les Héritages du passé",
+   "desc": "Explorer les archives d’Eldoria et les tensions entre recherche, conservation et contrôle documentaire."
+  },
+  {
+   "n": 7,
+   "title": "Les Frontières de l’Éveil",
+   "desc": "Étudier les conditions, les limites et les effets des capacités sans réduire les personnes à leur statut."
+  },
+  {
+   "n": 8,
+   "title": "Les Réseaux invisibles",
+   "desc": "Découvrir le Cercle, ses tendances internes et ses informations fragmentaires."
+  },
+  {
+   "n": 9,
+   "title": "Les Chemins de Ren",
+   "desc": "Suivre Ren de manière autonome, son adaptation et sa rencontre avec Basile."
+  },
+  {
+   "n": 10,
+   "title": "Les Chemins de Mira",
+   "desc": "Suivre le parcours indépendant de Mira, sa rencontre avec Sava et ses retrouvailles avec Ren."
+  },
+  {
+   "n": 11,
+   "title": "Le Monde en tension",
+   "desc": "Montrer les conséquences internationales des décisions locales et préparer l’arrivée à Nocterre."
+  },
+  {
+   "n": 12,
+   "title": "Les Portes de Nocterre",
+   "desc": "Entrer dans un État aux règles distinctes et découvrir la diversité de ses habitants."
+  },
+  {
+   "n": 13,
+   "title": "Soren VEYRAN",
+   "desc": "Introduire Soren comme protagoniste majeur, avec ses objectifs familiaux et sa méfiance."
+  },
+  {
+   "n": 14,
+   "title": "Les Ombres d’Ysmark",
+   "desc": "Enquêter sur l’OAI, ses pratiques clandestines et les personnes qui les contestent."
+  },
+  {
+   "n": 15,
+   "title": "Les Exilés",
+   "desc": "Explorer les conséquences humaines du régime et les parcours des familles séparées."
+  },
+  {
+   "n": 16,
+   "title": "L’Ouverture",
+   "desc": "Amorcer un dialogue limité entre Nocterre et Vérénia sans présenter le changement comme instantané."
+  },
+  {
+   "n": 17,
+   "title": "Les Retrouvailles",
+   "desc": "Réunir Akira, Ren et Mira et reconstruire progressivement leur relation."
+  },
+  {
+   "n": 18,
+   "title": "L’Homme qui éteint l’Éveil",
+   "desc": "Faire apparaître un individu capable d’interrompre l’accès d’Akira à sa capacité et lancer une nouvelle enquête."
+  },
+  {
+   "n": 19,
+   "title": "La Nouvelle Compagnie",
+   "desc": "Former une équipe élargie aux motivations diverses et apprendre à répartir les responsabilités."
+  },
+  {
+   "n": 20,
+   "title": "Les Fragments du secret",
+   "desc": "Rapprocher des informations issues des cinq États sans livrer prématurément les réponses."
+  },
+  {
+   "n": 21,
+   "title": "L’Affaire d’Orvane",
+   "desc": "Réexaminer l’incident secret de Solméra survenu en année 2 à partir de rapports et témoignages incomplets."
+  },
+  {
+   "n": 22,
+   "title": "Le Sépulcre",
+   "desc": "Explorer un territoire insulaire surveillé en respectant les autorisations et les stations d’expédition."
+  },
+  {
+   "n": 23,
+   "title": "Les Territoires éloignés",
+   "desc": "Développer des expéditions dans des environnements variés, avec leurs contraintes et leurs risques."
+  },
+  {
+   "n": 24,
+   "title": "Les Îles lointaines",
+   "desc": "Rencontrer des communautés insulaires et associer les habitants aux explorations."
+  },
+  {
+   "n": 25,
+   "title": "Les Abysses",
+   "desc": "Explorer les environnements maritimes profonds et leurs phénomènes encore mal compris."
+  },
+  {
+   "n": 26,
+   "title": "La Souveraineté des découvertes",
+   "desc": "Faire converger exploration, autorisations, partage des données et diplomatie."
+  },
+  {
+   "n": 27,
+   "title": "La Fracture du Cercle",
+   "desc": "Montrer les conséquences des divisions internes et les limites de l’influence du Cercle."
+  },
+  {
+   "n": 28,
+   "title": "Les Grandes convergences",
+   "desc": "Faire converger les conflits personnels, institutionnels et internationaux."
+  },
+  {
+   "n": 29,
+   "title": "Au bord de l’Inconnu",
+   "desc": "Rassembler les derniers indices et préparer la rencontre avec Aren."
+  },
+  {
+   "n": 30,
+   "title": "BEYOND",
+   "desc": "Conclure les parcours majeurs et révéler le mécanisme central de l’Éveil humain, sans expliquer l’origine ultime de L’Écho."
+  }
+ ],
+ "world": {
+  "total": "65 millions d’habitants",
+  "area": "≈ 775 000 km²",
+  "scale": "1° = 100 km"
+ },
+ "families": [
+  {
+   "name": "Famille Seï",
+   "place": "Valdéris · Vérénia",
+   "members": [
+    "Tarek SEÏ — père",
+    "Éliane SEÏ — mère",
+    "Akira SEÏ — fils aîné",
+    "Noa SEÏ — petite sœur"
+   ],
+   "summary": "Le foyer d’Akira et de Noa, au cœur de la vie familiale de Valdéris."
+  },
+  {
+   "name": "Famille Tavian",
+   "place": "Valdéris · Vérénia",
+   "members": [
+    "Eron TAVIAN — père",
+    "Selma TAVIAN — mère",
+    "Ren TAVIAN — fils aîné",
+    "Nilo TAVIAN — frère cadet de Ren"
+   ],
+   "summary": "La famille de Ren, marquée par sa disparition et ses conséquences."
+  },
+  {
+   "name": "Famille Celys",
+   "place": "Valdéris · Vérénia",
+   "members": [
+    "Yoren CELYS — père",
+    "Amara CELYS — mère",
+    "Mira CELYS — fille",
+    "Lina CELYS — cousine de Mira"
+   ],
+   "summary": "L’entourage de Mira, entre cartographie urbaine, enseignement et liens familiaux."
+  },
+  {
+   "name": "Famille Veyran",
+   "place": "Nocterre",
+   "members": [
+    "Lysa VEYRAN — mère",
+    "Soren VEYRAN — fils",
+    "Nila VEYRAN — sœur aînée de Soren",
+    "Darven VEYRAN — oncle de Soren"
+   ],
+   "summary": "Une famille dont les séparations et les choix pèsent sur le parcours de Soren."
+  },
+  {
+   "name": "Famille Vossan",
+   "place": "Localisation à préciser",
+   "members": [
+    "Maren VOSSAN — père de Darel",
+    "Iria VOSSAN — mère de Darel",
+    "Darel VOSSAN — fils et frère aîné",
+    "Léna VOSSAN — sœur cadette de Darel"
+   ],
+   "summary": "Les proches de Darel, liés notamment au monde portuaire."
+  },
+  {
+   "name": "Famille Delys",
+   "place": "Localisation à préciser",
+   "members": [
+    "Joran DELYS — père d’Elin",
+    "Sélia DELYS — mère d’Elin",
+    "Elin DELYS — fille et sœur aînée",
+    "Milo DELYS — frère cadet d’Elin"
+   ],
+   "summary": "L’entourage familial de Elin et son rapport à la formation et aux compétences pratiques."
+  },
+  {
+   "name": "Famille Norell",
+   "place": "Localisation à préciser",
+   "members": [
+    "Elias NORELL — père d’Iven",
+    "Nadine NORELL — mère d’Iven",
+    "Iven NORELL — fils et frère cadet",
+    "Lenn NORELL — frère aîné d’Iven"
+   ],
+   "summary": "Une famille liée à l’ingénierie des structures et aux archives scientifiques."
+  }
+ ],
+ "galleryArchive": [
+  {
+   "src": "capitales-nereth",
+   "title": "Les cinq capitales de Néréth",
+   "caption": "Ysmark, Aurélys, Karsen, Lumeris et Méridia, une capitale par État, chacune avec sa trame et son architecture.",
+   "group": "Néréth"
+  },
+  {
+   "src": "carte-nereth",
+   "title": "Carte de Néréth",
+   "caption": "Les cinq États, leurs reliefs, fleuves, villes et la mer de l’Aube. Échelle : 1° = 100 km.",
+   "group": "Néréth"
+  },
+  {
+   "src": "carte-nereth-axes",
+   "title": "Carte de Néréth — axes de transport",
+   "caption": "Version complète avec les grands axes de transport entre les États.",
+   "group": "Néréth"
+  },
+  {
+   "src": "planche-verenia",
+   "title": "Vérénia",
+   "caption": "Ports, brique et verre, ponts et tramways : la puissance commerciale de l’ouest.",
+   "group": "Les États"
+  },
+  {
+   "src": "planche-drakor",
+   "title": "Drakor",
+   "caption": "Fer riveté, cheminées, viaducs et engrenages : l’État industriel.",
+   "group": "Les États"
+  },
+  {
+   "src": "planche-eldoria",
+   "title": "Eldoria",
+   "caption": "Tours de pierre, bibliothèques, lierre et forêts : l’État du savoir.",
+   "group": "Les États"
+  },
+  {
+   "src": "planche-nocterre",
+   "title": "Nocterre",
+   "caption": "Blocs bas, neige et tour centrale : la république isolée.",
+   "group": "Les États"
+  },
+  {
+   "src": "planche-solmera",
+   "title": "Solméra",
+   "caption": "Villes portuaires de pierre blanche, phares et voiles.",
+   "group": "Les États"
+  },
+  {
+   "src": "akira-sei",
+   "title": "Akira SEÏ",
+   "caption": "Portrait du personnage principal.",
+   "group": "Personnages"
+  },
+  {
+   "src": "eliane-sei",
+   "title": "Éliane SEÏ",
+   "caption": "Portrait de la mère d’Akira et de Noa.",
+   "group": "Personnages"
+  },
+  {
+   "src": "tarek-sei",
+   "title": "Tarek SEÏ",
+   "caption": "Portrait du père d’Akira et de Noa.",
+   "group": "Personnages"
+  }
+ ],
+ "gallery": [],
+ "history": [
+  {
+   "kicker": "PROLOGUE",
+   "title": "Le monde avant l'inconnu",
+   "paragraphs": [
+    "Bien avant que l'Éveil ne bouleverse Néréth, le monde avait déjà connu des siècles de transformations.",
+    "Les civilisations s'étaient développées, les villes avaient grandi, les routes commerciales avaient relié les régions et les puissances avaient progressivement construit les États qui allaient former le monde contemporain.",
+    "Les peuples avaient connu des périodes d'expansion, des rivalités et des changements politiques. Au fil du temps, les sociétés avaient développé leurs sciences, leurs techniques et leurs infrastructures.",
+    "Pourtant, certaines traces anciennes demeuraient inexpliquées. Des archives et des vestiges témoignaient de phénomènes que les anciennes civilisations avaient parfois ressentis sans parvenir à les nommer. Bien plus tard, ces traces attireraient l'attention des chercheurs, notamment dans les institutions scientifiques d'Eldoria.",
+    "À l'approche de l'Année 0, Néréth était un monde contemporain fonctionnel, composé de cinq États aux identités politiques, économiques et culturelles distinctes. Aucune énergie surnaturelle n'était alors publiquement reconnue.",
+    "Les populations vivaient, travaillaient, étudiaient, construisaient et échangeaient sans savoir que leur monde allait bientôt connaître une transformation majeure."
+   ]
+  },
+  {
+   "kicker": "ANNÉE 0",
+   "title": "L'Éveil",
+   "paragraphs": [
+    "Puis vint l'Année 0. Le phénomène apparut presque simultanément dans différentes régions de Néréth.",
+    "Des anomalies furent observées dans plusieurs territoires. Des manifestations inhabituelles commencèrent à être signalées et, progressivement, des individus découvrirent qu'ils possédaient des capacités dépassant les limites habituellement admises.",
+    "Le phénomène reçut un nom : l'Éveil.",
+    "L'apparition des premiers Éveillés bouleversa les connaissances scientifiques, les institutions et les conceptions habituelles de la réalité. Cependant, contrairement à ce que certains auraient pu craindre, le monde ne s'effondra pas.",
+    "Les villes continuèrent de fonctionner. Les gouvernements conservèrent leurs institutions. Les populations poursuivirent leurs activités, même si les événements suscitaient progressivement de nouvelles inquiétudes.",
+    "Les premières autorités tentèrent de comprendre ce qui se produisait. Les scientifiques observèrent les manifestations. Les responsables politiques cherchèrent à établir des procédures. Les institutions de sécurité étudièrent les risques potentiels.",
+    "Une question traversait désormais toutes les sociétés : comment vivre dans un monde où certains individus peuvent manifester des capacités que personne ne comprend encore complètement ?",
+    "L'Éveil n'avait pas seulement introduit de nouvelles capacités dans le monde. Il avait contraint les sociétés à repenser leur rapport à la sécurité, à la liberté, à la connaissance et à la responsabilité.",
+    "Mais une question demeurait sans réponse : l'origine ultime de L'Écho."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 1 À 3 · VÉRÉNIA",
+   "title": "Comprendre et encadrer",
+   "paragraphs": [
+    "À Vérénia, les premières manifestations conduisirent à la création de procédures temporaires d'identification, d'étude et de protection des droits.",
+    "L'État cherchait à comprendre les capacités tout en évitant que leur apparition ne devienne une menace pour les libertés individuelles. La question de la déclaration des Éveillés devint rapidement un sujet politique et juridique.",
+    "Valdéris, important centre économique et portuaire, connut également des tensions après un incident surnaturel public dont les circonstances furent rapportées de différentes manières.",
+    "Les débats portaient notamment sur les responsabilités, la possession et l'utilisation illégale des capacités. En Année 3, Vérénia adopta une loi destinée à identifier et encadrer les manifestations.",
+    "Cette évolution allait progressivement préparer le développement de l'Institut, institution publique chargée notamment de l'étude et de l'encadrement des Éveillés."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 1 À 3 · DRAKOR",
+   "title": "Le contrôle stratégique",
+   "paragraphs": [
+    "Drakor choisit une orientation davantage centrée sur la sécurité nationale. Son Directoire de neuf membres considérait que certaines manifestations pouvaient avoir des conséquences importantes sur les infrastructures, la défense et les intérêts industriels.",
+    "L'État renforça progressivement l'enregistrement et le contrôle des capacités sensibles.",
+    "En Année 2, un phénomène anormal perturba une infrastructure stratégique lors de l'Incident du Réseau central. Ses responsabilités demeuraient initialement inconnues.",
+    "En Année 3, Drakor structura davantage ses lois de sécurité et de contrôle des manifestations. L'État ne transforma pas pour autant tous ses Éveillés en membres des forces militaires.",
+    "Des compromis furent maintenus autour du travail, de la résidence et des activités économiques. Drakor poursuivit son développement industriel tout en renforçant son contrôle sur les phénomènes considérés comme sensibles."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 1 À 3 · ELDORIA",
+   "title": "La recherche et le patrimoine",
+   "paragraphs": [
+    "Eldoria aborda l'Éveil sous un angle scientifique et patrimonial. Ses montagnes, ses forêts et ses nombreux sites anciens attirèrent l'attention des chercheurs qui souhaitaient étudier les manifestations.",
+    "Les premières observations soulevèrent des interrogations sur d'éventuelles corrélations entre certains phénomènes et des sites historiques. Aucune preuve définitive ne permettait toutefois d'établir un lien.",
+    "En Année 2, une crise éclata autour de découvertes et d'un phénomène archéologique. La question de la souveraineté scientifique et de l'accès des chercheurs étrangers conduisit à la suspension temporaire de certaines explorations.",
+    "En Année 3, Eldoria réforma son régime patrimonial et établit des règles plus précises concernant les permis et la protection des sites.",
+    "En Année 4, deux structures importantes virent le jour : le CNRP et la DNE. La recherche, la conservation et l'exploration allaient progressivement devenir des éléments centraux de l'identité eldorianne."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 1 À 3 · NOCTERRE",
+   "title": "L'exclusion",
+   "paragraphs": [
+    "Nocterre choisit une voie radicalement différente. La république autoritaire considérait les manifestations comme une menace pour son système de contrôle intérieur.",
+    "Dès les premières années, les Éveillés furent placés sous une surveillance croissante. En Année 1, une doctrine d'interdiction commença à se structurer.",
+    "En Année 2, certains responsables créèrent clandestinement l'OAI, une structure qui allait participer aux pratiques de surveillance et de contrôle.",
+    "En Année 3, une législation d'exclusion fut instaurée. Les citoyens Éveillés concernés pouvaient être soumis à une procédure judiciaire, tandis que leur résidence dans le pays devenait interdite. Les retours des personnes ayant fui étaient également interdits.",
+    "Mais Nocterre ne se résumait pas à ses institutions. Derrière son système politique existaient des familles, des habitants, des fonctionnaires et des individus qui ne partageaient pas nécessairement les décisions de leurs dirigeants.",
+    "Des oppositions limitées commencèrent à se former. Certains cherchèrent à protéger des familles, d'autres à conserver des preuves ou à contester discrètement les pratiques de l'administration."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 1 À 3 · SOLMÉRA",
+   "title": "L'autonomie des territoires",
+   "paragraphs": [
+    "Solméra, république maritime décentralisée, dut principalement répondre aux tensions entre la sécurité des populations insulaires et l'autonomie des conseils régionaux.",
+    "Les premières manifestations furent observées sur la péninsule et dans les îles. Les autorités cherchèrent à protéger les habitants tout en évitant de concentrer toutes les décisions au niveau central.",
+    "L'année 2 fut également marquée par un événement secret survenu à Orvane. Sa nature et ses causes ne furent pas établies publiquement.",
+    "En Année 3, Solméra réforma sa gouvernance maritime et surnaturelle en préservant une autonomie régionale importante.",
+    "Cette orientation allait contribuer à faire de Solméra un État où les relations entre communautés, conseils régionaux et institutions maritimes occupaient une place essentielle."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 4 À 6",
+   "title": "La structuration du nouveau monde",
+   "paragraphs": [
+    "Au fil des années, les réponses provisoires laissèrent progressivement place à des institutions plus structurées.",
+    "À Vérénia, l'Institut se développa et les dispositifs d'étude des Éveillés gagnèrent en importance. À Eldoria, la recherche scientifique et la protection du patrimoine s'organisèrent autour du CNRP et de la DNE. À Solméra, l'ANEM renforça son activité.",
+    "Les expéditions se multiplièrent dans différentes régions. Des chercheurs, des techniciens, des scientifiques et des spécialistes de terrain commencèrent à s'intéresser aux manifestations et aux vestiges.",
+    "Les découvertes soulevèrent cependant de nouvelles questions : à qui appartiennent les informations obtenues lors d'une expédition ? Une équipe peut-elle revendiquer une découverte simplement parce qu'elle l'a documentée ? Comment protéger les populations locales lorsqu'un territoire devient un lieu de recherche ?",
+    "Ces interrogations contribuèrent à donner davantage d'importance aux réseaux indépendants de Prospecteurs. Ces derniers ne constituaient ni une armée ni un gouvernement. Ils formaient un réseau indépendant dont les membres pouvaient organiser des missions, documenter des découvertes et collaborer avec différentes institutions.",
+    "En Année 6, les discussions internationales s'intensifièrent autour de la souveraineté, des garanties et de la coopération. Les États commençaient à comprendre qu'aucun territoire ne pourrait nécessairement résoudre seul toutes les questions soulevées par l'Éveil."
+   ]
+  },
+  {
+   "kicker": "ANNÉE 7",
+   "title": "La coopération internationale",
+   "paragraphs": [
+    "Une nouvelle étape fut franchie en Année 7. Vérénia, Drakor, Eldoria et Solméra signèrent la CIMS, une convention internationale destinée à structurer leur coopération.",
+    "Cette convention devait notamment permettre d'encadrer certains échanges et de favoriser la coopération entre les États signataires.",
+    "Nocterre refusa d'y adhérer. Son gouvernement maintint sa politique d'isolement et conserva une position hostile à toute coopération institutionnelle de cette nature.",
+    "Les quatre États signataires ne formaient pas pour autant un gouvernement mondial. Chacun conservait sa souveraineté et ses propres institutions.",
+    "La coopération reposait sur des engagements entre États, non sur une autorité supranationale disposant d'une armée ou d'une police."
+   ]
+  },
+  {
+   "kicker": "ANNÉES 8 À 9",
+   "title": "Un monde qui continue d'avancer",
+   "paragraphs": [
+    "Deux années supplémentaires passèrent. Les expéditions continuèrent de se développer, les institutions poursuivirent leurs activités et les sociétés s'adaptèrent progressivement aux conséquences de l'Éveil.",
+    "Néréth n'était pas devenu un monde parfait. Les désaccords politiques persistaient. Les intérêts économiques pouvaient s'opposer aux impératifs scientifiques. Les populations ne partageaient pas toutes les mêmes opinions sur les Éveillés.",
+    "Les personnes possédant des capacités n'étaient pas automatiquement des héros, pas plus que celles qui n'en possédaient pas étaient dépourvues d'importance. Les compétences humaines, techniques, scientifiques et organisationnelles conservaient toute leur valeur.",
+    "À l'aube de l'Année 9, Néréth comptait cinq États toujours fonctionnels et une population totale de référence d'environ 65 millions d'habitants. Le monde était transformé par les conséquences de l'Éveil, mais il continuait d'avancer.",
+    "Chacun des cinq États avait désormais sa propre identité : Vérénia, puissance commerciale et maritime ; Drakor, puissance industrielle et technologique ; Eldoria, puissance scientifique et patrimoniale ; Nocterre, république autoritaire isolée ; Solméra, république maritime décentralisée."
+   ]
+  },
+  {
+   "kicker": "ANNÉE 9 · VALDÉRIS",
+   "title": "Une vie ordinaire avant l'extraordinaire",
+   "paragraphs": [
+    "Dans cette partie du monde, loin des grands débats internationaux et des institutions qui étudiaient l'Éveil, une ville poursuivait simplement son quotidien.",
+    "Valdéris. Centre portuaire important de Vérénia, la ville vivait au rythme de ses infrastructures, de ses transports et de ses activités commerciales.",
+    "Les trains reliaient les quartiers. Les marchandises circulaient sur les voies prévues à cet effet. Les marchés accueillaient les habitants et les quais continuaient de recevoir l'activité du port. Les zones anciennes et les nouveaux quartiers coexistaient dans une ville en transformation.",
+    "C'est dans cet environnement que vivait Akira SEÏ. À seize ans, il menait une existence relativement ordinaire. Il allait au lycée, retrouvait ses amis et participait au club de basket. Il n'était pas présenté comme un élève exceptionnel dans toutes les matières, mais il possédait une énergie et une persévérance qui le poussaient à recommencer lorsqu'il échouait.",
+    "Chez lui, sa vie était celle d'un adolescent dans une famille présente. Son père, Tarek, travaillait dans un domaine civil lié à la maintenance et à la coordination technique portuaire. Sa mère, Éliane, infirmière au port, partageait son temps avec ses responsabilités professionnelles et familiales. Sa petite sœur, Noa, âgée de dix ans, était vive, bavarde et souvent taquine.",
+    "Leurs journées n'étaient pas toujours parfaitement organisées. Les horaires ne coïncidaient pas nécessairement et les désaccords ordinaires faisaient partie de leur vie.",
+    "Akira avait également deux personnes importantes dans son quotidien : Ren TAVIAN et Mira CELYS.",
+    "Ren était son ami de longue date. Il était réfléchi, observateur et patient, mais se permettait davantage de plaisanter lorsqu'il était avec Akira.",
+    "Mira, quant à elle, observait davantage les situations avant de prendre position. Elle remarquait les contradictions et les détails qui échappaient parfois aux deux garçons.",
+    "Leur relation reposait sur des habitudes communes, des discussions, des moments de complicité et des désaccords.",
+    "Ils n'étaient pas encore des explorateurs. Ils étaient simplement trois adolescents qui partageaient leur quotidien.",
+    "Du moins, jusqu'à ce qu'une journée ordinaire commence à prendre une tournure inattendue."
+   ]
+  },
+  {
+   "kicker": "CHAPITRE 1",
+   "title": "THE FIRST RIPPLE — L'Incident de Valdéris",
+   "paragraphs": [
+    "Le chapitre s'ouvre sur une pleine page représentant le ciel de l'Année 0. Des anneaux d'Écho traversent l'ensemble de la composition. Une seule légende apparaît : « Année 0. » Puis le récit revient à l'Année 9.",
+    "Akira se réveille à Valdéris. Dans la cuisine, le quotidien reprend ses habitudes. Sa mère, infirmière au port, s'apprête à partir pour son service.",
+    "Elle lui rappelle : « Le café est sur la table. Ne rate pas le train de 7 h 12. »",
+    "Akira, encore fatigué, répond : « Encore cinq minutes… »",
+    "La journée commence. Sur le trajet, Akira prend le train et retrouve Ren et Mira. Ren engage la conversation à propos du basket : « Tu as vu le match d'hier soir ? Cette année, c'est la ligue ! »",
+    "Les trois poursuivent leur journée au lycée. Pendant que Ren fait le pitre au club de basket, Mira remarque une affiche concernant le secteur ancien du port.",
+    "Les rumeurs circulent depuis quelque temps parmi les travailleurs du port. Certains parlent de changements inhabituels dans cette zone. Mais rien ne justifie encore, aux yeux de tous, une véritable inquiétude.",
+    "Plus tard, Darel VOSSAN, Prospecteur expérimenté, aperçoit un groupe de jeunes et les avertit à distance : « Pas aujourd'hui. Restez en ville. »",
+    "La mise en garde ne suffit pourtant pas à effacer la curiosité des trois amis. Le soir venu, Akira, Ren et Mira traversent le secteur ancien.",
+    "Au fil de leur progression, quelque chose change. Les trames semblent progressivement se vider. L'environnement devient inhabituellement calme.",
+    "Mira finit par exprimer son malaise : « Je ne le sens pas. Rentrons. » Akira, toujours tenté par la curiosité, répond : « Cinq minutes. On regarde, c'est tout. »",
+    "Puis vient le premier signe. Un bourdonnement. Des anneaux apparaissent sur l'eau. Les ombres s'étirent. Ren remarque lui aussi que quelque chose ne va pas : « Tu entends ça ? »",
+    "Le phénomène semble ensuite se dissiper. Pendant un instant, le soulagement paraît possible.",
+    "Mira observe la situation et comprend qu'il vaut mieux ne pas attendre davantage : « Ça se dissipe… Venez, partons. »",
+    "Mais l'anomalie n'a pas disparu. Elle apparaît derrière Mira et l'aspire.",
+    "Ren réagit immédiatement. Il se jette pour tenter de la retenir : « Mira ! Attrape ma main ! » Il disparaît à son tour.",
+    "Akira se précipite vers eux : « REN ! MIRA ! » Il est à son tour happé par le phénomène. L'Écho se manifeste dans une expérience qu'il ne comprend pas.",
+    "Lorsque les unités de l'Institut arrivent sur le secteur, le quai est déjà encerclé. L'anomalie provoque une explosion surnaturelle qui endommage une partie du port.",
+    "Akira perd progressivement connaissance. Sa dernière inquiétude reste celle de ses amis : « Où… sont-ils ? »",
+    "La page suivante est blanche. Une impression confuse apparaît : un plafond d'hôpital, encore flou.",
+    "L'histoire s'arrête sur cette image. Fin du chapitre 1. Le chapitre 2 commencera avec son réveil dans l'établissement de l'Institut."
+   ]
+  },
+  {
+   "kicker": "FIN DE LA PREMIÈRE PARTIE",
+   "title": "Une histoire qui commence par une absence",
+   "paragraphs": [
+    "Le monde a changé depuis l'Année 0. Les États se sont adaptés. Les institutions se sont organisées. Les capacités ont commencé à être étudiées et les expéditions ont ouvert de nouvelles perspectives.",
+    "Mais pour Akira, l'histoire ne commence pas par une ambition scientifique ou une volonté de découvrir le monde.",
+    "Elle commence par une absence.",
+    "Et c'est cette absence qui va progressivement l'entraîner bien au-delà de Valdéris."
+   ]
+  },
+  {
+   "kicker": "CHAPITRE 2",
+   "title": "NO TRACE — Les absents",
+   "paragraphs": [
+    "Le plafond blanc se dessine progressivement devant les yeux d'Akira. Un signal régulier accompagne le silence de la pièce. Il tente de comprendre où il se trouve, mais ses souvenirs restent confus. La dernière chose dont il se rappelle clairement est le vieux port, les anneaux sur l'eau et la disparition de ses deux amis.",
+    "Lorsqu'il tourne la tête, il aperçoit ses parents. Éliane est assise près de son lit. Tarek se tient à quelques pas. Tous deux semblent avoir passé de longues heures à attendre son réveil.",
+    "Éliane remarque immédiatement qu'il reprend connaissance. Elle lui prend la main et lui demande doucement s'il l'entend. Akira répond faiblement. Pendant quelques secondes, il ne dit rien. Il regarde simplement ses parents, comme s'il cherchait à retrouver ses repères.",
+    "Mais les souvenirs reviennent rapidement.",
+    "Il se redresse avec difficulté et demande où sont Ren et Mira. Éliane essaie de le calmer. Tarek lui explique que ses deux amis ont disparu pendant l'incident et que les recherches se poursuivent.",
+    "Akira refuse de considérer cette réponse comme suffisante. Il veut savoir où ils se trouvent, ce que les équipes ont découvert et pourquoi personne ne peut lui dire ce qui leur est arrivé. Ses parents n'ont malheureusement aucune certitude à lui apporter.",
+    "Un représentant de l'Institut vient ensuite faire le point sur la situation. Il confirme que les opérations de recherche se poursuivent dans le secteur portuaire et dans les environs. Les équipes n'ont toutefois pas encore localisé Ren et Mira.",
+    "Akira écoute attentivement chacune de ses paroles. Il demande si les recherches vont continuer et insiste pour que ses amis ne soient pas abandonnés. Le représentant lui assure que les opérations restent en cours. Il ne lui promet pas un résultat qu'il ne peut garantir.",
+    "L'entretien se poursuit ensuite en privé. Le représentant de l'Institut explique à Akira que les observations réalisées pendant l'incident ont révélé une manifestation liée à l'Écho. Il lui annonce qu'il est Éveillé.",
+    "La nouvelle le laisse perplexe. Akira connaît l'existence des Éveillés, comme tous les habitants de Néréth, mais il n'avait jamais imaginé être directement concerné. Il cherche à comprendre ce que cette découverte signifie pour lui.",
+    "Pourtant, sa première préoccupation reste la même. Il demande si son Éveil pourrait permettre de retrouver Ren et Mira. Le représentant lui explique qu'il faudra étudier sa manifestation et en comprendre les limites. Il ne prétend pas disposer d'une solution immédiate.",
+    "Akira découvre ainsi une nouvelle réalité à laquelle il n'était pas préparé. Il est désormais concerné personnellement par le phénomène qui a bouleversé Néréth, mais cette découverte ne lui apporte aucune réponse sur la disparition de ses amis.",
+    "Son statut est traité de manière confidentielle par l'Institut. Ses parents sont informés de son état et des circonstances générales de l'incident, mais ne reçoivent pas d'information sur son Éveil. Cette confidentialité vise notamment à protéger les mineurs des pressions familiales.",
+    "Les jours suivants sont consacrés à son rétablissement. Les examens médicaux et les visites rythment son séjour. Akira espère chaque fois qu'une nouvelle information lui sera communiquée au sujet de Ren et Mira. Mais les recherches ne donnent toujours aucun résultat permettant de les retrouver.",
+    "Lorsqu'il peut enfin rentrer chez lui, il retrouve un environnement familier. Pourtant, quelque chose a changé. Les habitudes de la maison continuent, mais Akira ne participe plus aux conversations avec la même spontanéité.",
+    "Noa, sa petite sœur, essaie de retrouver leur complicité habituelle. Elle lui parle de l'école, lui pose des questions sur son séjour et tente parfois de le taquiner comme avant. Akira répond, mais son attention se détourne souvent vers les nouvelles concernant ses amis.",
+    "Noa finit par lui demander si Ren et Mira vont revenir. Akira ne sait pas quoi lui répondre. Il refuse toutefois de croire que leur disparition constitue la fin de leur histoire.",
+    "Pendant ce temps, l'incident du vieux port devient un sujet public. Les médias diffusent les premières informations sur les dégâts, les témoignages et les opérations de recherche. Les habitants de Valdéris cherchent à comprendre ce qui s'est produit et quelles conséquences l'événement pourrait avoir sur le secteur portuaire.",
+    "Une enquête publique doit également examiner les circonstances de l'incident et ses répercussions sur les travailleurs et les habitants. Les informations restent cependant incomplètes. Plusieurs témoignages ne permettent pas encore de reconstituer précisément le déroulement du phénomène.",
+    "L'identité d'Akira comme Éveillé ne fait pas partie des informations communiquées au public. À l'extérieur de l'Institut, il est simplement considéré comme un adolescent rescapé de l'incident. Le caractère confidentiel de son statut demeure préservé.",
+    "Son retour au lycée ne lui permet pas davantage de retrouver son quotidien. Certains camarades veulent connaître les détails de cette nuit. D'autres répètent des rumeurs ou lui posent sans cesse des questions sur Ren et Mira. Akira répond parfois, puis préfère progressivement garder ses distances.",
+    "Le club de basket reste ouvert. Les trajets en train continuent. Les lieux où les trois amis avaient l'habitude de se retrouver n'ont pas changé. Pourtant, leur absence modifie désormais la manière dont Akira les perçoit.",
+    "Il comprend peu à peu qu'attendre les nouvelles de l'Institut ne lui suffira pas. Il reprend les informations accessibles sur l'incident, relit les articles et rassemble les éléments dont il dispose. Il commence à distinguer les faits observés des suppositions qui circulent.",
+    "Son carnet devient le premier support de ses recherches. Il y note le lieu de l'incident, les manifestations observées, l'intervention des unités de l'Institut, l'explosion et la disparition de ses amis. Plusieurs questions restent sans réponse, mais il décide de ne pas les remplacer par des conclusions hâtives.",
+    "Akira ne sait pas encore comment mener une véritable enquête. Il ignore également jusqu'où ses recherches pourront le conduire. Mais une décision devient de plus en plus claire : il ne veut plus rester passif.",
+    "Il veut comprendre ce qui s'est passé au vieux port. Il veut retrouver Ren et Mira.",
+    "Pour la première fois depuis l'incident, Akira choisit lui-même la direction qu'il souhaite donner à la suite de sa vie. Son objectif n'est pas encore de devenir un explorateur ni de maîtriser son Éveil. Il veut simplement retrouver ses amis et obtenir les réponses qui lui manquent.",
+    "La vie ordinaire continue autour de lui. Mais pour Akira, elle ne sera plus jamais exactement la même."
+   ]
+  },
+  {
+   "kicker": "CHAPITRE 3",
+   "title": "ECHOES OF THE HARBOR — Les voix du port",
+   "paragraphs": [
+    "Le port de Valdéris avait repris une partie de son activité, mais le secteur ancien restait marqué par l'incident. Depuis les zones accessibles, on distinguait encore les installations endommagées et les passages dont l'accès demeurait encadré. Les équipes avaient réorganisé certaines circulations pour permettre aux autres secteurs de continuer à fonctionner.",
+    "Les travailleurs ne parlaient pas tous de la même chose. Certains s'inquiétaient des retards et des changements d'horaires ; d'autres revenaient sans cesse sur ce qu'ils avaient entendu ou aperçu cette nuit-là. Les conversations s'interrompaient souvent lorsqu'un responsable passait à proximité.",
+    "Tarek devait se rendre près du port pour suivre des questions de coordination liées aux opérations en cours. Akira l'accompagna jusqu'à la limite de la zone ouverte au public. Il ne cherchait pas à franchir les barrières. Il voulait simplement revoir les lieux de jour, sans les ombres ni le silence de cette nuit.",
+    "Tarek observa les installations avant de reprendre la marche. « Les équipes font ce qu'elles peuvent pour remettre les choses en ordre. Mais certains accès resteront fermés tant que les vérifications ne seront pas terminées. »",
+    "Akira regarda les barrières. « Et après ? On pourra retourner partout comme avant ? »",
+    "« Pas partout immédiatement. Il faudra d'abord savoir ce qui peut être remis en service sans risque. » Tarek marqua une pause. « Je sais que tu voudrais une réponse plus simple. Je n'en ai pas. »",
+    "Akira lui demanda si les travailleurs avaient parlé de l'anomalie. Son père répondit que les témoignages étaient nombreux, mais parfois contradictoires. Certains avaient entendu un bruit inhabituel sans voir quoi que ce soit. D'autres décrivaient une lumière ou un mouvement qu'ils n'arrivaient pas à situer précisément.",
+    "« Tu ne peux pas choisir le témoignage qui te plaît le plus et en faire une certitude », ajouta Tarek. « Il faut savoir qui a vu quoi, depuis quel endroit, et ce qu'il a réellement pu observer. »",
+    "La remarque resta dans l'esprit d'Akira. Il avait déjà commencé à séparer les faits de ses suppositions dans son carnet. Pourtant, face à l'absence de Ren et de Mira, il lui arrivait encore de chercher une réponse dans chaque phrase entendue.",
+    "Une première séance publique consacrée à l'incident devait permettre aux habitants et aux travailleurs de transmettre leurs observations. Akira demanda à Tarek s'il pouvait y assister. Son père hésita, puis lui rappela qu'il n'était pas obligé d'écouter toutes les discussions ni de répondre à chaque question.",
+    "La salle accueillait des personnes venues pour des raisons différentes. Des travailleurs voulaient comprendre les conséquences sur leurs activités. Des habitants cherchaient à savoir si les secteurs voisins étaient sûrs. D'autres espéraient obtenir des informations sur les recherches concernant les deux adolescents disparus.",
+    "La personne chargée de recueillir les témoignages rappela que la séance ne devait pas devenir un concours d'explications. Il fallait distinguer ce que chacun avait directement observé, ce qu'il avait appris d'une autre personne et ce qu'il supposait seulement.",
+    "Un travailleur expliqua qu'il avait entendu un bourdonnement, mais qu'il n'avait pas vu l'origine du son. Une habitante raconta avoir remarqué un changement inhabituel à la surface de l'eau depuis un autre point du port. Un troisième témoin reconnut qu'il avait quitté les lieux avant le début de l'incident et ne pouvait donc pas confirmer les récits entendus ensuite.",
+    "Akira écoutait sans prendre immédiatement position. Les descriptions ne correspondaient pas toujours, mais cela ne signifiait pas nécessairement que quelqu'un mentait. Les personnes n'avaient pas occupé les mêmes endroits et n'avaient pas observé les mêmes choses.",
+    "Lorsqu'on lui donna la parole, Akira expliqua qu'il se trouvait dans le secteur avec Ren et Mira. Il décrivit les anneaux apparus sur l'eau, le bourdonnement et les ombres qui s'étaient étirées. Il raconta ensuite la disparition de Mira, la tentative de Ren pour la retenir, puis le moment où il avait lui-même été entraîné.",
+    "Il s'arrêta avant de prétendre comprendre ce qui s'était produit. « Après, je ne sais pas. Je me suis réveillé à l'Institut. Je ne peux pas expliquer ce qui nous a pris ni pourquoi mes amis ont disparu. »",
+    "La personne chargée de la séance le remercia et lui demanda si certains détails pouvaient être précisés plus tard, dans le cadre du suivi de l'enquête. Akira accepta. Il n'avait pas obtenu de réponse, mais il avait pu faire consigner ce qu'il avait réellement vu.",
+    "En sortant, il entendit plusieurs conversations reprendre. Certains rapprochaient les témoignages ; d'autres continuaient à avancer des explications différentes. Un journaliste lui posa une question sur la nuit de l'incident. Akira répondit qu'il avait déjà transmis son témoignage et qu'il n'avait rien de plus à ajouter.",
+    "Sur le chemin du retour, il consulta les notes qu'il avait prises. Il ajouta une nouvelle distinction : les observations directes, les témoignages rapportés et les interprétations. Il comprenait mieux pourquoi l'enquête ne pouvait pas conclure en quelques heures.",
+    "À la maison, Noa l'attendait avec une question. « Alors, ils ont trouvé quelque chose ? » Akira posa son carnet sur la table. « Ils ont recueilli des témoignages. Mais personne ne sait encore exactement ce qui s'est passé. »",
+    "Noa baissa les yeux. « Et pour Ren et Mira ? » Akira secoua la tête. Il aurait voulu lui annoncer une bonne nouvelle. À la place, il lui dit qu'il continuerait à chercher. Noa ne répondit pas tout de suite, puis lui demanda s'il voulait manger avant que le repas refroidisse.",
+    "Plus tard, Éliane remarqua qu'il avait passé une grande partie de la soirée à relire ses notes. Elle lui conseilla de faire une pause. Akira protesta qu'il ne voulait pas perdre de temps, mais elle lui rappela qu'une recherche menée avec fatigue pouvait aussi conduire à de mauvaises conclusions.",
+    "Il finit par refermer son carnet. Les paroles de son père et celles des personnes présentes à la séance se rejoignaient sur un point : une information n'avait de valeur que si l'on savait d'où elle venait et ce qu'elle permettait réellement d'affirmer.",
+    "Akira ne renonçait pas à retrouver ses amis. Il comprenait seulement que l'enquête publique et sa recherche personnelle n'étaient pas exactement la même chose. La première devait établir les circonstances de l'incident ; la seconde devait aussi retrouver la trace de Ren et de Mira.",
+    "Avant de dormir, il relut les deux noms inscrits en haut d'une page. Il ajouta dessous une phrase courte : « Ne pas confondre une piste avec une réponse. »",
+    "Le lendemain, il lui faudrait reprendre ses recherches avec davantage de méthode. Les témoignages du port avaient ouvert plusieurs questions, mais aucune ne lui permettait encore de comprendre l'anomalie. Pour avancer, il lui faudrait des informations plus précises que les rumeurs et les souvenirs isolés.",
+    "À Valdéris, les activités reprenaient peu à peu. Pourtant, derrière les barrières du vieux port, les vérifications continuaient. Et dans le carnet d'Akira, la liste des questions sans réponse restait plus longue que celle des faits établis."
+   ]
+  },
+  {
+   "kicker": "CHAPITRE 4",
+   "title": "AFTER THE SILENCE — Ce qui reste",
+   "paragraphs": [
+    "Le lundi suivant, Akira arriva au lycée avant la sonnerie. La cour n'était pas encore pleine. Quelques élèves traversaient déjà l'espace entre les bâtiments, leurs sacs à l'épaule, tandis que les conversations du matin se formaient par petits groupes.",
+    "Il avait repris son carnet avec lui. Depuis la séance publique, il y avait ajouté des témoignages, des dates et plusieurs questions. Les pages lui semblaient plus ordonnées qu'auparavant, mais aucune ne contenait le renseignement qu'il attendait.",
+    "Un camarade l'interpella près de l'entrée. Il lui demanda si les recherches au port avaient avancé et s'il avait appris quelque chose sur Ren et Mira. Akira répondit qu'il n'y avait pas de nouvelle confirmée.",
+    "L'élève hésita, puis évoqua une discussion entendue la veille. Quelqu'un prétendait que les disparus avaient été emmenés loin de Valdéris. Akira lui demanda d'où venait cette information. Le camarade ne sut pas répondre.",
+    "« Alors, ce n'est pas une information », conclut Akira. Il n'avait pas voulu être sec. Pourtant, il vit son interlocuteur se refermer et comprit que sa réponse avait pu paraître brutale.",
+    "En classe, il essaya de suivre le cours. Il prit des notes, répondit lorsqu'on l'interrogea et termina l'exercice demandé. Mais chaque fois qu'un bruit de pas s'arrêtait dans le couloir, son attention se détournait quelques secondes.",
+    "À la pause, il retrouva le terrain du club de basket. Les lignes blanches étaient toujours là, les ballons rebondissaient avec le même bruit et les joueurs reprenaient leurs habitudes. Cette normalité lui parut presque déplacée.",
+    "Un des élèves lui lança un ballon. Akira le rattrapa et rejoignit l'exercice. Il manqua son premier tir, récupéra le rebond et recommença. Personne ne lui demanda de raconter l'incident ; pendant quelques minutes, on lui parla seulement du jeu.",
+    "À la fin de la séance, il resta près du panier pour ranger les ballons. Un coéquipier lui demanda s'il comptait revenir régulièrement. Akira répondit qu'il essaierait. Il ne voulait pas promettre une présence qu'il ne savait pas encore tenir.",
+    "« Tu n'es pas obligé de faire comme si rien ne s'était passé », lui dit l'autre garçon. Akira hocha la tête. « Je sais. Mais je ne veux pas non plus laisser tout le reste disparaître. »",
+    "Sur le trajet du retour, le train longea les installations portuaires. Depuis la fenêtre, Akira distingua les grues, les voies de service et les zones où l'activité avait repris. Plus loin, les barrières du secteur ancien interrompaient encore la continuité des quais.",
+    "Il essaya de retrouver mentalement la position des trois amis cette nuit-là. Il se souvenait de l'eau, du bourdonnement et des anneaux. Mais les distances exactes lui échappaient. Il nota cette incertitude dans son carnet au lieu de dessiner un plan qu'il aurait été incapable de justifier.",
+    "À la maison, Noa avait étalé ses affaires sur la table. Elle déplaça ses cahiers pour lui faire une place. « Tu travailles encore sur le port ? » demanda-t-elle.",
+    "« Oui. J'essaie de remettre les choses dans l'ordre. »",
+    "Noa regarda les pages couvertes de mots. « Tu écris beaucoup, mais tu trouves quelque chose ? »",
+    "Akira prit un instant avant de répondre. « Pas encore. Écrire ne fait pas apparaître les réponses. Ça m'aide surtout à ne pas mélanger ce que je sais avec ce que j'imagine. »",
+    "Elle sembla réfléchir à cette distinction. Puis elle lui demanda si Ren et Mira avaient l'habitude de venir chez eux après les cours. Akira lui rappela quelques après-midi où Ren s'installait sans attendre qu'on l'invite et où Mira vérifiait toujours qu'elle n'oubliait rien en repartant.",
+    "Noa eut un petit sourire. « Ren prenait toujours le dernier verre. »",
+    "« Il disait qu'il avait besoin de récupérer après le basket. »",
+    "« Et Mira disait qu'il avait surtout besoin d'apprendre à demander. »",
+    "Le souvenir les fit sourire tous les deux, mais le silence revint rapidement. Akira ne chercha pas à le remplir. Il comprenait que Noa aussi avait besoin de parler de ses amis comme de personnes qui avaient réellement partagé leur vie, et pas seulement comme de deux noms dans une enquête.",
+    "Plus tard, Tarek demanda à voir les notes. Il les parcourut sans les prendre à sa place. Certaines lignes distinguaient clairement les faits des récits rapportés ; d'autres mélangeaient encore une heure approximative, un lieu et une interprétation.",
+    "« Tu as fait un effort pour classer tout ça », dit-il. « Mais ici, tu as écrit que le phénomène s'est déplacé vers l'ouest. Tu l'as vu toi-même ? »",
+    "Akira relut la phrase. Il avait déduit cette direction d'un témoignage recueilli pendant la séance. « Non. C'est ce que la personne a compris depuis son poste. Je vais le préciser. »",
+    "Tarek lui rendit le carnet. « C'est important. Si tu veux comprendre, tu dois aussi accepter de corriger tes propres notes. »",
+    "Akira barra la phrase et la réécrivit. Il ne ressentit pas cette correction comme un recul. Au contraire, elle lui évitait de bâtir la suite sur une certitude qui n'en était pas une.",
+    "Éliane passa dans la pièce après sa journée. Elle demanda à Akira s'il avait mangé et lui rappela qu'il devait dormir suffisamment pour reprendre les cours. Il répondit qu'il allait terminer une dernière page. Elle ne lui interdit pas de continuer, mais resta près de lui le temps qu'il range ses affaires.",
+    "Lorsqu'il fut seul, Akira ouvrit une page vierge. Il écrivit trois colonnes : « Observé », « Rapporté », « À vérifier ». Sous la dernière, il inscrivit les questions qui revenaient le plus souvent : les comptes rendus accessibles de l'incident, les relevés publics concernant le secteur ancien et les informations confirmées sur les recherches.",
+    "Il savait que les documents officiels ne lui donneraient pas nécessairement toutes les réponses. Certains éléments pouvaient être absents, incomplets ou réservés aux équipes chargées de l'enquête. Mais les archives publiques constituaient un point de départ plus solide que les conversations anonymes.",
+    "Il referma le carnet et regarda les deux noms inscrits sur la première page. Il n'avait toujours aucune nouvelle de Ren et Mira. Il ne pouvait pas promettre à Noa qu'ils reviendraient, ni prétendre savoir ce qui leur était arrivé.",
+    "En revanche, il pouvait choisir sa prochaine démarche. Le lendemain, il chercherait les documents publics liés à l'incident et vérifierait ce qu'ils permettaient réellement d'établir. Il ne savait pas encore qui pourrait l'aider à les interpréter, ni jusqu'où cette recherche le conduirait.",
+    "Pour cette fois, il ne nota pas une hypothèse de plus. Il écrivit simplement : « Commencer par les sources. » Puis il rangea le carnet dans son sac, prêt à reprendre le lendemain."
+   ]
+  }
+ ]
 }
