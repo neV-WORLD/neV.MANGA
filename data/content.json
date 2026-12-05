@@ -668,7 +668,8 @@
      "title": "Parcours",
      "text": "Dans l’arc des Territoires oubliés, elle oblige les protagonistes à négocier et à respecter les accords. Elle poursuit ensuite ses activités locales."
     }
-   ]
+   ],
+   "image": "selene-ayral"
   },
   {
    "name": "Tévan RHOS",
@@ -689,7 +690,8 @@
      "title": "Parcours",
      "text": "Il aide le groupe à comparer des témoignages contradictoires et transmet une partie de ses archives aux générations suivantes."
     }
-   ]
+   ],
+   "image": "tevan-rhos"
   },
   {
    "name": "Edris HALLEN",
@@ -710,7 +712,8 @@
      "title": "Point à fixer",
      "text": "Sa fonction exacte dans la hiérarchie institutionnelle d’Eldoria reste à harmoniser."
     }
-   ]
+   ],
+   "image": "edris-hallen"
   },
   {
    "name": "Liora SEN",
@@ -731,7 +734,8 @@
      "title": "Parcours",
      "text": "Elle confronte Edris et l’équipe à la responsabilité scientifique. Elle doit apprendre à distinguer une restriction justifiée d’une confiscation de connaissance."
     }
-   ]
+   ],
+   "image": "liora-sen"
   },
   {
    "name": "Marek ILVAN",
@@ -752,7 +756,8 @@
      "title": "Contradiction",
      "text": "Sa difficulté est de ne pas laisser les protocoles institutionnels remplacer l’écoute individuelle."
     }
-   ]
+   ],
+   "image": "marek-ilvan"
   },
   {
    "name": "Tess ARVEN",
@@ -790,7 +795,8 @@
      "title": "Parcours",
      "text": "Il joue un rôle dans la découverte du Cercle sans en connaître tous les secrets. Il devient progressivement plus sélectif dans ses échanges et limite certaines activités clandestines."
     }
-   ]
+   ],
+   "image": "varek-sol"
   },
   {
    "name": "Basile",
@@ -820,7 +826,8 @@
      "title": "Personnalité et éléments à fixer",
      "text": "Elle n’est pas moralement parfaite : elle peut protéger une information parce qu’elle l’a promis ou parce qu’elle y trouve un intérêt. Son nom complet et son passé restent à définir."
     }
-   ]
+   ],
+   "image": "sava"
   },
   {
    "name": "Ena RHOV",
@@ -840,7 +847,8 @@
      "title": "Parcours",
      "text": "Elle peut être rivale, partenaire ou adversaire ponctuelle. Elle n’est pas hostile par principe et continue de diriger sa propre équipe."
     }
-   ]
+   ],
+   "image": "ena-rhov"
   },
   {
    "name": "Oren TAL",
@@ -943,6 +951,54 @@
      "text": "Dirigeante visionnaire, au service de l’unité nationale."
     }
    ]
+  },
+  {
+   "name": "Séral VENN",
+   "role": "Personnage à préciser",
+   "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
+    }
+   ],
+   "image": "seral-venn"
+  },
+  {
+   "name": "Sylvar PELL",
+   "role": "Personnage à préciser",
+   "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
+    }
+   ],
+   "image": "sylvar-pell"
+  },
+  {
+   "name": "Marden KORR",
+   "role": "Personnage lié à l’OAI",
+   "note": "Fiche à compléter : rôle et âge non fixés dans le canon.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : rôle et âge non fixés dans le canon."
+    }
+   ],
+   "image": "marden-korr"
+  },
+  {
+   "name": "Joran HASK",
+   "role": "Le Pisteur",
+   "note": "Fiche à compléter : le Pisteur dans le canon validé.",
+   "sections": [
+    {
+     "title": "Fonction",
+     "text": "Fiche à compléter : le Pisteur dans le canon validé."
+    }
+   ],
+   "image": "joran-hask"
   }
  ],
  "arcs": [
