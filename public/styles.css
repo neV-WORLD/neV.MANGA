@@ -258,3 +258,4 @@ a.lib:hover{border-color:rgba(237,59,67,.6)}
 .banner img{display:block;width:min(100%,90rem);height:auto;margin:0 auto}
 .intro-mark.intro-logo{width:min(86vw,34rem);display:block;letter-spacing:0;border-radius:1.4rem;overflow:hidden;box-shadow:0 2rem 6rem -2rem rgba(237,59,67,.6)}
 .intro-mark.intro-logo img{display:block;width:100%;height:auto}
+.quote{margin:1rem 0;padding:.6rem 1rem;border-left:3px solid currentColor;font-style:italic;opacity:.9}

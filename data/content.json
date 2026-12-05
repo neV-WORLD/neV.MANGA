@@ -183,7 +183,8 @@
      "title": "Trajectoire",
      "text": "Elin devient progressivement capable de diriger ses propres équipes, de déléguer et de reconnaître les compétences d’autrui sans craindre de perdre sa propre valeur."
     }
-   ]
+   ],
+   "height": "1,68 m"
   },
   {
    "name": "Iven NORELL",
@@ -192,7 +193,7 @@
    "role": "Personnage principal",
    "status": "Éveillé",
    "summary": "Méthodique, réservé, curieux et perfectionniste. Analyste de terrain, il cherche à distinguer les sensations, les mesures et les hypothèses.",
-   "ability": "Écho de structure",
+   "ability": "Écho de Structure",
    "abilitySummary": "Par contact physique, Iven perçoit certaines vibrations traversant les matériaux et des variations de structure. Il peut détecter des cavités, des irrégularités et des vibrations inhabituelles, mais ne voit pas à travers les surfaces.",
    "relations": "Fils d’Elias et Nadine Norell ; frère cadet de Lenn. Il apprend auprès d’Akira, Elin et Darel à relier intuition, théorie et expérience de terrain.",
    "visual": "Portrait manga disponible",
@@ -218,7 +219,8 @@
      "title": "Trajectoire",
      "text": "Il rejoint les Prospecteurs pour confronter ses connaissances aux observations réelles. Avec Akira, il découvre l’utilité de l’intuition ; avec Elin, le poids des contraintes pratiques ; avec Darel, la valeur de l’expérience. Il poursuit ses recherches sans prétendre abolir les limites de la connaissance."
     }
-   ]
+   ],
+   "height": "1,70 m"
   },
   {
    "name": "Soren VEYRAN",
@@ -257,7 +259,8 @@
      "title": "Limites de la Dissipation résonante",
      "text": "Le contact avec une surface capable de transmettre la contrainte est nécessaire. L’effet dure peu de temps ; protéger plusieurs personnes réduit la précision ; une utilisation prolongée provoque fatigue et perte de stabilité. Certaines surfaces ne permettent qu’une faible redistribution."
     }
-   ]
+   ],
+   "height": "1,76 m"
   }
  ],
  "states": [
@@ -339,7 +342,8 @@
   "Les pouvoirs possèdent des limites, des coûts et des conditions d’utilisation.",
   "Le monde continue d’évoluer indépendamment du parcours d’Akira.",
   "Une hypothèse ne devient pas un fait établi sans validation.",
-  "Source de référence : Dossier maître V4.0. Les noms de personnages suivent le format Prénom NOM."
+  "Source de référence : Dossier maître V4.0. Les noms de personnages suivent le format Prénom NOM.",
+  "Les fiches visuelles validées par l’auteur (âges, tailles, fonctions, citations) font foi et complètent le Dossier maître V4.0."
  ],
  "secondaryCharacters": [
   {
@@ -384,7 +388,8 @@
      "title": "Personnalité et rôle",
      "text": "Noa est la petite sœur d’Akira. Vive, bavarde et souvent taquine, elle apporte un ancrage quotidien à la famille Seï et rappelle à Akira sa vie en dehors des expéditions."
     }
-   ]
+   ],
+   "height": "1,42 m"
   },
   {
    "name": "Eron TAVIAN",
@@ -480,7 +485,8 @@
      "title": "Lien familial et protection",
      "text": "Lysa est la mère de Soren et vit avec lui à Nocterre. Elle le protège et garde secret son Éveil : selon la décision validée du dossier, Soren n’est jamais déclaré aux autorités nocterriennes."
     }
-   ]
+   ],
+   "quote": "Mon fils… Tu es ma plus grande force."
   },
   {
    "name": "Nila VEYRAN",
@@ -612,7 +618,7 @@
    "name": "Néria VALT",
    "role": "Chercheuse à Therys",
    "note": "Compare des archives de manifestations.",
-   "age": "31 ans (âge proposé)",
+   "age": "31 ans",
    "origin": "Therys · Drakor",
    "sections": [
     {
@@ -633,7 +639,7 @@
    "name": "Odran KESS",
    "role": "Représentant d’un consortium industriel",
    "note": "Négociations et contrats.",
-   "age": "43 ans (âge proposé)",
+   "age": "43 ans",
    "sections": [
     {
      "title": "Fonction",
@@ -653,7 +659,7 @@
    "name": "Sélène AYRAL",
    "role": "Médiatrice de Solméra",
    "note": "Défend l’autonomie locale et les habitants.",
-   "age": "38 ans (âge proposé)",
+   "age": "38 ans",
    "origin": "Solméra",
    "sections": [
     {
@@ -669,13 +675,14 @@
      "text": "Dans l’arc des Territoires oubliés, elle oblige les protagonistes à négocier et à respecter les accords. Elle poursuit ensuite ses activités locales."
     }
    ],
-   "image": "selene-ayral"
+   "image": "selene-ayral",
+   "quote": "Une voix pour unir, une main pour apaiser."
   },
   {
    "name": "Tévan RHOS",
-   "role": "Conservateur local du patrimoine",
+   "role": "Gardien des archives de Solméra",
    "note": "Recoupe archives et témoignages.",
-   "age": "57 ans (âge proposé)",
+   "age": "57 ans",
    "origin": "Solméra",
    "sections": [
     {
@@ -691,13 +698,14 @@
      "text": "Il aide le groupe à comparer des témoignages contradictoires et transmet une partie de ses archives aux générations suivantes."
     }
    ],
-   "image": "tevan-rhos"
+   "image": "tevan-rhos",
+   "quote": "Les souvenirs d’un peuple sont sa plus grande force."
   },
   {
    "name": "Edris HALLEN",
    "role": "Archiviste d’Eldoria",
    "note": "Veille à l’intégrité documentaire.",
-   "age": "46 ans (âge proposé)",
+   "age": "46 ans",
    "origin": "Eldoria",
    "sections": [
     {
@@ -717,9 +725,9 @@
   },
   {
    "name": "Liora SEN",
-   "role": "Conservatrice du patrimoine",
+   "role": "Conservatrice du patrimoine d’Eldoria",
    "note": "Préservation et circulation des documents.",
-   "age": "51 ans (âge proposé)",
+   "age": "51 ans",
    "origin": "Eldoria",
    "sections": [
     {
@@ -735,13 +743,14 @@
      "text": "Elle confronte Edris et l’équipe à la responsabilité scientifique. Elle doit apprendre à distinguer une restriction justifiée d’une confiscation de connaissance."
     }
    ],
-   "image": "liora-sen"
+   "image": "liora-sen",
+   "quote": "Protéger le passé est aussi façonner notre avenir."
   },
   {
    "name": "Marek ILVAN",
    "role": "Conseiller auprès des Éveillés",
    "note": "Les capacités ne définissent pas la valeur d’une personne.",
-   "age": "34 ans (âge proposé)",
+   "age": "34 ans",
    "origin": "Eldoria",
    "sections": [
     {
@@ -763,7 +772,7 @@
    "name": "Tess ARVEN",
    "role": "Jeune Éveillée",
    "note": "Refuse d’être réduite à son statut.",
-   "age": "17 ans (âge proposé)",
+   "age": "17 ans",
    "origin": "Eldoria",
    "status": "Éveillée",
    "sections": [
@@ -781,7 +790,7 @@
    "name": "Varek SOL",
    "role": "Intermédiaire indépendant",
    "note": "Courtier en information, sans loyauté exclusive connue.",
-   "age": "40 ans (âge proposé)",
+   "age": "40 ans",
    "sections": [
     {
      "title": "Fonction",
@@ -796,7 +805,9 @@
      "text": "Il joue un rôle dans la découverte du Cercle sans en connaître tous les secrets. Il devient progressivement plus sélectif dans ses échanges et limite certaines activités clandestines."
     }
    ],
-   "image": "varek-sol"
+   "image": "varek-sol",
+   "origin": "Inconnue",
+   "quote": "L’information est une arme… à condition de savoir s’en servir."
   },
   {
    "name": "Basile",
@@ -833,7 +844,7 @@
    "name": "Ena RHOV",
    "role": "Responsable d’une équipe de Prospecteurs concurrente",
    "note": "Rivale professionnelle à l’occasion.",
-   "age": "33 ans (âge proposé)",
+   "age": "33 ans",
    "sections": [
     {
      "title": "Fonction",
@@ -886,7 +897,7 @@
    "name": "Halvard STENN",
    "role": "Chancelier de Nocterre",
    "note": "Dirigeant autoritaire, attaché à la souveraineté nationale.",
-   "age": "63 ans (selon la fiche)",
+   "age": "63 ans",
    "origin": "Nocterre",
    "image": "halvard-stenn",
    "sections": [
@@ -900,7 +911,7 @@
    "name": "Maëlys EDRANE",
    "role": "Présidente du Conseil des Vallées (Eldoria)",
    "note": "Attachée à la recherche et à la préservation.",
-   "age": "55 ans (selon la fiche)",
+   "age": "55 ans",
    "origin": "Eldoria",
    "image": "maelys-edrane",
    "sections": [
@@ -914,7 +925,7 @@
    "name": "Alaric VEYMONT",
    "role": "Président de la République (Vérénia)",
    "note": "Dirigeant sage, ferme et visionnaire, au service de son peuple.",
-   "age": "58 ans (selon la fiche)",
+   "age": "58 ans",
    "origin": "Vérénia",
    "image": "alaric-veymont",
    "sections": [
@@ -928,7 +939,7 @@
    "name": "Kael DRAVORN",
    "role": "Président du Directoire (Drakor)",
    "note": "Direction générale, affaires civiles et relations stratégiques.",
-   "age": "61 ans (selon la fiche)",
+   "age": "61 ans",
    "origin": "Drakor",
    "image": "kael-dravorn",
    "sections": [
@@ -942,7 +953,7 @@
    "name": "Isolde MARÉAN",
    "role": "Présidente du Conseil fédéral (Solméra)",
    "note": "Dirigeante visionnaire, au service de l’unité nationale.",
-   "age": "50 ans (selon la fiche)",
+   "age": "50 ans",
    "origin": "Solméra",
    "image": "isolde-marean",
    "sections": [
