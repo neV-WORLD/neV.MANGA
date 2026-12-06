@@ -129,4 +129,47 @@
     $("#clear-drafts")?.addEventListener("click", () => { if (confirm("Effacer tous les brouillons enregistrés sur cet appareil ?")) { save([]); draw(); } });
     draw();
   }
+  // ---- barre de progression de lecture ----
+  const prog = $("#progress i");
+  const setProg = () => { if (!prog) return; const h = document.documentElement.scrollHeight - innerHeight; prog.style.transform = `scaleX(${h > 0 ? Math.min(1, scrollY / h) : 0})`; };
+  addEventListener("scroll", setProg, { passive: true }); setProg();
+
+  // ---- rails horizontaux (flèches + glisser à la souris) ----
+  $$("[data-rail]").forEach((b) => b.addEventListener("click", () => { const r = document.getElementById(b.dataset.rail); r?.scrollBy({ left: Number(b.dataset.dir) * r.clientWidth * 0.8, behavior: calm ? "auto" : "smooth" }); }));
+  $$(".rail").forEach((r) => {
+    let down = false, sx = 0, sl = 0, moved = false;
+    r.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") return; down = true; moved = false; sx = e.clientX; sl = r.scrollLeft; });
+    addEventListener("pointermove", (e) => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 5) { moved = true; r.classList.add("drag"); } if (moved) r.scrollLeft = sl - dx; });
+    addEventListener("pointerup", () => { down = false; setTimeout(() => r.classList.remove("drag"), 0); });
+    r.addEventListener("click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  });
+
+  // ---- barres de progression ----
+  $$(".bar i[data-w]").forEach((i) => { const go = () => { i.style.width = i.dataset.w + "%"; }; if (calm || !("IntersectionObserver" in window)) go(); else { const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { go(); io.disconnect(); } }); io.observe(i); } });
+
+  // ---- lecteur de chapitre : taille du texte et mode papier ----
+  const reader = $("#reader");
+  if (reader) {
+    let size = 1.28, paper = false;
+    try { size = Number(localStorage.getItem("nev-rs")) || size; paper = localStorage.getItem("nev-paper") === "1"; } catch { /* ignoré */ }
+    const apply = () => { reader.style.setProperty("--rs", size + "rem"); document.body.classList.toggle("paper", paper); const pb = $("[data-paper]"); if (pb) pb.setAttribute("aria-pressed", String(paper)); };
+    apply();
+    $$("[data-size]").forEach((b) => b.addEventListener("click", () => { size = Math.max(1, Math.min(2, size + Number(b.dataset.size) * 0.12)); try { localStorage.setItem("nev-rs", String(size)); } catch { /* ignoré */ } apply(); }));
+    $("[data-paper]")?.addEventListener("click", () => { paper = !paper; try { localStorage.setItem("nev-paper", paper ? "1" : "0"); } catch { /* ignoré */ } apply(); });
+  }
+
+  // ---- particules d'encre (héro) ----
+  const cv = $("#ink");
+  if (cv && !calm) {
+    const ctx = cv.getContext("2d"); let W = 0, H = 0; const dots = [];
+    const fit = () => { W = cv.width = cv.clientWidth; H = cv.height = cv.clientHeight; };
+    fit(); addEventListener("resize", fit);
+    for (let i = 0; i < 46; i++) dots.push({ x: Math.random(), y: Math.random(), r: 0.6 + Math.random() * 1.8, v: 0.02 + Math.random() * 0.06, a: 0.15 + Math.random() * 0.4 });
+    const draw = () => {
+      ctx.clearRect(0, 0, W, H);
+      for (const d of dots) { d.y -= d.v / 60; d.x += Math.sin(d.y * 9) * 0.0004; if (d.y < -0.02) { d.y = 1.02; d.x = Math.random(); } ctx.globalAlpha = d.a; ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(d.x * W, d.y * H, d.r, 0, 6.283); ctx.fill(); }
+      if (!document.hidden) requestAnimationFrame(draw); else setTimeout(draw, 500);
+    };
+    draw();
+  }
 })();

@@ -13,7 +13,7 @@ Site **dynamique** (Node.js ≥ 22, sans dépendance) : pages rendues côté ser
 - `public/` : `styles.css`, `app.js`, `boot.js`.
 
 ## Routes
-`/`, `/oeuvres`, `/beyond`, `/beyond/histoire`, `/beyond/sagas`, `/beyond/sagas/:n`, `/beyond/personnages`, `/beyond/personnages/:slug`, `/beyond/familles`, `/beyond/nereth` (cartes), `/beyond/chronologie`, `/beyond/continuite`, `/bibliotheque`, `/galerie` (vide, non finalisée), `/studio`, `/api/content`, `/api/search?q=`.
+`/`, `/oeuvres`, `/beyond`, `/beyond/histoire`, `/beyond/chapitres`, `/beyond/chapitres/:n`, `/beyond/sagas`, `/beyond/familles/:slug`, `/beyond/personnages`, `/beyond/personnages/:slug`, `/beyond/familles`, `/beyond/nereth` (cartes), `/beyond/chronologie`, `/beyond/continuite`, `/bibliotheque`, `/galerie` (vide, non finalisée), `/studio`, `/api/content`, `/api/search?q=`.
 
 ## Ajouter des images (aucun code à modifier)
 - Portrait : `assets/<slug-du-personnage>.webp` (ex. `akira-sei.webp`) ; .avif/.jpg/.png acceptés.

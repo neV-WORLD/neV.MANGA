@@ -15,6 +15,7 @@ const clientFiles = {
   "/styles.css": ["public/styles.css", "text/css; charset=utf-8"],
   "/app.js": ["public/app.js", "text/javascript; charset=utf-8"],
   "/boot.js": ["public/boot.js", "text/javascript; charset=utf-8"],
+  "/map.js": ["public/map.js", "text/javascript; charset=utf-8"],
   "/manifest.webmanifest": ["manifest.webmanifest", "application/manifest+json; charset=utf-8"],
 };
 const assetTypes = { ".webp": "image/webp", ".avif": "image/avif", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg" };
@@ -73,19 +74,21 @@ const routes = new Map([
   ["/oeuvres", (d, q) => pages.oeuvres(d, q)],
   ["/beyond", (d) => pages.beyond(d)],
   ["/beyond/histoire", (d) => pages.histoire(d)],
+  ["/beyond/chapitres", (d) => pages.chapitres(d)],
   ["/beyond/sagas", (d) => pages.sagas(d)],
   ["/beyond/personnages", (d) => pages.personnages(d)],
   ["/beyond/familles", (d) => pages.familles(d)],
   ["/beyond/chronologie", (d) => pages.chronologie(d)],
   ["/beyond/continuite", (d) => pages.continuite(d)],
   ["/bibliotheque", () => pages.bibliotheque()],
-  ["/galerie", () => pages.galerie()],
   ["/studio", () => pages.studio()],
 ]);
 
 function allPaths(d) {
   return [...routes.keys(), "/beyond/nereth",
     ...d.sagas.map((s) => `/beyond/sagas/${s.n}`),
+    ...d.chapters.map((c) => `/beyond/chapitres/${c.n}`),
+    ...d.families.map((f) => `/beyond/familles/${f.slug}`),
     ...d.people.map((p) => `/beyond/personnages/${p.slug}`)];
 }
 
@@ -134,6 +137,10 @@ const server = createServer(async (req, res) => {
     if (route) return html(req, res, 200, route(data, url.searchParams));
     let m = /^\/beyond\/sagas\/(\d{1,2})$/.exec(pathname);
     if (m) { const page = pages.saga(data, Number(m[1])); if (page) return html(req, res, 200, page); }
+    m = /^\/beyond\/chapitres\/(\d{1,3})$/.exec(pathname);
+    if (m) { const page = pages.chapitre(data, Number(m[1])); if (page) return html(req, res, 200, page); }
+    m = /^\/beyond\/familles\/([a-z0-9-]{1,40})$/.exec(pathname);
+    if (m) { const page = pages.famille(data, m[1]); if (page) return html(req, res, 200, page); }
     m = /^\/beyond\/personnages\/([a-z0-9-]{1,80})$/.exec(pathname);
     if (m) { const page = pages.personnage(data, m[1]); if (page) return html(req, res, 200, page); }
     return html(req, res, 404, pages.notFound(data));
