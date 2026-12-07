@@ -22,7 +22,7 @@
   if (intro && root.classList.contains("intro-on")) {
     $("#intro-skip")?.addEventListener("click", endIntro);
     intro.addEventListener("click", endIntro);
-    setTimeout(endIntro, 3600);
+    setTimeout(endIntro, 2600);
   }
 
   // ---- apparition au défilement ----
@@ -164,10 +164,16 @@
     const ctx = cv.getContext("2d"); let W = 0, H = 0; const dots = [];
     const fit = () => { W = cv.width = cv.clientWidth; H = cv.height = cv.clientHeight; };
     fit(); addEventListener("resize", fit);
-    for (let i = 0; i < 46; i++) dots.push({ x: Math.random(), y: Math.random(), r: 0.6 + Math.random() * 1.8, v: 0.02 + Math.random() * 0.06, a: 0.15 + Math.random() * 0.4 });
+    const n = innerWidth < 700 ? 16 : 34;
+    for (let i = 0; i < n; i++) dots.push({ x: Math.random(), y: Math.random(), r: 3 + Math.random() * 5, vy: 0.012 + Math.random() * 0.03, vx: -(0.004 + Math.random() * 0.012), a: 0.18 + Math.random() * 0.42, rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.02, c: Math.random() < 0.7 ? "214,170,255" : "255,140,170" });
     const draw = () => {
       ctx.clearRect(0, 0, W, H);
-      for (const d of dots) { d.y -= d.v / 60; d.x += Math.sin(d.y * 9) * 0.0004; if (d.y < -0.02) { d.y = 1.02; d.x = Math.random(); } ctx.globalAlpha = d.a; ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(d.x * W, d.y * H, d.r, 0, 6.283); ctx.fill(); }
+      for (const d of dots) {
+        d.y += d.vy / 6; d.x += d.vx / 6 + Math.sin(d.y * 7 + d.rot) * 0.0005; d.rot += d.vr;
+        if (d.y > 1.04 || d.x < -0.04) { d.y = -0.04; d.x = 0.3 + Math.random() * 0.8; }
+        ctx.save(); ctx.translate(d.x * W, d.y * H); ctx.rotate(d.rot); ctx.globalAlpha = d.a; ctx.fillStyle = `rgb(${d.c})`;
+        ctx.beginPath(); ctx.ellipse(0, 0, d.r, d.r * 0.55, 0, 0, 6.283); ctx.fill(); ctx.restore();
+      }
       if (!document.hidden) requestAnimationFrame(draw); else setTimeout(draw, 500);
     };
     draw();

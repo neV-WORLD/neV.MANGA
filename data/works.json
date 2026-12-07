@@ -10,10 +10,61 @@
     "featured": true,
     "order": 1,
     "space": "/beyond",
-    "modules": ["personnages", "chapitres", "sagas", "familles", "univers", "carte", "chronologie"],
-    "cover": null
+    "modules": [
+      "personnages",
+      "chapitres",
+      "sagas",
+      "familles",
+      "univers",
+      "carte",
+      "chronologie"
+    ],
+    "cover": null,
+    "accent": "#8b5cf6"
   },
-  { "slug": "belive", "title": "BELIVE", "tagline": null, "summary": null, "genre": null, "status": "preparation", "visible": true, "featured": false, "order": 2, "space": null, "modules": [], "cover": null },
-  { "slug": "ryuji-uchiha", "title": "RYUJI UCHIHA", "tagline": null, "summary": null, "genre": null, "status": "preparation", "visible": true, "featured": false, "order": 3, "space": null, "modules": [], "cover": null },
-  { "slug": "pochi-hoki", "title": "POCHI HOKI", "tagline": null, "summary": null, "genre": null, "status": "preparation", "visible": true, "featured": false, "order": 4, "space": null, "modules": [], "cover": null }
+  {
+    "slug": "belive",
+    "title": "BELIVE",
+    "tagline": null,
+    "summary": null,
+    "genre": null,
+    "status": "preparation",
+    "visible": true,
+    "featured": false,
+    "order": 2,
+    "space": null,
+    "modules": [],
+    "cover": null,
+    "accent": "#3b82f6"
+  },
+  {
+    "slug": "ryuji-uchiha",
+    "title": "RYUJI UCHIHA",
+    "tagline": null,
+    "summary": null,
+    "genre": null,
+    "status": "preparation",
+    "visible": true,
+    "featured": false,
+    "order": 3,
+    "space": null,
+    "modules": [],
+    "cover": null,
+    "accent": "#e11d48"
+  },
+  {
+    "slug": "pochi-hoki",
+    "title": "POCHI HOKI",
+    "tagline": null,
+    "summary": null,
+    "genre": null,
+    "status": "preparation",
+    "visible": true,
+    "featured": false,
+    "order": 4,
+    "space": null,
+    "modules": [],
+    "cover": null,
+    "accent": "#f59e0b"
+  }
 ]

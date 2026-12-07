@@ -8,10 +8,11 @@ import { loadData, search } from "./lib/data.js";
 import { pages } from "./lib/pages.js";
 import { platform } from "./lib/pages2.js";
 import { loadWorks, STATUSES, newSlug } from "./lib/works.js";
-import { getStore, mutate, newId, dataDir } from "./lib/store.js";
+import { getStore, mutate, newId, dataDir, replaceAll } from "./lib/store.js";
 import { studioEnabled, passwordOk, makeSession, readSession, sessionCookie } from "./lib/auth.js";
 import { setFooterWorks } from "./lib/html.js";
 
+process.on("unhandledRejection", (e) => console.error("unhandledRejection:", e?.message || e));
 const root = path.dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT) || 3000;
 const assetsDir = path.join(root, "assets");
@@ -87,7 +88,7 @@ const routes = new Map([
 ]);
 
 function allPaths(d, works) {
-  return [...routes.keys(), "/", "/oeuvres", "/bibliotheque", "/actualites", "/mentions-legales", "/confidentialite", "/beyond/nereth",
+  return [...routes.keys(), "/", "/oeuvres", "/bibliotheque", "/actualites", "/a-propos", "/mentions-legales", "/confidentialite", "/beyond/nereth",
     ...works.map((w) => `/oeuvres/${w.slug}`),
     ...d.sagas.map((s) => `/beyond/sagas/${s.n}`),
     ...d.chapters.map((c) => `/beyond/chapitres/${c.n}`),
@@ -96,9 +97,10 @@ function allPaths(d, works) {
 }
 
 // ---------- API du Studio (protégée côté serveur) ----------
-const readBody = (req) => new Promise((resolve, reject) => {
+const FLOW = { draft: ["review"], review: ["draft", "validated"], validated: ["review", "published"], published: ["validated"] };
+const readBody = (req, max = 65536) => new Promise((resolve, reject) => {
   let n = 0; const chunks = [];
-  req.on("data", (c) => { n += c.length; if (n > 65536) { reject(new Error("TOO_LARGE")); req.destroy(); } else chunks.push(c); });
+  req.on("data", (c) => { n += c.length; if (n > max) { reject(new Error("TOO_LARGE")); req.destroy(); } else chunks.push(c); });
   req.on("end", () => { try { resolve(chunks.length ? JSON.parse(Buffer.concat(chunks).toString("utf-8")) : {}); } catch { reject(new Error("BAD_JSON")); } });
   req.on("error", reject);
 });
@@ -120,7 +122,7 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
   if (pathname === "/api/studio/logout" && method === "POST") return out(200, { ok: true }, { "Set-Cookie": sessionCookie("", secureReq(req)) });
   if (!session) return out(401, { error: "UNAUTHORIZED" });
   let body = {};
-  if (method !== "GET") { try { body = await readBody(req); } catch (e) { return out(e.message === "TOO_LARGE" ? 413 : 400, { error: "BAD_REQUEST" }); } }
+  if (method !== "GET") { try { body = await readBody(req, pathname === "/api/studio/restore" ? 2_000_000 : 65536); } catch (e) { return out(e.message === "TOO_LARGE" ? 413 : 400, { error: "BAD_REQUEST" }); } }
   const now = () => new Date().toISOString();
 
   if (pathname === "/api/studio/state" && method === "GET") {
@@ -130,6 +132,17 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
       stats: { works: allWorks.length, byStatus: allWorks.reduce((a, w) => ({ ...a, [w.status]: (a[w.status] || 0) + 1 }), {}), characters: data.people.length, chaptersWritten: data.chapters.length, chaptersDrawn: drawn, publications: data.chapters.length, drafts: store.drafts.length, newsPublished: store.news.filter((n) => n.status === "published").length, newsDrafts: store.news.filter((n) => n.status !== "published").length },
       persistence: { dir: dataDir(root), configured: Boolean(process.env.DATA_DIR) },
     });
+  }
+
+  if (pathname === "/api/studio/backup" && method === "GET") {
+    return sendJson(req, res, 200, { app: "neV.MANGA", version: 1, exportedAt: now(), store: { works: store.works, customWorks: store.customWorks, news: store.news, drafts: store.drafts } }, { "Content-Disposition": `attachment; filename="nev-manga-sauvegarde-${now().slice(0, 10)}.json"` });
+  }
+  if (pathname === "/api/studio/restore" && method === "POST") {
+    const st = body?.store;
+    const okArr = (a, max) => Array.isArray(a) && a.length <= max;
+    if (body?.app !== "neV.MANGA" || !st || typeof st.works !== "object" || Array.isArray(st.works) || !okArr(st.customWorks, 200) || !okArr(st.news, 500) || !okArr(st.drafts, 500)) return out(400, { error: "BAD_BACKUP" });
+    await replaceAll(root, { works: st.works, customWorks: st.customWorks, news: st.news, drafts: st.drafts });
+    return out(200, { ok: true });
   }
 
   let m;
@@ -151,6 +164,7 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
     if (body.featured !== undefined) patch.featured = Boolean(body.featured);
     if (body.order !== undefined) { const o = Number(body.order); if (!Number.isFinite(o)) return out(400, { error: "BAD_ORDER" }); patch.order = Math.round(o); }
     for (const [k, max] of [["summary", 2000], ["genre", 120], ["tagline", 200]]) if (body[k] !== undefined) patch[k] = str(body[k], max) || null;
+    if (body.accent !== undefined) { if (!/^#[0-9a-f]{6}$/i.test(String(body.accent))) return out(400, { error: "BAD_COLOR" }); patch.accent = String(body.accent).toLowerCase(); }
     if (body.title !== undefined && str(body.title, 80).length >= 2) patch.title = str(body.title, 80);
     patch.updatedAt = now();
     if (patch.status === "publication" && !w.publishedAt) patch.publishedAt = now();
@@ -164,22 +178,25 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
   if (pathname === "/api/studio/news" && method === "POST") {
     const title = str(body.title, 140); if (title.length < 2) return out(400, { error: "TITLE_REQUIRED" });
     if (store.news.length >= 500) return out(400, { error: "LIMIT" });
-    const status = body.status === "published" ? "published" : "draft";
-    const n = await mutate(root, (s) => { const item = { id: newId(), title, body: str(body.body, 5000), work: allWorks.some((x) => x.slug === body.work) ? body.work : null, status, createdAt: now(), updatedAt: now(), publishedAt: status === "published" ? now() : null }; s.news.unshift(item); return item; }, "admin", `Actualité créée : ${title}`);
+    const n = await mutate(root, (s) => { const item = { id: newId(), title, body: str(body.body, 5000), work: allWorks.some((x) => x.slug === body.work) ? body.work : null, status: "draft", createdAt: now(), updatedAt: now(), publishedAt: null, history: [{ at: now(), to: "draft" }] }; s.news.unshift(item); return item; }, "admin", `Actualité créée : ${title}`);
     return out(201, { news: n });
   }
   if ((m = /^\/api\/studio\/news\/([a-z0-9]{1,16})$/.exec(pathname)) && (method === "PUT" || method === "DELETE")) {
     if (!store.news.some((n) => n.id === m[1])) return out(404, { error: "NOT_FOUND" });
-    await mutate(root, (s) => {
+    try { await mutate(root, (s) => {
       const i = s.news.findIndex((n) => n.id === m[1]);
       if (method === "DELETE") { s.news.splice(i, 1); return; }
       const n = s.news[i];
       if (body.title !== undefined && str(body.title, 140).length >= 2) n.title = str(body.title, 140);
       if (body.body !== undefined) n.body = str(body.body, 5000);
       if (body.work !== undefined) n.work = allWorks.some((x) => x.slug === body.work) ? body.work : null;
-      if (body.status !== undefined) { n.status = body.status === "published" ? "published" : "draft"; if (n.status === "published" && !n.publishedAt) n.publishedAt = now(); if (n.status === "draft") n.publishedAt = null; }
+      if (body.status !== undefined && body.status !== n.status) {
+        if (!(FLOW[n.status] || []).includes(body.status)) throw Object.assign(new Error("BAD_TRANSITION"), { http: 409 });
+        n.history = [...(n.history || []), { at: now(), from: n.status, to: body.status }].slice(-30);
+        n.status = body.status; n.publishedAt = n.status === "published" ? now() : null;
+      }
       n.updatedAt = now();
-    }, "admin", method === "DELETE" ? "Actualité supprimée" : "Actualité modifiée");
+    }, "admin", method === "DELETE" ? "Actualité supprimée" : "Actualité modifiée"); } catch (e) { if (e.http) return out(e.http, { error: e.message }); throw e; }
     return out(200, { ok: true });
   }
   if (pathname === "/api/studio/drafts" && method === "POST") {
@@ -246,6 +263,8 @@ const server = createServer(async (req, res) => {
 
     if (pathname.startsWith("/api/studio/")) return studioApi(req, res, method, pathname, session, data, allWorks, store, ip);
 
+    if (pathname === "/works.css") return send(req, res, 200, "text/css; charset=utf-8", allWorks.filter((w) => /^#[0-9a-f]{6}$/i.test(w.accent || "")).map((w) => `.w-${w.slug}{--acc:${w.accent}}`).join("\n"), "no-cache");
+    if (pathname === "/a-propos") return html(req, res, 200, platform.apropos(data, works));
     if (pathname === "/") return html(req, res, 200, platform.home(data, works, store));
     if (pathname === "/oeuvres") return html(req, res, 200, platform.catalogue(data, works, url.searchParams));
     if (pathname === "/bibliotheque") return html(req, res, 200, platform.bibliotheque(data, works, store, url.searchParams));
