@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "project-beyond",
+    "title": "PROJECT: BEYOND",
+    "tagline": "Un monde contemporain bouleversé par l’Éveil",
+    "summary": null,
+    "genre": "Aventure · Fantastique · Exploration · Mystère",
+    "status": "developpement",
+    "visible": true,
+    "featured": true,
+    "order": 1,
+    "space": "/beyond",
+    "modules": ["personnages", "chapitres", "sagas", "familles", "univers", "carte", "chronologie"],
+    "cover": null
+  },
+  { "slug": "belive", "title": "BELIVE", "tagline": null, "summary": null, "genre": null, "status": "preparation", "visible": true, "featured": false, "order": 2, "space": null, "modules": [], "cover": null },
+  { "slug": "ryuji-uchiha", "title": "RYUJI UCHIHA", "tagline": null, "summary": null, "genre": null, "status": "preparation", "visible": true, "featured": false, "order": 3, "space": null, "modules": [], "cover": null },
+  { "slug": "pochi-hoki", "title": "POCHI HOKI", "tagline": null, "summary": null, "genre": null, "status": "preparation", "visible": true, "featured": false, "order": 4, "space": null, "modules": [], "cover": null }
+]
