@@ -16,3 +16,10 @@ Les données saisies dans le Studio sont écrites dans `DATA_DIR` (défaut `data
 - Données BEYOND : 5 chapitres rédigés (1 à 5), aucun chapitre illustré. Découpage prévu : 4 chapitres pour l'arc 1 puis 3 par arc (91 au total).
 - 6 sagas / 30 arcs conformes au dossier ; l'ancienne note « 5 sagas ? » a été retirée.
 - Âge de Milo DELYS toujours non validé.
+
+## 5. Mise à jour du 7 décembre (après analyse externe)
+- FAIT et testé : accueil « nuit manga » (aucun personnage de la maquette réutilisé), intro monogramme courte (désactivée si « réduire les animations »), cartes obliques par œuvre, À propos, bibliothèque générale classée par œuvre et par catégorie, circuit éditorial des actualités Brouillon → Révision → Validé → Publié (transitions imposées côté serveur), sauvegarde et restauration du Studio, carte interactive testée (5 États, boutons, clavier, calques, réinitialisation ; ordinateur et mobile).
+- Constat n°8 : l'arc 1 n'affiche plus que 4 chapitres ; le chapitre 5 est rattaché à l'arc 2 (règle du dossier : 4 puis 3 par arc). À valider.
+- Constat n°6 : lieux des familles déduits des origines déjà validées des personnages (Vossan : Valdéris · Vérénia ; Delys : Montclair · Vérénia ; Norell : Lumeris · Eldoria). À valider.
+- Constat n°5 : le portrait de Basile n'existe pas encore (aucune image fournie), l'emplacement reste affiché.
+- Non fait : comptes multiples et permissions, gestion des personnages/chapitres/volumes/médias dans le Studio, lecteur de planches, stockage persistant (décision A/B).
