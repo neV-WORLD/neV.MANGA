@@ -158,24 +158,65 @@
     $("[data-paper]")?.addEventListener("click", () => { paper = !paper; try { localStorage.setItem("nev-paper", paper ? "1" : "0"); } catch { /* ignoré */ } apply(); });
   }
 
-  // ---- particules d'encre (héro) ----
-  const cv = $("#ink");
-  if (cv && !calm) {
-    const ctx = cv.getContext("2d"); let W = 0, H = 0; const dots = [];
-    const fit = () => { W = cv.width = cv.clientWidth; H = cv.height = cv.clientHeight; };
+  // ---- scène du héros : cendres, braises, pétales, éclairs, parallaxe ----
+  const cv = $("#ink"), scene = $("#scene");
+  if (cv && scene && !calm) {
+    const ctx = cv.getContext("2d"); let W = 0, H = 0, run = true; const ps = [];
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    const fit = () => { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
     fit(); addEventListener("resize", fit);
-    const n = innerWidth < 700 ? 16 : 34;
-    for (let i = 0; i < n; i++) dots.push({ x: Math.random(), y: Math.random(), r: 3 + Math.random() * 5, vy: 0.012 + Math.random() * 0.03, vx: -(0.004 + Math.random() * 0.012), a: 0.18 + Math.random() * 0.42, rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.02, c: Math.random() < 0.7 ? "214,170,255" : "255,140,170" });
+    const mk = (kind) => ({ kind, x: Math.random(), y: Math.random(), r: kind === "ember" ? 0.8 + Math.random() * 1.8 : kind === "ash" ? 1 + Math.random() * 2.2 : 3 + Math.random() * 4, vy: kind === "ember" ? -(0.018 + Math.random() * 0.04) : 0.012 + Math.random() * 0.03, vx: (Math.random() - 0.35) * 0.012, a: 0.25 + Math.random() * 0.6, rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.03, ph: Math.random() * 6.28 });
+    const small = innerWidth < 760;
+    for (let i = 0; i < (small ? 22 : 46); i++) ps.push(mk("ember"));
+    for (let i = 0; i < (small ? 18 : 40); i++) ps.push(mk("ash"));
+    for (let i = 0; i < (small ? 6 : 12); i++) ps.push(mk("petal"));
+    let t = 0;
     const draw = () => {
-      ctx.clearRect(0, 0, W, H);
-      for (const d of dots) {
-        d.y += d.vy / 6; d.x += d.vx / 6 + Math.sin(d.y * 7 + d.rot) * 0.0005; d.rot += d.vr;
-        if (d.y > 1.04 || d.x < -0.04) { d.y = -0.04; d.x = 0.3 + Math.random() * 0.8; }
-        ctx.save(); ctx.translate(d.x * W, d.y * H); ctx.rotate(d.rot); ctx.globalAlpha = d.a; ctx.fillStyle = `rgb(${d.c})`;
-        ctx.beginPath(); ctx.ellipse(0, 0, d.r, d.r * 0.55, 0, 0, 6.283); ctx.fill(); ctx.restore();
+      if (!run) return;
+      t += 1; ctx.clearRect(0, 0, W, H);
+      for (const p of ps) {
+        p.x += p.vx / 6 + Math.sin(t / 70 + p.ph) * 0.0006; p.y += p.vy / 6; p.rot += p.vr;
+        if (p.y > 1.04 || p.y < -0.04 || p.x < -0.05 || p.x > 1.05) { p.x = Math.random(); p.y = p.kind === "ember" ? 1.02 : -0.03; }
+        const px = p.x * W, py = p.y * H;
+        if (p.kind === "ember") {
+          const fl = 0.55 + 0.45 * Math.sin(t / 9 + p.ph), g = ctx.createRadialGradient(px, py, 0, px, py, p.r * 5);
+          g.addColorStop(0, `rgba(255,150,90,${p.a * fl})`); g.addColorStop(0.35, `rgba(255,50,60,${p.a * fl * 0.5})`); g.addColorStop(1, "rgba(255,30,60,0)");
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(px, py, p.r * 5, 0, 6.283); ctx.fill();
+        } else if (p.kind === "ash") {
+          ctx.globalAlpha = p.a * 0.5; ctx.fillStyle = "#c9bfd2"; ctx.beginPath(); ctx.arc(px, py, p.r, 0, 6.283); ctx.fill();
+        } else {
+          ctx.save(); ctx.translate(px, py); ctx.rotate(p.rot); ctx.globalAlpha = p.a; ctx.fillStyle = p.ph > 3.6 ? "#a77bff" : "#e0172f";
+          ctx.beginPath(); ctx.ellipse(0, 0, p.r, p.r * 0.5, 0, 0, 6.283); ctx.fill(); ctx.restore();
+        }
+        ctx.globalAlpha = 1;
       }
-      if (!document.hidden) requestAnimationFrame(draw); else setTimeout(draw, 500);
+      requestAnimationFrame(draw);
     };
     draw();
+    // pause hors écran / onglet masqué
+    const hero = scene.parentElement;
+    const toggle = (on) => { if (on && !run) { run = true; draw(); } else if (!on) run = false; };
+    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => toggle(e.isIntersecting && !document.hidden)).observe(hero);
+    document.addEventListener("visibilitychange", () => toggle(!document.hidden));
+
+    // éclairs rouges
+    const strike = () => {
+      scene.classList.add("strike");
+      setTimeout(() => scene.classList.remove("strike"), 520);
+      setTimeout(strikeLater, 5500 + Math.random() * 7000);
+    };
+    const strikeLater = () => { if (run) strike(); else setTimeout(strikeLater, 3000); };
+    setTimeout(strikeLater, 3200);
+
+    // parallaxe : souris (bureau) + défilement
+    const layers = $$("#scene [data-depth]"); let tx = 0, ty = 0, cx = 0, cy = 0;
+    if (matchMedia("(pointer:fine)").matches) hero.addEventListener("pointermove", (e) => { const b = hero.getBoundingClientRect(); tx = (e.clientX - b.left) / b.width - 0.5; ty = (e.clientY - b.top) / b.height - 0.5; });
+    const par = () => {
+      cx += (tx - cx) * 0.06; cy += (ty - cy) * 0.06;
+      for (const l of layers) { const d = Number(l.dataset.depth); l.style.transform = `translate(${(-cx * d * 3).toFixed(2)}px,${(-cy * d * 1.6).toFixed(2)}px)`; }
+      if (run) requestAnimationFrame(par); else setTimeout(par, 400);
+    };
+    par();
+    addEventListener("scroll", () => { const y = scrollY; if (y < innerHeight * 1.2) scene.style.transform = `translateY(${(y * 0.22).toFixed(1)}px)`; }, { passive: true });
   }
 })();

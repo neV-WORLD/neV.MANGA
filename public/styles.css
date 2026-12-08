@@ -557,3 +557,111 @@ body{transition:opacity .25s ease,filter .25s ease}
 .hero7-copy:before{display:none}
 .hero7-title,.hero7-tag,.hero7-lead{text-shadow:0 2px 24px rgba(0,0,0,.75),0 0 2.5rem rgba(139,92,246,.45)}
 @media(max-width:700px){.hero7 .scroll-cue{display:none}.hero7{padding-bottom:3rem}.hero7-copy{margin-top:clamp(7rem,40vw,12rem)}}
+
+/* ================= V9 — « apocalypse nocturne » : accueil cinématographique ================= */
+:root{color-scheme:dark;--blood:#e0172f;--blood2:#ff3b4e;--ash:#cfc6d8}
+/* — héros — */
+.hero9{position:relative;isolation:isolate;overflow:hidden;min-height:max(calc(100svh - 4.4rem),40rem);display:flex;align-items:flex-end;background:#030106}
+.scene{position:absolute;inset:0;z-index:-1;will-change:transform;background:#05020a}
+.scene-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scene-svg [data-depth]{will-change:transform}
+.scene-svg .wins .win{fill:var(--blood2);opacity:.8}.scene-svg .wins .win.fl{animation:flick 3.4s steps(1) infinite}
+@keyframes flick{0%,100%{opacity:.85}12%{opacity:.1}16%{opacity:.9}55%{opacity:.5}58%{opacity:.05}62%{opacity:.85}}
+.scene-svg .craters ellipse{fill:#35040b;opacity:.22}
+.scene-svg .moon-g{animation:moonpulse 7s ease-in-out infinite}
+@keyframes moonpulse{50%{opacity:.88}}
+.scene-svg .titan{opacity:0;animation:rise 6s 1.2s ease-out forwards}
+@keyframes rise{to{opacity:1}}
+.scene-svg .eyes{opacity:0;animation:eyes 5s 3.2s ease-in-out infinite}
+@keyframes eyes{0%{opacity:0}18%,80%{opacity:1}92%{opacity:.35}100%{opacity:0}}
+.scene-svg .bolt{opacity:0}.scene.strike .bolt{opacity:1;filter:drop-shadow(0 0 6px #ff6a7e)}
+.scene-svg .hero-fig{opacity:0;animation:figin 2.4s .5s var(--ease) forwards}
+@keyframes figin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.scene-svg .cape{transform-box:fill-box;transform-origin:0 0;animation:cape 4.8s ease-in-out infinite alternate}
+@keyframes cape{from{transform:skewY(0) scaleX(1)}to{transform:skewY(1.6deg) scaleX(1.035)}}
+.scene-svg .shards polygon{animation:shard 9s ease-in-out infinite alternate}.scene-svg .shards polygon:nth-child(2n){animation-duration:12s;animation-direction:alternate-reverse}
+@keyframes shard{to{transform:translateY(-14px) rotate(3deg)}}
+.scene-svg .branch .br{fill:#e0172f}.scene-svg .branch .bv{fill:#9d5cff}
+.smoke{position:absolute;pointer-events:none;border-radius:50%;filter:blur(38px);background:radial-gradient(ellipse at 50% 50%,rgba(150,30,55,.42),transparent 68%);will-change:transform}
+.sm1{left:-12%;bottom:-6%;width:78%;height:46%;animation:drift 26s ease-in-out infinite alternate}
+.sm2{right:-14%;bottom:8%;width:70%;height:40%;background:radial-gradient(ellipse,rgba(110,50,170,.34),transparent 68%);animation:drift 32s ease-in-out infinite alternate-reverse}
+.sm3{left:20%;top:-12%;width:60%;height:36%;background:radial-gradient(ellipse,rgba(190,24,48,.22),transparent 70%);animation:drift 38s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(-4%) scale(1)}to{transform:translateX(9%) scale(1.15)}}
+.ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.flash{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 38% 20%,rgba(255,170,180,.55),rgba(255,40,70,.18) 45%,transparent 70%);opacity:0}
+.scene.strike .flash{animation:flashit .5s ease-out}
+@keyframes flashit{0%{opacity:0}8%{opacity:1}22%{opacity:.15}34%{opacity:.8}100%{opacity:0}}
+.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 62% 42%,transparent 38%,rgba(2,0,5,.7) 100%),linear-gradient(90deg,rgba(3,1,6,.9),rgba(3,1,6,.35) 38%,transparent 62%),linear-gradient(0deg,var(--bg) 0,rgba(3,1,6,.55) 14%,transparent 38%)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.5px);background-size:5px 5px;mix-blend-mode:overlay}
+/* texte */
+.hero9-copy{position:relative;display:grid;gap:1.15rem;justify-items:start;align-content:end;padding-top:7rem;padding-bottom:clamp(4.5rem,9vh,7rem);padding-left:max(clamp(1.2rem,5vw,4.5rem),env(safe-area-inset-left));max-width:min(100%,46rem);margin:0;margin-right:auto;width:100%}
+.hero9-copy>*{margin:0;max-width:100%}
+.logo9{font-family:"Shippori Mincho",var(--read),serif;font-weight:700;font-size:clamp(3.2rem,7.4vw,7.4rem);line-height:.92;letter-spacing:-.01em;transform:skewX(-9deg);transform-origin:left bottom;white-space:nowrap;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.85),0 0 3.2rem rgba(224,23,47,.35)}
+.logo9 .ne{font-style:italic}.logo9 .vv{color:var(--blood);font-size:1.18em;line-height:0;margin:0 -.02em;text-shadow:0 0 2.4rem rgba(224,23,47,.8);position:relative}
+.logo9 .dt{color:var(--blood)}.logo9 .mg{letter-spacing:.005em}
+.studio9{display:flex;align-items:center;gap:1rem;width:min(100%,30rem);font-family:var(--mono);font-size:.82rem;letter-spacing:.55em;color:var(--ash);text-shadow:0 0 1rem #000}
+.studio9 i{flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.55),transparent)}.studio9 i:last-child{background:linear-gradient(270deg,rgba(255,255,255,.55),transparent)}
+.beyond9{font-family:"Shippori Mincho",serif;font-weight:600;font-size:clamp(1.5rem,3vw,2.7rem);line-height:1.18;letter-spacing:.07em;margin-top:.8rem!important;text-shadow:0 2px 24px #000}
+.beyond9 em{font-style:normal;color:var(--blood2);text-shadow:0 0 1.6rem rgba(224,23,47,.65)}
+.fr9{font-family:var(--read);font-style:italic;font-size:clamp(1.05rem,1.55vw,1.35rem);color:#e6dfee;border-left:3px solid var(--blood);padding-left:1rem;text-shadow:0 2px 18px #000}
+.hero9 .actions{display:flex;align-items:center;gap:1.6rem;flex-wrap:wrap;margin-top:.7rem}
+.btn9{position:relative;display:inline-flex;align-items:center;gap:.8rem;min-height:3.4rem;padding:0 2.2rem 0 1.7rem;font-family:var(--read);font-style:italic;font-size:1.12rem;color:#fff;background:linear-gradient(100deg,rgba(224,23,47,.28),rgba(20,4,10,.72));backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);clip-path:polygon(0 0,calc(100% - 1.2rem) 0,100% 50%,calc(100% - 1.2rem) 100%,0 100%);box-shadow:inset 0 0 0 1px var(--blood);transition:transform .35s var(--ease),background .3s}
+.btn9:before{content:"";position:absolute;inset:0;border:1px solid var(--blood2);clip-path:inherit;opacity:.0;transition:opacity .3s}
+.btn9:hover,.btn9:focus-visible{transform:translateX(5px);background:linear-gradient(100deg,rgba(224,23,47,.6),rgba(60,8,26,.8))}
+.btn9 span{transition:transform .35s var(--ease)}.btn9:hover span{transform:translateX(5px)}
+.link9{min-height:44px;display:inline-flex;align-items:center;font-size:.98rem;letter-spacing:.06em;color:#d9d0e4;border-bottom:1px solid rgba(255,255,255,.3);transition:color .2s,border-color .2s}.link9:hover{color:#fff;border-color:var(--blood2)}
+.hero9 .scroll-cue{position:absolute;left:50%;bottom:1.1rem;transform:translateX(-50%);z-index:2}
+/* — fissures — */
+.crack{display:block;width:100%;height:clamp(26px,4vw,54px);margin:-1px 0;overflow:visible;position:relative;z-index:2}
+.crack path{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:bevel}
+.crack .c-glow{stroke:var(--blood);stroke-width:7;opacity:.35;filter:blur(5px)}
+.crack .c-line{stroke:var(--blood2);stroke-width:1.5}.crack .c-br{stroke:#a77bff;stroke-width:1;opacity:.8}
+/* — œuvres : panneaux manga — */
+.works9{padding-top:clamp(3rem,6vw,5rem)}
+.sec9{display:grid;gap:.8rem;margin:0 0 2.4rem;max-width:44rem}
+.kick9{font-family:var(--mono);font-size:.8rem;letter-spacing:.4em;color:var(--blood2)}
+.sec9 h2{font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1.02}.sec9 h2 em{font-style:italic;color:var(--blood2)}
+.sec9 p{margin:0;color:#b9b2c6;font-size:1.1rem}
+.panels{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(18rem,25vw);gap:.9rem}
+.panel{--acc:var(--violet);position:relative;grid-column:span 4;overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;background:#05030a;min-height:17rem;clip-path:polygon(0 0,100% 0,97% 100%,0 100%);transition:filter .4s}
+.panel:nth-child(4n+2){clip-path:polygon(3% 0,100% 0,100% 100%,0 100%)}.panel:nth-child(4n+3){clip-path:polygon(0 0,100% 0,100% 100%,3% 100%)}.panel:nth-child(4n+4){clip-path:polygon(2% 0,100% 0,98% 100%,0 100%)}
+.panels.n1 .panel{grid-column:span 12}.panels.n2 .panel{grid-column:span 6}.panels.n3 .panel{grid-column:span 6}.panels.n3 .panel:first-child{grid-column:span 12}
+.panels.n4 .panel:nth-child(1){grid-column:span 6;grid-row:span 2}.panels.n4 .panel:nth-child(2){grid-column:span 6}.panels.n4 .panel:nth-child(3),.panels.n4 .panel:nth-child(4){grid-column:span 3}
+.p-art{position:absolute;inset:0;z-index:-2;transition:transform 1.4s var(--ease)}.p-art img,.work-svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.panel:hover .p-art,.panel:focus-visible .p-art{transform:scale(1.08)}
+.work-svg .wins .win{fill:var(--acc);opacity:.85}.work-svg .wins .win.fl{animation:flick 4s steps(1) infinite}
+.p-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.2) 1.2px,transparent 1.7px);background-size:7px 7px;-webkit-mask-image:linear-gradient(200deg,#000,transparent 55%);mask-image:linear-gradient(200deg,#000,transparent 55%);opacity:.55}
+.panel:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(3,1,6,.94) 0,rgba(3,1,6,.55) 40%,transparent 72%)}
+.panel:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border:1px solid color-mix(in srgb,var(--acc) 60%,transparent);transition:border-color .3s}.panel:hover:after{border-color:var(--acc)}
+.p-sweep{position:absolute;top:-10%;bottom:-10%;left:-45%;width:32%;z-index:1;background:linear-gradient(100deg,transparent,color-mix(in srgb,var(--acc) 55%,#ff3050),transparent);opacity:.5;transform:skewX(-18deg) translateX(-150%);transition:transform 1s var(--ease);pointer-events:none}.panel:hover .p-sweep{transform:skewX(-18deg) translateX(600%)}
+.p-body{position:relative;z-index:2;display:grid;gap:.35rem;padding:1.4rem clamp(1.2rem,2vw,2rem) 1.5rem;width:100%}
+.p-body small{font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;color:var(--acc);filter:brightness(1.5)}
+.p-body h3{font-family:var(--display);font-size:clamp(2.4rem,4.4vw,4.6rem);line-height:.9;letter-spacing:.02em;text-shadow:0 0 2rem color-mix(in srgb,var(--acc) 70%,transparent),0 2px 14px #000}
+.p-body p{margin:0;font-family:var(--read);font-style:italic;color:#d8d1e2;font-size:1rem;max-width:30rem;text-shadow:0 1px 10px #000}
+.p-go{display:inline-flex;gap:.6rem;align-items:center;margin-top:.4rem;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;color:#fff;transition:transform .4s var(--ease),opacity .3s}.p-go b{transition:transform .3s}.panel:hover .p-go b{transform:translateX(6px)}
+@media(hover:hover){.p-go{opacity:0;transform:translateY(8px)}.panel:hover .p-go,.panel:focus-visible .p-go{opacity:1;transform:none}}
+.js .wipe{position:absolute;inset:-2px;z-index:4;background:#030106;transform:translateX(0);transition:transform 1s cubic-bezier(.7,0,.2,1) .1s;pointer-events:none}
+.js .wipe:after{content:"";position:absolute;top:0;bottom:0;right:-3px;width:5px;background:var(--blood2);box-shadow:0 0 18px var(--blood2)}
+.js .panel.in .wipe{transform:translateX(104%)}
+.panel:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+/* — finale — */
+.finale .night.fin{background:#030106}.finale .night.fin .scene-svg{opacity:.95}.finale:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,var(--bg),rgba(3,1,6,.2) 30%,rgba(3,1,6,.5));pointer-events:none}
+.finale .night{z-index:-1}.finale-copy{position:relative;z-index:1}.finale-copy h2 span{color:var(--blood2);text-shadow:0 0 3rem rgba(224,23,47,.6)}
+.finale .smoke{position:absolute}
+/* — intro rouge sang — */
+.intro{background:radial-gradient(ellipse at 50% 42%,#2b0610,#030106 72%)}.intro-glow{background:radial-gradient(circle,rgba(224,23,47,.5),rgba(139,92,246,.14) 50%,transparent 70%)}
+/* — responsive / accessibilité — */
+@media(max-width:1000px){.panels{grid-auto-rows:minmax(17rem,34vw)}.panels.n4 .panel:nth-child(1){grid-row:span 1;grid-column:span 12}.panels.n4 .panel:nth-child(2){grid-column:span 12}}
+@media(max-width:760px){
+  .hero9{min-height:calc(100svh - 4.4rem);align-items:flex-end}
+  .scene{background:linear-gradient(180deg,#05020a,#14030a 60%,var(--bg))}
+  .scene-svg{left:50%;right:auto;width:auto;min-width:100%;height:68%;aspect-ratio:16/9;transform:translateX(-70%);-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+  .vignette{background:radial-gradient(ellipse at 55% 30%,transparent 35%,rgba(2,0,5,.6) 100%),linear-gradient(0deg,var(--bg) 0,rgba(3,1,6,.78) 34%,transparent 62%)}
+  .hero9-copy{padding-top:0;padding-bottom:2.2rem;gap:.9rem}
+  .logo9{font-size:clamp(2.7rem,14vw,4.2rem)}.studio9{letter-spacing:.4em;font-size:.72rem}.beyond9{font-size:1.35rem}
+  .hero9 .scroll-cue{display:none}
+  .panels,.panels.n4{grid-template-columns:1fr;grid-auto-rows:minmax(16rem,auto)}.panels .panel,.panels.n4 .panel:nth-child(n){grid-column:1/-1;grid-row:auto;min-height:17rem;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+  .p-body h3{font-size:clamp(2.6rem,13vw,3.6rem)}
+}
+@media(prefers-contrast:more){.beyond9,.fr9,.logo9,.p-body p{text-shadow:0 0 6px #000,0 0 14px #000}.vignette{background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.5) 55%,transparent)}}
+@media(prefers-reduced-motion:reduce){.scene-svg .titan,.scene-svg .hero-fig{opacity:1}.scene-svg .eyes{opacity:1}.js .wipe{display:none}.p-go{opacity:1!important;transform:none!important}}
