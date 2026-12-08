@@ -665,3 +665,13 @@ body{transition:opacity .25s ease,filter .25s ease}
 }
 @media(prefers-contrast:more){.beyond9,.fr9,.logo9,.p-body p{text-shadow:0 0 6px #000,0 0 14px #000}.vignette{background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.5) 55%,transparent)}}
 @media(prefers-reduced-motion:reduce){.scene-svg .titan,.scene-svg .hero-fig{opacity:1}.scene-svg .eyes{opacity:1}.js .wipe{display:none}.p-go{opacity:1!important;transform:none!important}}
+
+/* — héros : visuel principal (pack visuel) — */
+.hero-image{position:absolute;inset:-1.5% -1.5%;will-change:transform}
+.hero-image picture,.hero-image img{display:block;width:100%;height:100%}
+.hero-image img{object-fit:cover;object-position:center}
+.scene .smoke{mix-blend-mode:screen;opacity:.55}
+@media(max-width:760px){
+  .hero-image{inset:0 0 auto 0;height:60%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+  .hero-image img{object-position:100% 55%}
+}
