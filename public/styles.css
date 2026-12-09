@@ -723,3 +723,123 @@ body{transition:opacity .25s ease,filter .25s ease}
 .media-card{padding:0;overflow:hidden;margin:0}.media-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#05030a}
 .media-card figcaption{display:grid;gap:.5rem;padding:.8rem}.media-card input,.media-card select{width:100%;min-height:44px}
 .cover-list{display:grid;gap:.6rem;margin-bottom:2rem}.cover-row{display:flex;align-items:center;gap:1rem;padding:.6rem}.cover-row img,.cover-none{width:5rem;height:3.4rem;object-fit:cover;flex:none;background:#05030a;display:grid;place-items:center;font-size:.65rem;color:#8c849a;text-align:center}.cover-row div{flex:1;min-width:0}.cover-row small{display:block;overflow-wrap:anywhere}
+
+
+/* ================= V11 — socle mobile + palette Ink / Slate =================
+   Couleurs de marque validées : Encre profonde et Ardoise nocturne.
+   L'accent acier est fonctionnel et reste provisoire, en attente de validation.
+*/
+:root{
+  color-scheme:dark;
+  --bg:#111722;
+  --bg2:#252D3C;
+  --panel:#1b2432;
+  --panel2:#252D3C;
+  --text:#F1EEE6;
+  --muted:#AAB2C1;
+  --dim:#788397;
+  --red:#8292AE;
+  --red2:#AAB7CC;
+  --gold:#A7ADB7;
+  --blood:#8292AE;
+  --blood2:#AAB7CC;
+  --ash:#DCE2EC;
+  --line:rgba(207,216,232,.14);
+}
+html,body{background:var(--bg)}
+::selection{background:var(--red);color:#111722}
+:focus-visible{outline-color:var(--red2)}
+.header{background:rgba(17,23,34,.88)}
+.header.scrolled{background:rgba(17,23,34,.96)}
+.main-nav{background:rgba(17,23,34,.98)}
+.subnav{background:rgba(37,45,60,.94)}
+.btn{background:var(--red);color:#101722}
+.btn:hover{background:var(--red2);box-shadow:0 10px 30px rgba(130,146,174,.2)}
+.btn.ghost{border-color:rgba(220,226,236,.42)}
+.btn.ghost:hover{background:var(--text);color:var(--bg)}
+.hero9{background:var(--bg)}
+.hero9 .scene{background:linear-gradient(135deg,#111722,#252D3C)}
+.hero9 .vignette{background:radial-gradient(ellipse at 62% 38%,transparent 34%,rgba(17,23,34,.48) 100%),linear-gradient(90deg,rgba(17,23,34,.88),rgba(17,23,34,.38) 44%,transparent 70%),linear-gradient(0deg,var(--bg) 0,rgba(17,23,34,.52) 16%,transparent 42%)}
+.hero9 .logo9,.hero9 .beyond9,.hero9 .fr9{text-shadow:0 2px 24px rgba(0,0,0,.75)}
+.hero9 .logo9 .vv,.hero9 .logo9 .dt,.hero9 .beyond9 em{color:var(--red2);text-shadow:0 0 1.5rem rgba(130,146,174,.4)}
+.hero9 .fr9{border-left-color:var(--red)}
+.hero9 .btn9{background:linear-gradient(100deg,rgba(130,146,174,.28),rgba(17,23,34,.82));box-shadow:inset 0 0 0 1px var(--red)}
+.hero9 .btn9:before{border-color:var(--red2)}
+.hero9 .link9:hover{border-color:var(--red2)}
+.kick9,.sec9 h2 em{color:var(--red2)}
+.panel{background:#111722}
+.panel:after{background:linear-gradient(0deg,rgba(17,23,34,.94),rgba(17,23,34,.12) 70%,transparent)}
+.p-body small,.p-go{color:var(--red2)}
+.guardian{background:radial-gradient(ellipse at 72% 50%,rgba(101,118,155,.2),transparent 62%),linear-gradient(180deg,var(--bg),#171f2d 50%,var(--bg))}
+.guardian h2{ text-shadow:0 0 3rem rgba(101,118,155,.32)}
+.guardian h2 span{color:var(--red2)}
+.footer{background:var(--bg)}
+.mobile-dock{display:none}
+
+@media(max-width:760px){
+  body{padding-bottom:calc(4.45rem + env(safe-area-inset-bottom))}
+  .header{min-height:3.9rem;padding-inline:max(1rem,env(safe-area-inset-left)) max(1rem,env(safe-area-inset-right));gap:.55rem}
+  .brand{gap:.5rem}
+  .brand-mark{width:2rem;height:2rem;font-size:1.25rem}
+  .brand-name{font-size:1.15rem;letter-spacing:.025em}
+  .header-actions{margin-left:auto}
+  .icon-btn{min-width:42px;min-height:42px}
+  .main-nav{top:100%;padding-inline:1rem}
+  .mobile-dock{
+    position:fixed;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+    left:0;right:0;bottom:0;z-index:90;
+    min-height:calc(4.15rem + env(safe-area-inset-bottom));
+    padding: .38rem max(.35rem,env(safe-area-inset-right)) calc(.38rem + env(safe-area-inset-bottom)) max(.35rem,env(safe-area-inset-left));
+    background:rgba(17,23,34,.94);border-top:1px solid rgba(207,216,232,.18);
+    backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);
+    box-shadow:0 -12px 34px rgba(0,0,0,.2)
+  }
+  .dock-link{display:flex;min-width:0;min-height:3.2rem;flex-direction:column;align-items:center;justify-content:center;gap:.12rem;color:#AAB2C1;font-size:.66rem;line-height:1.2;letter-spacing:.01em}
+  .dock-icon{font-size:1.22rem;line-height:1.2;color:#A7B1C4}
+  .dock-link.active{color:#F1EEE6}
+  .dock-link.active .dock-icon{color:var(--red2);text-shadow:0 0 14px rgba(130,146,174,.42)}
+  .dock-link:focus-visible{outline-offset:-3px}
+  .hero9{min-height:calc(100svh - 3.9rem);align-items:flex-end}
+  .hero9-copy{width:100%;padding:0 1.15rem 5.6rem;gap:.82rem}
+  .logo9{font-size:clamp(2.65rem,12.4vw,4.1rem);white-space:normal;max-width:100%;letter-spacing:-.025em}
+  .studio9{font-size:.68rem;letter-spacing:.28em;max-width:100%}
+  .beyond9{font-size:clamp(1.28rem,5.5vw,1.7rem);letter-spacing:.035em}
+  .fr9{font-size:.98rem;line-height:1.55}
+  .hero9 .actions{gap:.7rem;margin-top:.2rem}
+  .hero9 .btn9{min-height:3.05rem;padding-inline:1.15rem 1.7rem;font-size:1rem}
+  .hero9 .link9{font-size:.86rem}
+  .hero-image{height:67%;inset:0 0 auto}
+  .hero-image img{object-position:68% 48%;animation:none}
+  .scene .smoke{opacity:.22}
+  .hero9 .scroll-cue{display:none}
+  .works9{padding-top:2.8rem}
+  .sec9{gap:.55rem;margin-bottom:1.3rem}
+  .sec9 h2{font-size:clamp(2.1rem,9vw,3rem)}
+  .sec9 p{font-size:.96rem;line-height:1.6}
+  .panels,.panels.n4{
+    display:grid;grid-auto-flow:column;grid-template-columns:none;
+    grid-auto-columns:minmax(78vw,1fr);grid-auto-rows:17rem;
+    gap:.75rem;overflow-x:auto;overscroll-behavior-x:contain;
+    scroll-snap-type:x mandatory;padding:0 .15rem .8rem;
+    scrollbar-width:thin;scrollbar-color:var(--red) transparent
+  }
+  .panels .panel,.panels.n4 .panel:nth-child(n){
+    grid-column:auto;grid-row:auto;min-height:17rem;clip-path:none;
+    border:1px solid var(--line);scroll-snap-align:start
+  }
+  .panel:nth-child(n){clip-path:none}
+  .guardian-grid{gap:1.2rem}
+  .k-stage{max-height:22rem}
+  .section{padding-block:3.2rem}
+  .footer{padding-bottom:1.3rem}
+}
+@media(max-width:380px){
+  .brand-name{font-size:1.02rem}
+  .dock-link{font-size:.6rem}
+  .hero9-copy{padding-inline:1rem}
+  .logo9{font-size:clamp(2.35rem,11.8vw,3rem)}
+  .studio9{letter-spacing:.2em}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-image img{animation:none!important}
+}
