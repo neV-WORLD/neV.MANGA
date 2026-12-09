@@ -4,6 +4,19 @@
   "private": true,
   "type": "module",
   "description": "Portail neV.MANGA — application Node dynamique",
-  "engines": { "node": ">=22" },
-  "scripts": { "start": "node server.js" }
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build:client": "esbuild src/kumao.js --bundle --minify --format=esm --target=es2020 --outfile=public/kumao.js"
+  },
+  "devDependencies": {
+    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/shippori-mincho": "^5.3.1",
+    "@fontsource/zen-kaku-gothic-new": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  }
 }
