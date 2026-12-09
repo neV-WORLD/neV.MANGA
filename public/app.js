@@ -69,16 +69,8 @@
     });
   }
 
-  // ---- transition de page ----
-  document.addEventListener("click", (e) => {
-    const a = e.target.closest?.("a[href]");
-    if (!a || calm || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target) return;
-    const u = new URL(a.href, location.href);
-    if (u.origin !== location.origin || (u.pathname === location.pathname && u.hash)) return;
-    e.preventDefault(); document.body.classList.add("leaving");
-    setTimeout(() => { location.href = u.href; }, 220);
-  });
-  addEventListener("pageshow", (e) => { if (e.persisted) document.body.classList.remove("leaving"); });
+  // Navigation inter-pages déléguée à public/transitions.js (gestionnaire unique).
+  // Ce script ne doit pas annuler les clics : cela neutraliserait son rideau de repli.
 
   // ---- carte de Néréth ----
   $$(".map-tab").forEach((b) => b.addEventListener("click", () => {
