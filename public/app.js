@@ -212,3 +212,11 @@
     addEventListener("scroll", () => { const y = scrollY; if (y < innerHeight * 1.2) scene.style.transform = `translateY(${(y * 0.22).toFixed(1)}px)`; }, { passive: true });
   }
 })();
+
+// fond d'ambiance : sur l'accueil, il n'apparaît qu'une fois l'affiche passée
+(() => {
+  const hero = document.querySelector(".hero9"); if (!hero) return;
+  document.body.classList.add("is-home");
+  if (!("IntersectionObserver" in window)) { document.body.classList.add("past-hero"); return; }
+  new IntersectionObserver(([e]) => document.body.classList.toggle("past-hero", !e.isIntersecting), { threshold: 0.05 }).observe(hero);
+})();

@@ -21,3 +21,9 @@ Principe : chaque ligne distingue ce qui est **réalisé et vérifié**, ce qui 
 - Studio : mot de passe unique, pas de rôles multiples ; édition des personnages/chapitres/volumes, lecteur de planches, restauration ciblée : **à développer**.
 - Décisions non prises par Doto (conformément au cadrage §10) : stockage persistant (disque ou PostgreSQL), dépôt Render encore lié à `neVille227/neV.MANGA`, mot de passe Studio inchangé, PR #1 non fusionnée.
 - Production : non joignable depuis l’environnement d’exécution ; vérification limitée au statut de déploiement Render.
+
+## V12 — Blanc, noir et bleu nuit (19 déc. 2026)
+- Tout le site passe sur fond blanc, encre noire bleutée, accent bleu nuit. Plus de rouge sang ni de scène dessinée en code à l'accueil.
+- L'affiche fournie est convertie en « encre sur transparent » (`assets/fond-poster*.webp`, `fond-heros*.webp`, `fond-heros-nuit.webp`) : elle se fond dans la page sans cadre, avec variantes mobile.
+- Accueil : affiche plein cadre en fondu sur le blanc ; sur toutes les autres pages, le héros apparaît en filigrane fixe (`.bgfx`) ; bandes bleu nuit pour KUMAŌ et la conclusion (dessin en encre blanche).
+- Conservés : 3D de KUMAŌ, transitions, Studio, Médias, chapitres, cartes. Les illustrations d'œuvres restent sombres, cadrées comme des cases.
