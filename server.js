@@ -26,8 +26,6 @@ const clientFiles = {
   "/studio.js": ["public/studio.js", "text/javascript; charset=utf-8"],
   "/map.js": ["public/map.js", "text/javascript; charset=utf-8"],
   "/fonts.css": ["public/fonts.css", "text/css; charset=utf-8"],
-  "/kumao.js": ["public/kumao.js", "text/javascript; charset=utf-8"],
-  "/kumao-gate.js": ["public/kumao-gate.js", "text/javascript; charset=utf-8"],
   "/transitions.js": ["public/transitions.js", "text/javascript; charset=utf-8"],
   "/manifest.webmanifest": ["manifest.webmanifest", "application/manifest+json; charset=utf-8"],
 };

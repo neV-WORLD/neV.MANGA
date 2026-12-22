@@ -220,3 +220,23 @@
   if (!("IntersectionObserver" in window)) { document.body.classList.add("past-hero"); return; }
   new IntersectionObserver(([e]) => document.body.classList.toggle("past-hero", !e.isIntersecting), { threshold: 0.05 }).observe(hero);
 })();
+
+// apparence : Auto (suit l'appareil) → Clair → Sombre
+(() => {
+  const btn = document.getElementById("theme-toggle"); if (!btn) return;
+  const root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)");
+  const LABEL = { auto: "automatique (suit l’appareil)", light: "clair", dark: "sombre" };
+  const mode = () => root.getAttribute("data-theme") || "auto";
+  const paint = () => {
+    const m = mode(); btn.dataset.mode = m; btn.setAttribute("aria-label", "Apparence : " + LABEL[m] + ". Changer.");
+    const dark = m === "dark" || (m === "auto" && mq.matches);
+    document.querySelectorAll('meta[name="theme-color"]').forEach((el) => { el.removeAttribute("media"); el.content = dark ? "#06080f" : "#ffffff"; });
+  };
+  btn.addEventListener("click", () => {
+    const next = { auto: "light", light: "dark", dark: "auto" }[mode()];
+    if (next === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", next);
+    try { next === "auto" ? localStorage.removeItem("nev-theme") : localStorage.setItem("nev-theme", next); } catch (e) { /* stockage indisponible */ }
+    paint();
+  });
+  mq.addEventListener?.("change", paint); paint();
+})();

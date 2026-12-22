@@ -27,3 +27,8 @@ Principe : chaque ligne distingue ce qui est **réalisé et vérifié**, ce qui 
 - L'affiche fournie est convertie en « encre sur transparent » (`assets/fond-poster*.webp`, `fond-heros*.webp`, `fond-heros-nuit.webp`) : elle se fond dans la page sans cadre, avec variantes mobile.
 - Accueil : affiche plein cadre en fondu sur le blanc ; sur toutes les autres pages, le héros apparaît en filigrane fixe (`.bgfx`) ; bandes bleu nuit pour KUMAŌ et la conclusion (dessin en encre blanche).
 - Conservés : 3D de KUMAŌ, transitions, Studio, Médias, chapitres, cartes. Les illustrations d'œuvres restent sombres, cadrées comme des cases.
+
+## V12.1 — Fond plein écran, mode sombre, KUMAŌ retiré (22 déc. 2026)
+- KUMAŌ (section d'accueil, 3D, Three.js, scripts et routes) est retiré du site ; l'historique Git conserve le code.
+- L'affiche couvre tout l'écran en filigrane fixe sur toutes les pages (clair : encre noire ; sombre : encre blanche), variante mobile.
+- Mode sombre : suit le réglage de l'appareil (prefers-color-scheme) ; bouton Auto / Clair / Sombre dans l'en-tête, choix mémorisé (`nev-theme`).
