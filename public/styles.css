@@ -966,3 +966,18 @@ html{background:var(--bg)}body{background:transparent;color:var(--text)}
 .intro-line2{background:var(--text)}.intro-skip{color:var(--muted);border-color:var(--line)}
 @media(max-width:760px){.main-nav{background:var(--glass2)}}
 .skip,.map-tab.on,.studio-tabs button.on{color:var(--on-night)}
+/* V12.2 — accueil : on entre directement dans l'univers (bande bleu nuit + affiche visible), studio discret */
+.hero-night{min-height:calc(100svh - 5.2rem);display:grid;align-content:center;padding:clamp(4rem,10vw,8rem) 0}
+.hero-night .night-art{opacity:.26;background-position:50% 22%}
+.hero-night h1{font:400 clamp(3.4rem,10vw,8rem)/.9 var(--display);color:#fff;text-shadow:none;margin:0}.hero-night h1 span{color:#9db4ff}
+.hero-night .finale-copy p{font-family:var(--read);font-size:clamp(1.1rem,2.4vw,1.4rem);color:#c3cbe0;margin:1.4rem 0 2.2rem}
+@media(max-width:760px){.finale .night-art{background-image:url(/assets/fond-poster-nuit-m.webp);background-position:22% 30%}.hero-night{min-height:calc(100svh - 8rem)}.hero-night h1{font-size:clamp(2.8rem,15vw,4.4rem)}}
+.studio-quiet{padding:2.6rem 0 3rem;border-top:1px solid var(--line);text-align:center}
+.studio-quiet p{margin:0;font:400 .78rem var(--mono);letter-spacing:.12em;color:var(--dim)}
+.studio-quiet .sq-line span{color:var(--muted);text-transform:uppercase;letter-spacing:.3em}
+.studio-quiet .sq-line a{margin-left:.7rem;color:var(--muted);border-bottom:1px solid var(--line);padding:.6rem .2rem}.studio-quiet .sq-line a:hover{color:var(--text);border-color:var(--text)}
+.studio-quiet .sq-by{margin-top:1rem;font:400 .98rem var(--read);letter-spacing:0;color:var(--muted)}.studio-quiet .sq-by b{color:var(--text);font-weight:600}
+/* l'affiche de fond doit se remarquer : un peu plus présente partout */
+:root{--wm:.17}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--wm:.2}}
+:root[data-theme="dark"]{--wm:.2}

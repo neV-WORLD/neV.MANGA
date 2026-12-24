@@ -32,3 +32,9 @@ Principe : chaque ligne distingue ce qui est **réalisé et vérifié**, ce qui 
 - KUMAŌ (section d'accueil, 3D, Three.js, scripts et routes) est retiré du site ; l'historique Git conserve le code.
 - L'affiche couvre tout l'écran en filigrane fixe sur toutes les pages (clair : encre noire ; sombre : encre blanche), variante mobile.
 - Mode sombre : suit le réglage de l'appareil (prefers-color-scheme) ; bouton Auto / Clair / Sombre dans l'en-tête, choix mémorisé (`nev-theme`).
+
+## V12.2 — Accueil épuré (24 déc. 2026)
+- Entrée directe : bande bleu nuit plein écran avec l'affiche visible, « Chaque univers commence par une idée. » et un seul bouton « Explorer l'univers » (vers /oeuvres).
+- Retirés de l'accueil : « Beyond the limits of imagination », « Des univers sans pitié » (les œuvres sont sur /oeuvres), « L'univers du studio ».
+- Conservés : À la une, Dernières publications, Annonces. Fin de page : mention discrète « Studio · accès réservé » et crédit du créateur.
+- Affiche de fond plus présente (17 % clair, 20 % sombre).
