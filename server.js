@@ -3,14 +3,14 @@
 import { createServer } from "node:http";
 import { createHash, randomBytes } from "node:crypto";
 import { brotliCompressSync, gzipSync, constants as zconst } from "node:zlib";
-import { readFile, writeFile, unlink, mkdir, stat } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadData, search } from "./lib/data.js";
 import { pages } from "./lib/pages.js";
 import { platform } from "./lib/pages2.js";
 import { loadWorks, STATUSES, newSlug } from "./lib/works.js";
-import { getStore, mutate, newId, dataDir, replaceAll } from "./lib/store.js";
+import { getStore, mutate, newId, dataDir, replaceAll, getMedia, saveMedia, removeMedia, storageMode } from "./lib/store.js";
 import { studioEnabled, passwordOk, makeSession, readSession, sessionCookie } from "./lib/auth.js";
 import { setFooterWorks } from "./lib/html.js";
 
@@ -39,7 +39,6 @@ function sniffImage(buf) {
   if (buf.length > 12 && buf.toString("latin1", 0, 4) === "RIFF" && buf.toString("latin1", 8, 12) === "WEBP") return ["webp", "image/webp"];
   return null;
 }
-const mediaDir = () => path.join(dataDir(root), "media");
 
 const CSP = [
   "default-src 'self'", "script-src 'self'", "style-src 'self'",
@@ -164,7 +163,7 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
     return out(200, {
       statuses: STATUSES, works: allWorks, news: store.news, drafts: store.drafts, audit: store.audit.slice(0, 15),
       stats: { works: allWorks.length, byStatus: allWorks.reduce((a, w) => ({ ...a, [w.status]: (a[w.status] || 0) + 1 }), {}), characters: data.people.length, chaptersWritten: data.chapters.length, chaptersDrawn: drawn, publications: data.chapters.length, drafts: store.drafts.length, newsPublished: store.news.filter((n) => n.status === "published").length, newsDrafts: store.news.filter((n) => n.status !== "published").length },
-      persistence: { dir: dataDir(root), configured: Boolean(process.env.DATA_DIR) }, media: store.media || [],
+      persistence: { dir: dataDir(root), configured: storageMode() === "postgres", backend: storageMode() }, media: store.media || [],
     });
   }
 
@@ -189,7 +188,7 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
     if (buf.length === 0 || buf.length > MEDIA_MAX) return out(413, { error: "TOO_LARGE" });
     const kind = sniffImage(buf); if (!kind) return out(415, { error: "BAD_FORMAT" });
     const id = randomBytes(8).toString("hex"), file = `${id}.${kind[0]}`;
-    await mkdir(mediaDir(), { recursive: true }); await writeFile(path.join(mediaDir(), file), buf);
+    await saveMedia(root, file, buf, kind[1]);
     const item = { id, file, url: `/media/${file}`, name: str(body.name, 120) || file, alt: str(body.alt, 300), mime: kind[1], size: buf.length, createdAt: now() };
     await mutate(root, (s) => { s.media = [item, ...(s.media || [])]; }, "admin", `Média importé : ${item.name}`);
     return out(201, { media: item });
@@ -200,7 +199,7 @@ async function studioApi(req, res, method, pathname, session, data, allWorks, st
       const users = allWorks.filter((w) => w.cover === it.url);
       if (users.length) return out(409, { error: "IN_USE", works: users.map((w) => w.title) });
       await mutate(root, (s) => { s.media = s.media.filter((x) => x.id !== it.id); }, "admin", `Média supprimé : ${it.name}`);
-      await unlink(path.join(mediaDir(), it.file)).catch(() => {});
+      await removeMedia(root, it.file);
       return out(200, { ok: true });
     }
     await mutate(root, (s) => { const x = s.media.find((y) => y.id === it.id); if (body.alt !== undefined) x.alt = str(body.alt, 300); if (body.name !== undefined && str(body.name, 120)) x.name = str(body.name, 120); }, "admin", `Média modifié : ${it.name}`);
@@ -315,7 +314,7 @@ const server = createServer(async (req, res) => {
     if (pathname.startsWith("/media/")) {
       const name = pathname.slice(7);
       const ext = /^[a-f0-9]{16}\.(png|jpg|webp)$/.exec(name)?.[1];
-      if (ext) { try { return send(req, res, 200, { png: "image/png", jpg: "image/jpeg", webp: "image/webp" }[ext], await readFile(path.join(mediaDir(), name)), "public, max-age=86400"); } catch { /* absent */ } }
+      if (ext) { const media = await getMedia(root, name); if (media) return send(req, res, 200, media.mime || { png: "image/png", jpg: "image/jpeg", webp: "image/webp" }[ext], media.data, "public, max-age=86400"); }
       return html(req, res, 404, pages.notFound(await loadData(root)));
     }
     if (pathname.startsWith("/fonts/") && pathname.endsWith(".woff2")) {
