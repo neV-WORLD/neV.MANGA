@@ -19,4 +19,3 @@ Site **dynamique** (Node.js ≥ 22, sans dépendance) : pages rendues côté ser
 - Portrait : `assets/<slug-du-personnage>.webp` (ex. `akira-sei.webp`) ; .avif/.jpg/.png acceptés.
 - Photo de famille : `assets/famille-<slug>.webp`.
 - Cartes : `assets/carte-nereth.webp`, `carte-nereth-axes.webp`, `capitales-nereth.webp`.
-Test technique AutoDeploy Render
